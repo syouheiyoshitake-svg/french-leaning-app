@@ -1,0 +1,58 @@
+# Setup
+
+About 20 minutes. The steps match the AP study app. Menu names in these services change now and then, so look for the closest one.
+
+## 1. Supabase: create the tables
+
+1. Open the `french_learning_app` project in the [Supabase dashboard](https://supabase.com/dashboard).
+2. Go to **SQL Editor > New query**, paste all of `supabase/migrations/0001_init.sql`, and press **Run**.
+3. Check that **Table Editor** shows `review_log`, `word_flags` and `user_settings`.
+4. From **Project Settings > API Keys**, copy the **Project URL** and the **Publishable key**. This app doesn't use the secret key.
+
+## 2. Google sign-in
+
+You can reuse the Google client you made for the AP app.
+
+1. In [Google Cloud Console](https://console.cloud.google.com/), open **APIs & Services > Credentials** and your existing web client.
+2. Under **Authorized redirect URIs**, add `https://<project id>.supabase.co/auth/v1/callback`, using the project id of `french_learning_app`. Keep the existing one.
+3. In Supabase, open **Authentication > Sign In / Providers > Google**, turn it on, and paste the client ID and client secret.
+
+If you can't see the old client secret any more, add a new secret to the same client. The AP app keeps working with its own.
+
+## 3. Vercel
+
+1. Go to [vercel.com/new](https://vercel.com/new) and import `french-leaning-app`.
+2. Add these environment variables:
+
+   | Name | Value |
+   |---|---|
+   | `NEXT_PUBLIC_SUPABASE_URL` | Project URL |
+   | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Publishable key |
+   | `ALLOWED_EMAILS` | Your Gmail address. If this is empty, nobody can sign in |
+
+3. Press **Deploy** and copy the app's address.
+
+## 4. Tell Supabase the app's address
+
+In **Authentication > URL Configuration**:
+
+- **Site URL:** `https://<your app>.vercel.app`
+- **Redirect URLs:** add `https://<your app>.vercel.app/auth/callback`
+
+## 5. First use
+
+1. Open the address on your laptop and sign in.
+2. Do the same on your phone. Then add it to the Home Screen: **Share > Add to Home Screen** in Safari, or the menu in Chrome. On iPhone, open it from the Home Screen and sign in once more there.
+3. Open the app once with a connection before relying on it offline.
+4. In **Settings**, test the French voice. If none is found, add French in the device's text-to-speech or accessibility settings.
+
+## Check that syncing works
+
+1. On the phone, open the app, then turn on airplane mode.
+2. Study one session. The Today screen says how many changes are waiting.
+3. Turn airplane mode off and open the app again.
+4. Open the app on the laptop. **Words > Learning** shows the same words.
+
+## Changing the words
+
+Words are in `src/data/words/batch-1.json`. Keep each `id` the same when you edit a word, because the learning history is linked to it.

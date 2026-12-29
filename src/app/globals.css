@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/* Colours and lettering borrowed from Paris street signs: blue enamel, green edge, white letters. */
+@theme {
+  --color-wall: #eef1ee;
+  --color-card: #ffffff;
+  --color-ink: #17223b;
+  --color-soft: #566178;
+  --color-line: #d5dbd8;
+  --color-enamel: #1c3f94;
+  --color-enamel-deep: #142e6e;
+  --color-edge: #2f7d5b;
+  --color-tint: #e3e9f7;
+  --color-good: #1f7a50;
+  --color-good-tint: #dff1e7;
+  --color-bad: #b3372f;
+  --color-bad-tint: #f9e4e1;
+  --font-sans: "Overpass Variable", "Noto Sans", system-ui, sans-serif;
+  --font-ipa: "Noto Sans", "Segoe UI", "Lucida Sans Unicode", system-ui, sans-serif;
+}
+
+html,
+body {
+  background: var(--color-wall);
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  overscroll-behavior-y: none;
+}
+
+button:not(:disabled),
+[role="button"],
+summary {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--color-edge);
+  outline-offset: 2px;
+}
+
+.plaque {
+  background: var(--color-enamel);
+  color: #fff;
+  border: 6px solid var(--color-edge);
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+@layer components {
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.75rem);
+}
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 0.75rem);
+}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 180ms ease-out both;
+  }
+}
+@keyframes rise {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+}
