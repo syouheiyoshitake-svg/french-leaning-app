@@ -3,6 +3,7 @@
 import type { Go } from "@/components/App";
 import { Button, Card, whenDue } from "@/components/ui";
 import { getStore, useApp } from "@/lib/app";
+import { diagnosticStatus, duePatterns, nextStep } from "@/lib/grammar";
 import { queueStatus, REVIEW_LIMIT, stats } from "@/lib/session";
 import { useFrenchVoices } from "@/lib/speech";
 import { isKnown } from "@/lib/srs";
@@ -16,7 +17,10 @@ export default function Today({ go }: { go: Go }) {
   const now = useNow();
   const voices = useFrenchVoices();
   const q = queueStatus({ words: WORDS, cards: app.cards, flags: app.flags, settings: app.settings, now });
-  const s = stats(app.logs, now);
+  const s = stats([...app.logs, ...app.grammar], now);
+  const lesson = nextStep(app.grammar);
+  const rulesDue = duePatterns(app.patterns, now).length;
+  const checking = !diagnosticStatus(app.grammar).done && !app.grammar.some((l) => l.mode === "learn");
   const known = [...app.cards.values()].filter(isKnown).length;
   const total = q.due.length + q.newLeft;
   const size = Math.min(total, app.settings.session_size);
@@ -60,6 +64,19 @@ export default function Today({ go }: { go: Go }) {
           <h2 className="text-lg font-bold">Check your level first</h2>
           <p className="mt-1 text-soft">Say which of 64 words you know. It takes about 5 minutes, and words you&apos;re likely to know move to the end.</p>
           <Button tone="plain" className="mt-4" onClick={() => go("placement")}>Start the check</Button>
+        </Card>
+      )}
+
+      {(lesson || rulesDue > 0) && (
+        <Card className="flex flex-wrap items-center gap-4">
+          <div className="min-w-48 flex-1">
+            <h2 className="text-lg font-bold">Grammar</h2>
+            <p className="mt-1 text-soft">
+              {checking ? "Start with a 10-minute check, best done on the laptop." : lesson ? `Next: ${lesson.topic.title}.` : ""}
+              {rulesDue > 0 && ` ${plural(rulesDue, "rule")} to review.`}
+            </p>
+          </div>
+          <Button tone="plain" onClick={() => go("grammar")}>Open grammar</Button>
         </Card>
       )}
 

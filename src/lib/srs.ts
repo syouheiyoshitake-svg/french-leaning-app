@@ -1,5 +1,5 @@
 import { DefaultScheduler, Rating } from "ts-fsrs";
-import type { LogEntry } from "./types";
+import type { GrammarLog, LogEntry } from "./types";
 
 export type Scheduler = Awaited<ReturnType<typeof DefaultScheduler<"FSRS-7">>>;
 type ReviewInput = Parameters<Scheduler["review"]>[0];
@@ -31,6 +31,8 @@ export function toRating(isCorrect: boolean, confidence: Confidence | null): 1 |
   return confidence === "unsure" ? (Rating.Hard as 2) : (Rating.Good as 3);
 }
 
+type Timed = { id: string; reviewed_at: string };
+
 export type CardState = {
   wordId: string;
   fsrs: FsrsCard;
@@ -41,7 +43,7 @@ export type CardState = {
   passedListening: boolean;
 };
 
-export const byTime = (a: LogEntry, b: LogEntry) =>
+export const byTime = (a: Timed, b: Timed) =>
   Date.parse(a.reviewed_at) - Date.parse(b.reviewed_at) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 
 /** Works out one word's state by replaying its answers in order. */
@@ -84,3 +86,31 @@ export function replayAll(scheduler: Scheduler, logs: LogEntry[]): Map<string, C
 
 /** "Known" means the word has been passed both by reading and by ear. */
 export const isKnown = (c: CardState) => c.passedReading && c.passedListening;
+
+export type PatternState = { patternId: string; dueAt: Date; reviews: number };
+
+/**
+ * Schedules each grammar pattern. A session often asks about one pattern several times,
+ * so those answers count as a single review: any miss makes it "again".
+ */
+export function replayPatterns(scheduler: Scheduler, logs: GrammarLog[]): Map<string, PatternState> {
+  const groups = new Map<string, Map<string, GrammarLog[]>>();
+  for (const l of [...logs].sort(byTime)) {
+    if (l.attempt !== 1 || l.mode === "diagnostic") continue;
+    const sessions = groups.get(l.pattern_id) ?? new Map<string, GrammarLog[]>();
+    sessions.set(l.session_id, [...(sessions.get(l.session_id) ?? []), l]);
+    groups.set(l.pattern_id, sessions);
+  }
+  const states = new Map<string, PatternState>();
+  for (const [patternId, sessions] of groups) {
+    let card: FsrsCard | null = null;
+    for (const answers of sessions.values()) {
+      const now = new Date(answers.at(-1)!.reviewed_at);
+      const results = answers.map((a) => a.result);
+      const grade = results.includes("wrong") ? Rating.Again : results.includes("almost") ? Rating.Hard : Rating.Good;
+      card = scheduler.review({ card: card ?? scheduler.newCard({ now }), grade: grade as Grade, now }).card;
+    }
+    if (card) states.set(patternId, { patternId, dueAt: card.dueAt, reviews: sessions.size });
+  }
+  return states;
+}

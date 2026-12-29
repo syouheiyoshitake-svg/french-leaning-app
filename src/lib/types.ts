@@ -14,6 +14,24 @@ export type LogEntry = {
   reviewed_at: string;
 };
 
+export type GrammarMode = "diagnostic" | "learn" | "practise" | "mix" | "review";
+export type GrammarResult = "right" | "almost" | "wrong";
+export type GrammarLog = {
+  id: string;
+  item_id: string;
+  topic_id: string;
+  pattern_id: string;
+  focus_id: string | null;
+  session_id: string;
+  mode: GrammarMode;
+  attempt: number;
+  response: string;
+  result: GrammarResult;
+  response_ms: number;
+  device: "phone" | "laptop";
+  reviewed_at: string;
+};
+
 export type FlagStatus = "active" | "known" | "removed";
 export type Flag = { word_id: string; status: FlagStatus; updated_at: string };
 

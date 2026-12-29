@@ -1,12 +1,14 @@
 import "fake-indexeddb/auto";
 import { expect, it } from "vitest";
-import type { Remote, ServerLog } from "./remote";
+import { openDB } from "idb";
+import { MissingTable, type FromServer, type Remote } from "./remote";
 import { Store } from "./store";
-import type { Flag, LogEntry, Settings } from "./types";
+import type { Flag, GrammarLog, LogEntry, Settings } from "./types";
 import { WORDS } from "./words";
 
 function server() {
-  const logs = new Map<string, ServerLog>();
+  const logs = new Map<string, FromServer<LogEntry>>();
+  const grammar = new Map<string, FromServer<GrammarLog>>();
   const flags = new Map<string, Flag>();
   let settings: Settings | null = null;
   let tick = Date.parse("2026-01-05T12:00:00Z");
@@ -17,6 +19,10 @@ function server() {
     async pullLogs(since) {
       return [...logs.values()].filter((l) => !since || l.received_at >= since);
     },
+    async pushGrammar(l) {
+      for (const x of l) if (!grammar.has(x.id)) grammar.set(x.id, { ...x, received_at: new Date((tick += 1000)).toISOString() });
+    },
+    pullGrammar: async (since) => [...grammar.values()].filter((l) => !since || l.received_at >= since),
     async pushFlags(f) {
       for (const x of f) if (!flags.has(x.word_id) || flags.get(x.word_id)!.updated_at <= x.updated_at) flags.set(x.word_id, x);
     },
@@ -123,4 +129,53 @@ it("keeps history after closing the app, and separates two accounts", async () =
   const other = device(server().remote, "u2", phone.dbName);
   await other.store.init();
   expect(other.store.getState().cards.size).toBe(0);
+});
+
+const answer = (over: Partial<GrammarLog> = {}): GrammarLog => ({
+  id: crypto.randomUUID(), item_id: "pc-etre-01", topic_id: "passe-compose", pattern_id: "pc-etre", focus_id: "passe-compose", session_id: "g",
+  mode: "learn", attempt: 1, response: "x", result: "right", response_ms: 1000, device: "laptop", reviewed_at: "2026-01-05T10:00:00.000Z", ...over,
+});
+
+it("syncs grammar answers between devices", async () => {
+  const { remote } = server();
+  const phone = device(remote);
+  const laptop = device(remote);
+  await Promise.all([phone.store.init(), laptop.store.init()]);
+  await laptop.store.answerGrammar(answer());
+  await laptop.store.sync();
+  await phone.store.sync();
+  expect(phone.store.getState().patterns.get("pc-etre")).toEqual(laptop.store.getState().patterns.get("pc-etre"));
+});
+
+it("keeps vocabulary syncing, and grammar answers safe, when the grammar table is missing", async () => {
+  const { remote, logs } = server();
+  const missing = async () => { throw new MissingTable("no table"); };
+  const parts: Remote = { ...remote, pushGrammar: missing, pullGrammar: missing };
+  const phone = device(parts);
+  await phone.store.init();
+  await phone.store.answerGrammar(answer());
+  await phone.store.answer(entry(A.id));
+  await phone.store.sync();
+  expect(logs.size).toBe(1);
+  expect(phone.store.getState()).toMatchObject({ sync: "idle", grammarMissing: true, pending: 1 });
+  Object.assign(parts, { pushGrammar: remote.pushGrammar, pullGrammar: remote.pullGrammar });
+  await phone.store.sync();
+  expect(phone.store.getState()).toMatchObject({ grammarMissing: false, pending: 0 });
+});
+
+it("keeps the history of someone updating from the first version", async () => {
+  const old = await openDB("upgrade", 1, {
+    upgrade(db) {
+      db.createObjectStore("logs", { keyPath: "id" }).createIndex("pending", "pending");
+      db.createObjectStore("flags", { keyPath: "word_id" });
+      db.createObjectStore("kv");
+    },
+  });
+  await old.put("logs", { ...entry(A.id), pending: 1 });
+  await old.put("kv", "u1", "owner");
+  old.close();
+  const phone = device(server().remote, "u1", "upgrade");
+  await phone.store.init();
+  expect(phone.store.getState()).toMatchObject({ error: null, ready: true, pending: 0 });
+  expect(phone.store.getState().cards.size).toBe(1);
 });

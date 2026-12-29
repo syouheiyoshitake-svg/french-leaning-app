@@ -6,8 +6,9 @@ About 20 minutes. The steps match the AP study app. Menu names in these services
 
 1. Open the `french_learning_app` project in the [Supabase dashboard](https://supabase.com/dashboard).
 2. Go to **SQL Editor > New query**, paste all of `supabase/migrations/0001_init.sql`, and press **Run**.
-3. Check that **Table Editor** shows `review_log`, `word_flags` and `user_settings`.
-4. From **Project Settings > API Keys**, copy the **Project URL** and the **Publishable key**. This app doesn't use the secret key.
+3. Do the same with `supabase/migrations/0002_grammar.sql`.
+4. Check that **Table Editor** shows `review_log`, `word_flags`, `user_settings` and `grammar_log`.
+5. From **Project Settings > API Keys**, copy the **Project URL** and the **Publishable key**. This app doesn't use the secret key.
 
 ## 2. Google sign-in
 

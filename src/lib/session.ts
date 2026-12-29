@@ -1,6 +1,6 @@
 import { isProbablyKnown } from "./placement";
 import type { CardState } from "./srs";
-import type { Exercise, Flag, LogEntry, Settings } from "./types";
+import type { Exercise, Flag, Settings } from "./types";
 import type { Word } from "./words";
 
 /** New words pause while more reviews than this are waiting. */
@@ -110,7 +110,9 @@ export function progress(s: Session) {
 
 const MAX_ANSWER_MS = 60_000; // a phone left lying around doesn't count as study time
 
-export function stats(logs: LogEntry[], now: Date) {
+type Answer = { reviewed_at: string; response_ms: number; attempt: number; exercise?: Exercise; is_correct?: boolean };
+
+export function stats(logs: Answer[], now: Date) {
   const days = new Map<string, { answers: number; ms: number }>();
   const skill = { reading: { right: 0, all: 0 }, listening: { right: 0, all: 0 } };
   for (const l of logs) {
@@ -119,7 +121,7 @@ export function stats(logs: LogEntry[], now: Date) {
     d.answers += 1;
     d.ms += Math.min(l.response_ms, MAX_ANSWER_MS);
     days.set(k, d);
-    if (l.attempt === 1) {
+    if (l.attempt === 1 && l.exercise) {
       const s = l.exercise === "listen" ? skill.listening : skill.reading;
       s.all += 1;
       if (l.is_correct) s.right += 1;

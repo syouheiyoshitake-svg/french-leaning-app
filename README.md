@@ -1,12 +1,13 @@
 # Mot à mot
 
-A French vocabulary app for phone and laptop. Stage 1 of a larger French learning app: grammar, pronunciation, listening and a level check come later.
+A French vocabulary and grammar app for phone and laptop. Pronunciation, listening and a level test come later.
 
 ## What it does
 
 - **Short sessions** of 5, 10 or 20 words: reviews first, then up to 6 new words a day
 - **Three exercises:** read a word, hear a word, and understand it in a sentence
 - **Spaced repetition (FSRS)** at 90% target retention. Missed words come back in the same session
+- **Grammar:** a diagnostic, then one topic a week in three steps (learn, practise, mix). Answers are typed on the laptop and chosen on the phone. Missed rules come back with new sentences
 - **Works offline**, then syncs between devices
 - **Level check:** 48 real and 16 invented words, to estimate vocabulary size
 
@@ -23,9 +24,9 @@ A French vocabulary app for phone and laptop. Stage 1 of a larger French learnin
 Every answer is saved on the device first (IndexedDB) and added to an append-only log. Each word's schedule is worked out by replaying its log, so offline answers from two devices always combine to the same result.
 
 ```
-src/data/        word lists and level-check words
+src/data/        word lists, level-check words and grammar topics
 src/lib/         scheduling, sessions, storage and sync (with tests)
-src/screens/     Today, Study, Words, Progress, Settings, level check
+src/screens/     Today, Study, Grammar, Words, Progress, Settings, level check
 public/sw.js     keeps the app available offline
 supabase/        database script
 e2e/             browser test with a stand-in for Supabase
@@ -44,4 +45,4 @@ npm run typecheck
 
 ## Credits
 
-Word frequency, gender and pronunciation in `src/data/` come from [Lexique 3.83](http://www.lexique.org) (New, Pallier, Brysbaert and Ferrand), with some pronunciations corrected. Lexique is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and so is that data here. Meanings, examples and notes were written by Claude.
+Word frequency, gender and pronunciation in `src/data/` come from [Lexique 3.83](http://www.lexique.org) (New, Pallier, Brysbaert and Ferrand), with some pronunciations corrected. Lexique is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and so is that data here. Meanings, examples, notes and all grammar content were written by Claude.

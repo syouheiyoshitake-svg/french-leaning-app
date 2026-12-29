@@ -1,0 +1,422 @@
+[
+ {
+  "id": "dx-passe-compose-01",
+  "pattern": "passe-compose",
+  "kind": "choose",
+  "sentence": "Elle ___ à Paris l'été dernier.",
+  "answer": "est allée",
+  "wrong": [
+   "a allé",
+   "est aller",
+   "a allée"
+  ],
+  "en": "She went to Paris last summer.",
+  "reason": "aller takes être, and the participle agrees."
+ },
+ {
+  "id": "dx-passe-compose-02",
+  "pattern": "passe-compose",
+  "kind": "choose",
+  "sentence": "Nous ___ un bon restaurant.",
+  "answer": "avons trouvé",
+  "wrong": [
+   "sommes trouvés",
+   "avons trouver",
+   "sommes trouvé"
+  ],
+  "en": "We found a good restaurant.",
+  "reason": "trouver takes avoir."
+ },
+ {
+  "id": "dx-passe-compose-03",
+  "pattern": "passe-compose",
+  "kind": "choose",
+  "sentence": "Je ___ dormi cette nuit.",
+  "answer": "n'ai pas",
+  "wrong": [
+   "ne pas ai",
+   "ne suis pas",
+   "n'ai"
+  ],
+  "en": "I didn't sleep last night.",
+  "reason": "dormir takes avoir, with ne … pas around it."
+ },
+ {
+  "id": "dx-imparfait-01",
+  "pattern": "imparfait",
+  "kind": "choose",
+  "sentence": "Quand j'étais petite, je ___ souvent chez ma tante.",
+  "answer": "dormais",
+  "wrong": [
+   "ai dormi",
+   "dors",
+   "dormirai"
+  ],
+  "en": "When I was little, I often slept at my aunt's.",
+  "reason": "A past habit: imparfait."
+ },
+ {
+  "id": "dx-imparfait-02",
+  "pattern": "imparfait",
+  "kind": "choose",
+  "sentence": "Je prenais une douche quand le téléphone ___.",
+  "answer": "a sonné",
+  "wrong": [
+   "sonnait",
+   "sonne",
+   "est sonné"
+  ],
+  "en": "I was taking a shower when the phone rang.",
+  "reason": "The interrupting event: passé composé."
+ },
+ {
+  "id": "dx-imparfait-03",
+  "pattern": "imparfait",
+  "kind": "choose",
+  "sentence": "Avant, vous ___ à la campagne ?",
+  "answer": "habitiez",
+  "wrong": [
+   "habitez",
+   "avez habiter",
+   "habitiaient"
+  ],
+  "en": "Did you use to live in the countryside?",
+  "reason": "vous + imparfait: -iez."
+ },
+ {
+  "id": "dx-cod-01",
+  "pattern": "cod",
+  "kind": "choose",
+  "sentence": "Ces livres ? Je ___ déjà lus.",
+  "answer": "les ai",
+  "wrong": [
+   "ai les",
+   "leur ai",
+   "l'ai"
+  ],
+  "en": "These books? I've already read them.",
+  "reason": "les goes before the auxiliary."
+ },
+ {
+  "id": "dx-cod-02",
+  "pattern": "cod",
+  "kind": "choose",
+  "sentence": "Cette chemise ? Je vais ___.",
+  "answer": "l'acheter",
+  "wrong": [
+   "acheter la",
+   "lui acheter",
+   "l'achète"
+  ],
+  "en": "This shirt? I'm going to buy it.",
+  "reason": "The pronoun goes before the infinitive."
+ },
+ {
+  "id": "dx-cod-03",
+  "pattern": "cod",
+  "kind": "choose",
+  "sentence": "Ton voisin ? Je ne ___ connais pas.",
+  "answer": "le",
+  "wrong": [
+   "lui",
+   "la",
+   "les"
+  ],
+  "en": "Your neighbour? I don't know him.",
+  "reason": "connaître takes a direct object: le."
+ },
+ {
+  "id": "dx-coi-01",
+  "pattern": "coi",
+  "kind": "choose",
+  "sentence": "Mes grands-parents ? Je ___ téléphone le dimanche.",
+  "answer": "leur",
+  "wrong": [
+   "les",
+   "lui",
+   "leurs"
+  ],
+  "en": "My grandparents? I call them on Sundays.",
+  "reason": "téléphoner à quelqu'un → leur."
+ },
+ {
+  "id": "dx-coi-02",
+  "pattern": "coi",
+  "kind": "choose",
+  "sentence": "Ta femme ? Qu'est-ce que tu ___ as offert ?",
+  "answer": "lui",
+  "wrong": [
+   "l'",
+   "la",
+   "leur"
+  ],
+  "en": "Your wife? What did you give her?",
+  "reason": "offrir à quelqu'un → lui."
+ },
+ {
+  "id": "dx-coi-03",
+  "pattern": "coi",
+  "kind": "choose",
+  "sentence": "Ses enfants ? Elle ___ aide le soir.",
+  "answer": "les",
+  "wrong": [
+   "leur",
+   "lui",
+   "l'"
+  ],
+  "en": "Her children? She helps them in the evening.",
+  "reason": "aider takes a direct object: les."
+ },
+ {
+  "id": "dx-y-en-01",
+  "pattern": "y-en",
+  "kind": "choose",
+  "sentence": "Du fromage ? Non merci, je n'___ mange pas.",
+  "answer": "en",
+  "wrong": [
+   "y",
+   "le",
+   "lui"
+  ],
+  "en": "Cheese? No thanks, I don't eat any.",
+  "reason": "du + noun → en."
+ },
+ {
+  "id": "dx-y-en-02",
+  "pattern": "y-en",
+  "kind": "choose",
+  "sentence": "Tu connais ce parc ? Oui, j'___ vais chaque semaine.",
+  "answer": "y",
+  "wrong": [
+   "en",
+   "le",
+   "lui"
+  ],
+  "en": "Do you know this park? Yes, I go there every week.",
+  "reason": "A place → y."
+ },
+ {
+  "id": "dx-y-en-03",
+  "pattern": "y-en",
+  "kind": "choose",
+  "sentence": "Ce projet ? J'___ pense depuis longtemps.",
+  "answer": "y",
+  "wrong": [
+   "en",
+   "le",
+   "lui"
+  ],
+  "en": "This project? I've been thinking about it for a long time.",
+  "reason": "penser à + thing → y."
+ },
+ {
+  "id": "dx-comparatives-01",
+  "pattern": "comparatives",
+  "kind": "choose",
+  "sentence": "Ce café est ___ que l'autre.",
+  "answer": "meilleur",
+  "wrong": [
+   "plus bon",
+   "mieux",
+   "plus bien"
+  ],
+  "en": "This coffee is better than the other one.",
+  "reason": "bon → meilleur."
+ },
+ {
+  "id": "dx-comparatives-02",
+  "pattern": "comparatives",
+  "kind": "choose",
+  "sentence": "Il court ___ vite que moi.",
+  "answer": "aussi",
+  "wrong": [
+   "autant",
+   "comme",
+   "tant"
+  ],
+  "en": "He runs as fast as I do.",
+  "reason": "aussi + adjective or adverb + que."
+ },
+ {
+  "id": "dx-comparatives-03",
+  "pattern": "comparatives",
+  "kind": "choose",
+  "sentence": "C'est la ville ___ belle du pays.",
+  "answer": "la plus",
+  "wrong": [
+   "plus",
+   "le plus",
+   "la mieux"
+  ],
+  "en": "It's the most beautiful city in the country.",
+  "reason": "Superlative: la plus + adjective."
+ },
+ {
+  "id": "dx-futur-01",
+  "pattern": "futur",
+  "kind": "choose",
+  "sentence": "Demain, je ___ mes amis.",
+  "answer": "vais voir",
+  "wrong": [
+   "vais vois",
+   "va voir",
+   "vais verrai"
+  ],
+  "en": "Tomorrow I'm going to see my friends.",
+  "reason": "aller + infinitive."
+ },
+ {
+  "id": "dx-futur-02",
+  "pattern": "futur",
+  "kind": "choose",
+  "sentence": "Dans dix ans, nous ___ en France.",
+  "answer": "habiterons",
+  "wrong": [
+   "habiterions",
+   "habitons",
+   "habitions"
+  ],
+  "en": "In ten years, we'll live in France.",
+  "reason": "Futur simple with nous: -erons."
+ },
+ {
+  "id": "dx-futur-03",
+  "pattern": "futur",
+  "kind": "choose",
+  "sentence": "Quand tu ___ grand, tu comprendras.",
+  "answer": "seras",
+  "wrong": [
+   "es",
+   "étais",
+   "as été"
+  ],
+  "en": "When you're grown up, you'll understand.",
+  "reason": "After quand about the future, French uses the future."
+ },
+ {
+  "id": "dx-articles-01",
+  "pattern": "articles",
+  "kind": "choose",
+  "sentence": "Je ne bois jamais ___ café.",
+  "answer": "de",
+  "wrong": [
+   "du",
+   "le",
+   "un"
+  ],
+  "en": "I never drink coffee.",
+  "reason": "After a negative, du becomes de."
+ },
+ {
+  "id": "dx-articles-02",
+  "pattern": "articles",
+  "kind": "choose",
+  "sentence": "Elle mange ___ soupe tous les soirs.",
+  "answer": "de la",
+  "wrong": [
+   "du",
+   "des",
+   "de"
+  ],
+  "en": "She eats soup every evening.",
+  "reason": "An unspecified amount of a feminine noun: de la."
+ },
+ {
+  "id": "dx-articles-03",
+  "pattern": "articles",
+  "kind": "choose",
+  "sentence": "J'adore ___ chocolat.",
+  "answer": "le",
+  "wrong": [
+   "du",
+   "de",
+   "un"
+  ],
+  "en": "I love chocolate.",
+  "reason": "After aimer, adorer and détester, use le, la, les."
+ },
+ {
+  "id": "dx-negation-01",
+  "pattern": "negation",
+  "kind": "choose",
+  "sentence": "Il est six heures, il n'y a ___ dans le bureau.",
+  "answer": "personne",
+  "wrong": [
+   "rien",
+   "jamais",
+   "aucun"
+  ],
+  "en": "It's six o'clock, there's nobody in the office.",
+  "reason": "ne … personne means nobody."
+ },
+ {
+  "id": "dx-negation-02",
+  "pattern": "negation",
+  "kind": "choose",
+  "sentence": "Je n'ai ___ mangé ce matin.",
+  "answer": "rien",
+  "wrong": [
+   "personne",
+   "quelque chose",
+   "aucun"
+  ],
+  "en": "I didn't eat anything this morning.",
+  "reason": "ne … rien means nothing."
+ },
+ {
+  "id": "dx-negation-03",
+  "pattern": "negation",
+  "kind": "choose",
+  "sentence": "Elle a déménagé. Elle n'habite ___ ici.",
+  "answer": "plus",
+  "wrong": [
+   "jamais plus que",
+   "pas encore",
+   "rien"
+  ],
+  "en": "She moved. She doesn't live here any more.",
+  "reason": "ne … plus means not any more."
+ },
+ {
+  "id": "dx-reflexive-01",
+  "pattern": "reflexive",
+  "kind": "choose",
+  "sentence": "Le matin, nous ___ à six heures.",
+  "answer": "nous levons",
+  "wrong": [
+   "levons",
+   "se levons",
+   "nous lever"
+  ],
+  "en": "In the morning, we get up at six.",
+  "reason": "nous + nous + verb."
+ },
+ {
+  "id": "dx-reflexive-02",
+  "pattern": "reflexive",
+  "kind": "choose",
+  "sentence": "Tu dois ___ tôt ce soir.",
+  "answer": "te coucher",
+  "wrong": [
+   "se coucher",
+   "coucher toi",
+   "te couche"
+  ],
+  "en": "You have to go to bed early tonight.",
+  "reason": "The pronoun matches the subject, even before an infinitive."
+ },
+ {
+  "id": "dx-reflexive-03",
+  "pattern": "reflexive",
+  "kind": "choose",
+  "sentence": "Elles ___ rencontrées à Lyon.",
+  "answer": "se sont",
+  "wrong": [
+   "s'ont",
+   "ont",
+   "se ont"
+  ],
+  "en": "They met in Lyon.",
+  "reason": "Reflexive verbs take être."
+ }
+]

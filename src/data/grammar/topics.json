@@ -1,0 +1,3348 @@
+[
+ {
+  "id": "passe-compose",
+  "level": "A2",
+  "title": "Passé composé: avoir or être",
+  "summary": "Say what happened, with the right helper verb.",
+  "text": "Samedi, Léa *est sortie* avec ses amis. Ils *ont mangé* dans un petit restaurant, puis ils *sont allés* au cinéma. Léa *n'a pas aimé* le film. Elle *est rentrée* à minuit et elle *s'est couchée* tout de suite.",
+  "textEn": "On Saturday, Léa went out with her friends. They ate in a small restaurant, then they went to the movies. Léa didn't like the film. She got home at midnight and went to bed right away.",
+  "points": [
+   {
+    "title": "Most verbs use avoir",
+    "body": "avoir + past participle. Regular endings: -er → é, -ir → i, -re → u. Common irregular ones: fait, pris, vu, bu, écrit, reçu, eu.",
+    "examples": [
+     {
+      "fr": "J'ai fini mon livre.",
+      "en": "I finished my book."
+     },
+     {
+      "fr": "Ils ont pris le bus.",
+      "en": "They took the bus."
+     }
+    ]
+   },
+   {
+    "title": "A small group uses être",
+    "body": "Verbs of coming, going and changing state: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rentrer, rester, tomber, naître, mourir. Reflexive verbs use être too. Some of these, such as sortir and monter, switch to avoir when they have a direct object.",
+    "examples": [
+     {
+      "fr": "Elle est partie tôt.",
+      "en": "She left early."
+     },
+     {
+      "fr": "Il a sorti son téléphone.",
+      "en": "He took out his phone."
+     }
+    ]
+   },
+   {
+    "title": "With être, the participle agrees",
+    "body": "Add -e for feminine and -s for plural, to match the subject. With avoir, it does not match the subject.",
+    "examples": [
+     {
+      "fr": "Elles sont arrivées.",
+      "en": "They (women) arrived."
+     },
+     {
+      "fr": "Elles ont mangé.",
+      "en": "They (women) ate."
+     }
+    ]
+   },
+   {
+    "title": "ne … pas goes around the helper verb",
+    "body": "The participle stays outside. A reflexive pronoun comes before the helper verb.",
+    "examples": [
+     {
+      "fr": "Je n'ai pas dormi.",
+      "en": "I didn't sleep."
+     },
+     {
+      "fr": "Il ne s'est pas levé.",
+      "en": "He didn't get up."
+     }
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "id": "pc-avoir",
+    "label": "Participles with avoir"
+   },
+   {
+    "id": "pc-etre",
+    "label": "Verbs with être"
+   },
+   {
+    "id": "pc-accord",
+    "label": "Agreement with être"
+   },
+   {
+    "id": "pc-neg",
+    "label": "Negatives and reflexive verbs"
+   }
+  ],
+  "items": [
+   {
+    "id": "pc-avoir-01",
+    "pattern": "pc-avoir",
+    "kind": "choose",
+    "sentence": "Nous ___ un film hier soir.",
+    "answer": "avons regardé",
+    "wrong": [
+     "sommes regardé",
+     "avons regarder",
+     "avons regarde"
+    ],
+    "en": "We watched a film last night.",
+    "reason": "regarder takes avoir, and its participle ends in -é."
+   },
+   {
+    "id": "pc-avoir-02",
+    "pattern": "pc-avoir",
+    "kind": "choose",
+    "sentence": "Elle a ___ son téléphone dans le bus.",
+    "answer": "perdu",
+    "wrong": [
+     "perdi",
+     "perdé",
+     "perdre"
+    ],
+    "en": "She lost her phone on the bus.",
+    "reason": "Many -re verbs end in -u: perdre → perdu."
+   },
+   {
+    "id": "pc-avoir-03",
+    "pattern": "pc-avoir",
+    "kind": "choose",
+    "sentence": "J'ai ___ mes devoirs avant le dîner.",
+    "answer": "fini",
+    "wrong": [
+     "finu",
+     "finé",
+     "finir"
+    ],
+    "en": "I finished my homework before dinner.",
+    "reason": "Verbs like finir end in -i: fini."
+   },
+   {
+    "id": "pc-avoir-04",
+    "pattern": "pc-avoir",
+    "kind": "choose",
+    "sentence": "Ils ___ le train à huit heures.",
+    "answer": "ont pris",
+    "wrong": [
+     "sont pris",
+     "ont prendu",
+     "ont prendre"
+    ],
+    "en": "They took the train at eight.",
+    "reason": "prendre takes avoir and has an irregular participle: pris."
+   },
+   {
+    "id": "pc-avoir-05",
+    "pattern": "pc-avoir",
+    "kind": "type",
+    "sentence": "Tu as ___ la lettre ?",
+    "answer": "écrit",
+    "wrong": [
+     "écris",
+     "écrivé",
+     "écrire"
+    ],
+    "en": "Did you write the letter?",
+    "reason": "écrire → écrit.",
+    "hint": "écrire"
+   },
+   {
+    "id": "pc-avoir-06",
+    "pattern": "pc-avoir",
+    "kind": "type",
+    "sentence": "J'ai ___ un message ce matin.",
+    "answer": "reçu",
+    "wrong": [
+     "recevu",
+     "reçois",
+     "recevé"
+    ],
+    "en": "I got a message this morning.",
+    "reason": "recevoir → reçu, with a cedilla.",
+    "hint": "recevoir"
+   },
+   {
+    "id": "pc-avoir-07",
+    "pattern": "pc-avoir",
+    "kind": "type",
+    "sentence": "Nous avons ___ du café.",
+    "answer": "bu",
+    "wrong": [
+     "boit",
+     "buvé",
+     "boivé"
+    ],
+    "en": "We drank some coffee.",
+    "reason": "boire → bu.",
+    "hint": "boire"
+   },
+   {
+    "id": "pc-avoir-08",
+    "pattern": "pc-avoir",
+    "kind": "type",
+    "sentence": "Vous avez ___ ce film ?",
+    "answer": "vu",
+    "wrong": [
+     "voit",
+     "vi",
+     "voyé"
+    ],
+    "en": "Have you seen this film?",
+    "reason": "voir → vu.",
+    "hint": "voir"
+   },
+   {
+    "id": "pc-avoir-09",
+    "pattern": "pc-avoir",
+    "kind": "listen",
+    "sentence": "Il a fait les courses.",
+    "question": "When does this happen?",
+    "answer": "In the past",
+    "wrong": [
+     "Now",
+     "In the future"
+    ],
+    "en": "He did the shopping.",
+    "reason": "\"a fait\" is avoir + participle, so it's past."
+   },
+   {
+    "id": "pc-avoir-10",
+    "pattern": "pc-avoir",
+    "kind": "meaning",
+    "sentence": "J'ai travaillé à Paris.",
+    "question": "What does it mean?",
+    "answer": "I worked in Paris.",
+    "wrong": [
+     "I work in Paris.",
+     "I'm going to work in Paris.",
+     "I would like to work in Paris."
+    ],
+    "en": "I worked in Paris.",
+    "reason": "avoir + participle describes something finished."
+   },
+   {
+    "id": "pc-etre-01",
+    "pattern": "pc-etre",
+    "kind": "choose",
+    "sentence": "Ma sœur ___ à midi.",
+    "answer": "est arrivée",
+    "wrong": [
+     "a arrivé",
+     "a arrivée",
+     "est arriver"
+    ],
+    "en": "My sister arrived at noon.",
+    "reason": "arriver takes être."
+   },
+   {
+    "id": "pc-etre-02",
+    "pattern": "pc-etre",
+    "kind": "choose",
+    "sentence": "Je ___ en France en 2019.",
+    "answer": "suis allé",
+    "wrong": [
+     "ai allé",
+     "suis aller",
+     "vais allé"
+    ],
+    "en": "I went to France in 2019.",
+    "reason": "aller takes être, followed by the participle."
+   },
+   {
+    "id": "pc-etre-03",
+    "pattern": "pc-etre",
+    "kind": "choose",
+    "sentence": "Ils ___ très tard.",
+    "answer": "sont rentrés",
+    "wrong": [
+     "ont rentré",
+     "ont rentrés",
+     "sont rentrer"
+    ],
+    "en": "They got home very late.",
+    "reason": "rentrer (to go home) takes être."
+   },
+   {
+    "id": "pc-etre-04",
+    "pattern": "pc-etre",
+    "kind": "choose",
+    "sentence": "Le train ___ à l'heure.",
+    "answer": "est parti",
+    "wrong": [
+     "a parti",
+     "est partir",
+     "a partir"
+    ],
+    "en": "The train left on time.",
+    "reason": "partir takes être."
+   },
+   {
+    "id": "pc-etre-05",
+    "pattern": "pc-etre",
+    "kind": "choose",
+    "sentence": "Mon grand-père ___ au Japon.",
+    "answer": "est né",
+    "wrong": [
+     "a né",
+     "est naître",
+     "a naître"
+    ],
+    "en": "My grandfather was born in Japan.",
+    "reason": "naître takes être: il est né."
+   },
+   {
+    "id": "pc-etre-06",
+    "pattern": "pc-etre",
+    "kind": "choose",
+    "sentence": "Nous ___ la maison à huit heures.",
+    "answer": "avons quitté",
+    "wrong": [
+     "sommes quittés",
+     "sommes quitté",
+     "avons quitter"
+    ],
+    "en": "We left the house at eight.",
+    "reason": "quitter has a direct object (la maison), so it takes avoir, unlike partir."
+   },
+   {
+    "id": "pc-etre-07",
+    "pattern": "pc-etre",
+    "kind": "type",
+    "sentence": "Elle ___ restée à la maison.",
+    "answer": "est",
+    "wrong": [
+     "a",
+     "es",
+     "ai"
+    ],
+    "en": "She stayed at home.",
+    "reason": "rester takes être, even though nothing moves.",
+    "hint": "être ou avoir"
+   },
+   {
+    "id": "pc-etre-08",
+    "pattern": "pc-etre",
+    "kind": "type",
+    "sentence": "Nous ___ descendus à la gare.",
+    "answer": "sommes",
+    "wrong": [
+     "avons",
+     "êtes",
+     "sont"
+    ],
+    "en": "We got off at the station.",
+    "reason": "descendre (to get off) takes être.",
+    "hint": "être ou avoir"
+   },
+   {
+    "id": "pc-etre-09",
+    "pattern": "pc-etre",
+    "kind": "type",
+    "sentence": "Paul ___ tombé dans l'escalier.",
+    "answer": "est",
+    "wrong": [
+     "a",
+     "es",
+     "ai"
+    ],
+    "en": "Paul fell on the stairs.",
+    "reason": "tomber takes être.",
+    "hint": "être ou avoir"
+   },
+   {
+    "id": "pc-etre-10",
+    "pattern": "pc-etre",
+    "kind": "listen",
+    "sentence": "Elles sont sorties hier soir.",
+    "question": "Who went out?",
+    "answer": "Several women",
+    "wrong": [
+     "One woman",
+     "One man",
+     "Several men"
+    ],
+    "en": "They went out last night.",
+    "reason": "\"Elles sont\" is feminine plural. One woman would be \"Elle est\"."
+   },
+   {
+    "id": "pc-accord-01",
+    "pattern": "pc-accord",
+    "kind": "choose",
+    "sentence": "Marie est ___ en retard.",
+    "answer": "arrivée",
+    "wrong": [
+     "arrivé",
+     "arrivés",
+     "arrivées"
+    ],
+    "en": "Marie arrived late.",
+    "reason": "With être, the participle agrees: one woman, so add -e."
+   },
+   {
+    "id": "pc-accord-02",
+    "pattern": "pc-accord",
+    "kind": "choose",
+    "sentence": "Mes frères sont ___ au cinéma.",
+    "answer": "allés",
+    "wrong": [
+     "allé",
+     "allée",
+     "allées"
+    ],
+    "en": "My brothers went to the movies.",
+    "reason": "Masculine plural: add -s."
+   },
+   {
+    "id": "pc-accord-03",
+    "pattern": "pc-accord",
+    "kind": "choose",
+    "sentence": "Les deux filles sont ___ à l'école.",
+    "answer": "restées",
+    "wrong": [
+     "resté",
+     "restés",
+     "restée"
+    ],
+    "en": "The two girls stayed at school.",
+    "reason": "Feminine plural: add -es."
+   },
+   {
+    "id": "pc-accord-04",
+    "pattern": "pc-accord",
+    "kind": "choose",
+    "sentence": "Paul et Julie sont ___ ensemble.",
+    "answer": "venus",
+    "wrong": [
+     "venu",
+     "venue",
+     "venues"
+    ],
+    "en": "Paul and Julie came together.",
+    "reason": "A mixed group counts as masculine plural."
+   },
+   {
+    "id": "pc-accord-05",
+    "pattern": "pc-accord",
+    "kind": "choose",
+    "sentence": "Elle a ___ une pomme.",
+    "answer": "mangé",
+    "wrong": [
+     "mangée",
+     "mangés",
+     "mangées"
+    ],
+    "en": "She ate an apple.",
+    "reason": "With avoir, the participle doesn't agree with the subject."
+   },
+   {
+    "id": "pc-accord-06",
+    "pattern": "pc-accord",
+    "kind": "type",
+    "sentence": "Ma mère est ___ à six heures.",
+    "answer": "partie",
+    "wrong": [
+     "parti",
+     "partis",
+     "parties"
+    ],
+    "en": "My mother left at six.",
+    "reason": "One woman, with être: add -e.",
+    "hint": "partir"
+   },
+   {
+    "id": "pc-accord-07",
+    "pattern": "pc-accord",
+    "kind": "type",
+    "sentence": "Les enfants sont ___ dans le jardin.",
+    "answer": "tombés",
+    "wrong": [
+     "tombé",
+     "tombée",
+     "tombées"
+    ],
+    "en": "The children fell in the garden.",
+    "reason": "Masculine plural, with être: add -s.",
+    "hint": "tomber"
+   },
+   {
+    "id": "pc-accord-08",
+    "pattern": "pc-accord",
+    "kind": "type",
+    "sentence": "Mes amies sont ___ hier.",
+    "answer": "arrivées",
+    "wrong": [
+     "arrivé",
+     "arrivée",
+     "arrivés"
+    ],
+    "en": "My (female) friends arrived yesterday.",
+    "reason": "amies is feminine plural: add -es.",
+    "hint": "arriver"
+   },
+   {
+    "id": "pc-accord-09",
+    "pattern": "pc-accord",
+    "kind": "meaning",
+    "sentence": "Je suis rentrée tard.",
+    "question": "Who is speaking?",
+    "answer": "A woman",
+    "wrong": [
+     "A man",
+     "Several people",
+     "You can't tell"
+    ],
+    "en": "I got home late.",
+    "reason": "The extra -e on rentrée shows that \"je\" is a woman."
+   },
+   {
+    "id": "pc-accord-10",
+    "pattern": "pc-accord",
+    "kind": "meaning",
+    "sentence": "Vous êtes arrivés ?",
+    "question": "Who is the question for?",
+    "answer": "Several people",
+    "wrong": [
+     "One man",
+     "One woman"
+    ],
+    "en": "Have you arrived?",
+    "reason": "The -s on arrivés shows that \"vous\" is more than one person."
+   },
+   {
+    "id": "pc-neg-01",
+    "pattern": "pc-neg",
+    "kind": "choose",
+    "sentence": "Je ___ compris la question.",
+    "answer": "n'ai pas",
+    "wrong": [
+     "ne pas ai",
+     "n'ai",
+     "ai ne pas"
+    ],
+    "en": "I didn't understand the question.",
+    "reason": "ne … pas goes around the auxiliary, not the participle."
+   },
+   {
+    "id": "pc-neg-02",
+    "pattern": "pc-neg",
+    "kind": "choose",
+    "sentence": "Elle ___ venue à la fête.",
+    "answer": "n'est pas",
+    "wrong": [
+     "ne pas est",
+     "n'a pas",
+     "est ne pas"
+    ],
+    "en": "She didn't come to the party.",
+    "reason": "venir takes être, and ne … pas goes around it."
+   },
+   {
+    "id": "pc-neg-03",
+    "pattern": "pc-neg",
+    "kind": "choose",
+    "sentence": "Hier, nous ___ à sept heures.",
+    "answer": "nous sommes levés",
+    "wrong": [
+     "nous avons levés",
+     "sommes nous levés",
+     "nous sommes lever"
+    ],
+    "en": "Yesterday we got up at seven.",
+    "reason": "Reflexive verbs take être: nous nous sommes levés."
+   },
+   {
+    "id": "pc-neg-04",
+    "pattern": "pc-neg",
+    "kind": "choose",
+    "sentence": "Ils ne ___ pas couchés tard.",
+    "answer": "se sont",
+    "wrong": [
+     "sont se",
+     "se ont",
+     "ont se"
+    ],
+    "en": "They didn't go to bed late.",
+    "reason": "se comes before the auxiliary, and the auxiliary is être."
+   },
+   {
+    "id": "pc-neg-05",
+    "pattern": "pc-neg",
+    "kind": "choose",
+    "sentence": "Tu ___ trompé de bus ?",
+    "answer": "t'es",
+    "wrong": [
+     "t'as",
+     "te as",
+     "es te"
+    ],
+    "en": "Did you take the wrong bus?",
+    "reason": "se tromper is reflexive, so it takes être: tu t'es trompé."
+   },
+   {
+    "id": "pc-neg-06",
+    "pattern": "pc-neg",
+    "kind": "type",
+    "sentence": "Elle s'est ___ à l'école.",
+    "answer": "inscrite",
+    "wrong": [
+     "inscrit",
+     "inscrits",
+     "inscrire"
+    ],
+    "en": "She enrolled at the school.",
+    "reason": "inscrire → inscrit, plus -e for a woman.",
+    "hint": "inscrire"
+   },
+   {
+    "id": "pc-neg-07",
+    "pattern": "pc-neg",
+    "kind": "type",
+    "sentence": "Je n'ai pas ___ le temps.",
+    "answer": "eu",
+    "wrong": [
+     "ai",
+     "avoir",
+     "avu"
+    ],
+    "en": "I didn't have time.",
+    "reason": "avoir → eu.",
+    "hint": "avoir"
+   },
+   {
+    "id": "pc-neg-08",
+    "pattern": "pc-neg",
+    "kind": "type",
+    "sentence": "Il ne s'est pas ___ ce matin.",
+    "answer": "rasé",
+    "wrong": [
+     "raser",
+     "rasée",
+     "rase"
+    ],
+    "en": "He didn't shave this morning.",
+    "reason": "raser → rasé, with no extra letter for a man.",
+    "hint": "raser"
+   },
+   {
+    "id": "pc-neg-09",
+    "pattern": "pc-neg",
+    "kind": "listen",
+    "sentence": "Elle n'a pas téléphoné.",
+    "question": "Did she call?",
+    "answer": "No",
+    "wrong": [
+     "Yes",
+     "Yes, twice"
+    ],
+    "en": "She didn't call.",
+    "reason": "\"n'a pas\" around the participle makes it negative."
+   },
+   {
+    "id": "pc-neg-10",
+    "pattern": "pc-neg",
+    "kind": "meaning",
+    "sentence": "Ils ne sont pas encore arrivés.",
+    "question": "Where are they?",
+    "answer": "Not here yet",
+    "wrong": [
+     "Already here",
+     "Already gone",
+     "Never coming"
+    ],
+    "en": "They haven't arrived yet.",
+    "reason": "ne … pas encore means \"not yet\"."
+   }
+  ]
+ },
+ {
+  "id": "imparfait",
+  "level": "A2",
+  "title": "Imparfait or passé composé?",
+  "summary": "Tell a story: the scene, and what happened in it.",
+  "text": "Hier soir, il *pleuvait* et j'*étais* fatigué. Je *lisais* sur le canapé quand quelqu'un *a frappé* à la porte. J'*ai ouvert* : c'*était* mon voisin. Il *avait* froid et il *ne trouvait pas* ses clés.",
+  "textEn": "Last night it was raining and I was tired. I was reading on the couch when someone knocked at the door. I opened it: it was my neighbour. He was cold and he couldn't find his keys.",
+  "points": [
+   {
+    "title": "How to form the imparfait",
+    "body": "Take the nous form of the present, drop -ons, and add -ais, -ais, -ait, -ions, -iez, -aient. Only être has a special stem: ét-.",
+    "examples": [
+     {
+      "fr": "nous buvons → je buvais",
+      "en": "we drink → I was drinking"
+     },
+     {
+      "fr": "être → ils étaient",
+      "en": "to be → they were"
+     }
+    ]
+   },
+   {
+    "title": "Imparfait: the scene",
+    "body": "Use it for habits, descriptions, feelings, weather and actions in progress. Clues: avant, chaque jour, à l'époque.",
+    "examples": [
+     {
+      "fr": "Avant, je fumais.",
+      "en": "I used to smoke."
+     },
+     {
+      "fr": "La rue était calme.",
+      "en": "The street was quiet."
+     }
+    ]
+   },
+   {
+    "title": "Passé composé: the event",
+    "body": "Use it for something that happened once or finished, one event after another, or a period with a clear end. Clues: hier, soudain, puis, pendant deux ans.",
+    "examples": [
+     {
+      "fr": "Soudain, il est tombé.",
+      "en": "Suddenly he fell."
+     },
+     {
+      "fr": "J'ai habité deux ans à Lyon.",
+      "en": "I lived in Lyon for two years."
+     }
+    ]
+   },
+   {
+    "title": "Together",
+    "body": "The imparfait is what was going on. The passé composé is what interrupts it or moves the story on.",
+    "examples": [
+     {
+      "fr": "Je dormais quand tu as appelé.",
+      "en": "I was sleeping when you called."
+     }
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "id": "im-form",
+    "label": "Forming the imparfait"
+   },
+   {
+    "id": "im-habit",
+    "label": "Habits and descriptions"
+   },
+   {
+    "id": "pc-event",
+    "label": "Finished events"
+   },
+   {
+    "id": "im-both",
+    "label": "Both in one sentence"
+   }
+  ],
+  "items": [
+   {
+    "id": "im-form-01",
+    "pattern": "im-form",
+    "kind": "choose",
+    "sentence": "Quand tu étais petit, tu ___ tes devoirs le soir.",
+    "answer": "faisais",
+    "wrong": [
+     "faisait",
+     "faisaient",
+     "fais"
+    ],
+    "en": "When you were little, you did your homework in the evening.",
+    "reason": "With tu, the imparfait ends in -ais."
+   },
+   {
+    "id": "im-form-02",
+    "pattern": "im-form",
+    "kind": "choose",
+    "sentence": "À l'époque, on ___ souvent au restaurant.",
+    "answer": "mangeait",
+    "wrong": [
+     "mangait",
+     "mangeais",
+     "mangeaient"
+    ],
+    "en": "Back then, we often ate at restaurants.",
+    "reason": "on takes -ait, and manger keeps its e so the g stays soft."
+   },
+   {
+    "id": "im-form-03",
+    "pattern": "im-form",
+    "kind": "choose",
+    "sentence": "Autrefois, les magasins ___ à dix-huit heures.",
+    "answer": "fermaient",
+    "wrong": [
+     "fermait",
+     "fermais",
+     "ferment"
+    ],
+    "en": "Shops used to close at 6 p.m.",
+    "reason": "Plural subject: -aient. It sounds the same as -ait."
+   },
+   {
+    "id": "im-form-04",
+    "pattern": "im-form",
+    "kind": "choose",
+    "sentence": "L'année dernière, nous ___ le français ensemble.",
+    "answer": "étudiions",
+    "wrong": [
+     "étudions",
+     "étudiaient",
+     "étudiez"
+    ],
+    "en": "Last year, we were studying French together.",
+    "reason": "The stem étudi- plus -ions gives a double i."
+   },
+   {
+    "id": "im-form-05",
+    "pattern": "im-form",
+    "kind": "type",
+    "sentence": "Avant, nous ___ dans une petite maison.",
+    "answer": "habitions",
+    "wrong": [
+     "habitons",
+     "habitiez",
+     "habiterons"
+    ],
+    "en": "We used to live in a small house.",
+    "reason": "nous + imparfait: -ions.",
+    "hint": "habiter, imparfait"
+   },
+   {
+    "id": "im-form-06",
+    "pattern": "im-form",
+    "kind": "type",
+    "sentence": "Quand j'étais petit, je ___ du lait.",
+    "answer": "buvais",
+    "wrong": [
+     "bois",
+     "boivais",
+     "buvait"
+    ],
+    "en": "When I was little, I drank milk.",
+    "reason": "Take the nous form: nous buvons → je buvais.",
+    "hint": "boire, imparfait"
+   },
+   {
+    "id": "im-form-07",
+    "pattern": "im-form",
+    "kind": "type",
+    "sentence": "Avant, ils ___ toujours en retard.",
+    "answer": "étaient",
+    "wrong": [
+     "sont",
+     "était",
+     "étiez"
+    ],
+    "en": "They were always late before.",
+    "reason": "être has a special stem: ét-.",
+    "hint": "être, imparfait"
+   },
+   {
+    "id": "im-form-08",
+    "pattern": "im-form",
+    "kind": "type",
+    "sentence": "Vous ___ quel âge en 2010 ?",
+    "answer": "aviez",
+    "wrong": [
+     "avez",
+     "aviaient",
+     "avait"
+    ],
+    "en": "How old were you in 2010?",
+    "reason": "vous + imparfait: -iez.",
+    "hint": "avoir, imparfait"
+   },
+   {
+    "id": "im-form-09",
+    "pattern": "im-form",
+    "kind": "listen",
+    "sentence": "Il travaillait à la banque.",
+    "question": "What does it mean?",
+    "answer": "He used to work at the bank.",
+    "wrong": [
+     "He works at the bank.",
+     "He's going to work at the bank.",
+     "He will work at the bank."
+    ],
+    "en": "He used to work at the bank.",
+    "reason": "travaillait has the imparfait ending -ait."
+   },
+   {
+    "id": "im-form-10",
+    "pattern": "im-form",
+    "kind": "meaning",
+    "sentence": "Nous parlions français.",
+    "question": "When is this?",
+    "answer": "In the past",
+    "wrong": [
+     "Now",
+     "In the future"
+    ],
+    "en": "We spoke French.",
+    "reason": "parlions is imparfait. The present is parlons."
+   },
+   {
+    "id": "im-habit-01",
+    "pattern": "im-habit",
+    "kind": "choose",
+    "sentence": "Quand j'étais enfant, je ___ au football tous les jours.",
+    "answer": "jouais",
+    "wrong": [
+     "ai joué",
+     "joue",
+     "jouerai"
+    ],
+    "en": "When I was a child, I played soccer every day.",
+    "reason": "A repeated habit in the past takes the imparfait."
+   },
+   {
+    "id": "im-habit-02",
+    "pattern": "im-habit",
+    "kind": "choose",
+    "sentence": "Avant, elle ___ les cheveux longs.",
+    "answer": "avait",
+    "wrong": [
+     "a eu",
+     "a",
+     "aura"
+    ],
+    "en": "She used to have long hair.",
+    "reason": "How something was, with no clear end: imparfait."
+   },
+   {
+    "id": "im-habit-03",
+    "pattern": "im-habit",
+    "kind": "choose",
+    "sentence": "Quand je suis sorti, il ___ froid.",
+    "answer": "faisait",
+    "wrong": [
+     "a fait",
+     "fait",
+     "fera"
+    ],
+    "en": "When I went out, it was cold.",
+    "reason": "Weather as the background takes the imparfait."
+   },
+   {
+    "id": "im-habit-04",
+    "pattern": "im-habit",
+    "kind": "choose",
+    "sentence": "La maison ___ grande et il y avait un jardin.",
+    "answer": "était",
+    "wrong": [
+     "a été",
+     "est",
+     "sera"
+    ],
+    "en": "The house was big and there was a garden.",
+    "reason": "Descriptions in the past take the imparfait."
+   },
+   {
+    "id": "im-habit-05",
+    "pattern": "im-habit",
+    "kind": "choose",
+    "sentence": "Quand j'étais jeune, nous ___ à la mer chaque été.",
+    "answer": "allions",
+    "wrong": [
+     "sommes allés",
+     "allons",
+     "irons"
+    ],
+    "en": "When I was young, we went to the sea every summer.",
+    "reason": "\"chaque été\" shows a habit: imparfait."
+   },
+   {
+    "id": "im-habit-06",
+    "pattern": "im-habit",
+    "kind": "type",
+    "sentence": "Avant, il ___ dix cigarettes par jour.",
+    "answer": "fumait",
+    "wrong": [
+     "a fumé",
+     "fume",
+     "fumera"
+    ],
+    "en": "He used to smoke ten cigarettes a day.",
+    "reason": "\"Avant\" plus a habit: imparfait.",
+    "hint": "fumer"
+   },
+   {
+    "id": "im-habit-07",
+    "pattern": "im-habit",
+    "kind": "type",
+    "sentence": "À l'époque, on n'___ pas Internet.",
+    "answer": "avait",
+    "wrong": [
+     "a eu",
+     "a",
+     "aura"
+    ],
+    "en": "Back then, we didn't have the Internet.",
+    "reason": "How things were in general: imparfait.",
+    "hint": "avoir"
+   },
+   {
+    "id": "im-habit-08",
+    "pattern": "im-habit",
+    "kind": "meaning",
+    "sentence": "Le samedi, elle faisait le marché.",
+    "question": "How often did she go?",
+    "answer": "Every Saturday, in the past",
+    "wrong": [
+     "Once, last Saturday",
+     "Every Saturday, now",
+     "She will go next Saturday"
+    ],
+    "en": "She used to go to the market on Saturdays.",
+    "reason": "\"Le samedi\" plus the imparfait means a past habit."
+   },
+   {
+    "id": "im-habit-09",
+    "pattern": "im-habit",
+    "kind": "meaning",
+    "sentence": "Il lisait beaucoup.",
+    "question": "What does it mean?",
+    "answer": "He used to read a lot.",
+    "wrong": [
+     "He reads a lot.",
+     "He read one long book yesterday.",
+     "He's going to read a lot."
+    ],
+    "en": "He used to read a lot.",
+    "reason": "The imparfait often means \"used to\"."
+   },
+   {
+    "id": "im-habit-10",
+    "pattern": "im-habit",
+    "kind": "listen",
+    "sentence": "Avant, j'habitais à la campagne.",
+    "question": "Where does the speaker live now?",
+    "answer": "Probably not in the countryside",
+    "wrong": [
+     "Still in the countryside",
+     "In the countryside, since yesterday"
+    ],
+    "en": "I used to live in the countryside.",
+    "reason": "\"Avant\" with the imparfait suggests that it has changed."
+   },
+   {
+    "id": "pc-event-01",
+    "pattern": "pc-event",
+    "kind": "choose",
+    "sentence": "Soudain, le téléphone ___.",
+    "answer": "a sonné",
+    "wrong": [
+     "sonnait",
+     "est sonné",
+     "sonnera"
+    ],
+    "en": "Suddenly, the phone rang.",
+    "reason": "\"Soudain\" marks a single event: passé composé."
+   },
+   {
+    "id": "pc-event-02",
+    "pattern": "pc-event",
+    "kind": "choose",
+    "sentence": "Hier, ___ trois courriels.",
+    "answer": "j'ai envoyé",
+    "wrong": [
+     "j'envoyais",
+     "j'envoie",
+     "je suis envoyé"
+    ],
+    "en": "I sent three emails yesterday.",
+    "reason": "A counted, finished action: passé composé."
+   },
+   {
+    "id": "pc-event-03",
+    "pattern": "pc-event",
+    "kind": "choose",
+    "sentence": "Elle ___ Paris en 2015.",
+    "answer": "a quitté",
+    "wrong": [
+     "quittait",
+     "quittera",
+     "est quittée"
+    ],
+    "en": "She left Paris in 2015.",
+    "reason": "One event at a clear date: passé composé."
+   },
+   {
+    "id": "pc-event-04",
+    "pattern": "pc-event",
+    "kind": "choose",
+    "sentence": "Nous ___ trois ans à Lyon, puis nous sommes partis.",
+    "answer": "avons habité",
+    "wrong": [
+     "habitions",
+     "habitons",
+     "habiterons"
+    ],
+    "en": "We lived in Lyon for three years, then we left.",
+    "reason": "A period with a clear length and end takes the passé composé."
+   },
+   {
+    "id": "pc-event-05",
+    "pattern": "pc-event",
+    "kind": "choose",
+    "sentence": "Tout à coup, il ___ à pleuvoir.",
+    "answer": "a commencé",
+    "wrong": [
+     "commençait",
+     "est commencé",
+     "commencera"
+    ],
+    "en": "Suddenly it started to rain.",
+    "reason": "\"Tout à coup\" marks a sudden event: passé composé."
+   },
+   {
+    "id": "pc-event-06",
+    "pattern": "pc-event",
+    "kind": "type",
+    "sentence": "La semaine dernière, ils ___ une voiture.",
+    "answer": "ont acheté",
+    "wrong": [
+     "achetaient",
+     "achètent",
+     "sont acheté"
+    ],
+    "en": "They bought a car last week.",
+    "reason": "One finished event: passé composé with avoir.",
+    "hint": "acheter"
+   },
+   {
+    "id": "pc-event-07",
+    "pattern": "pc-event",
+    "kind": "type",
+    "sentence": "Ce matin, elle ___ son bus.",
+    "answer": "a manqué",
+    "wrong": [
+     "manquait",
+     "manque",
+     "est manquée"
+    ],
+    "en": "She missed her bus this morning.",
+    "reason": "One finished event: passé composé.",
+    "hint": "manquer"
+   },
+   {
+    "id": "pc-event-08",
+    "pattern": "pc-event",
+    "kind": "type",
+    "sentence": "D'abord, nous ___, puis nous sommes sortis.",
+    "answer": "avons mangé",
+    "wrong": [
+     "mangions",
+     "mangeons",
+     "sommes mangés"
+    ],
+    "en": "First we ate, then we went out.",
+    "reason": "Events one after another take the passé composé.",
+    "hint": "manger"
+   },
+   {
+    "id": "pc-event-09",
+    "pattern": "pc-event",
+    "kind": "meaning",
+    "sentence": "J'ai vécu deux ans au Canada.",
+    "question": "Does the speaker still live there?",
+    "answer": "No, that period is over",
+    "wrong": [
+     "Yes, for two years now",
+     "No, but they're moving there soon"
+    ],
+    "en": "I lived in Canada for two years.",
+    "reason": "The passé composé closes the period. \"Still\" would be: Je vis au Canada depuis deux ans."
+   },
+   {
+    "id": "pc-event-10",
+    "pattern": "pc-event",
+    "kind": "listen",
+    "sentence": "Il a plu toute la nuit.",
+    "question": "What does it mean?",
+    "answer": "It rained all night.",
+    "wrong": [
+     "It's raining tonight.",
+     "It will rain all night.",
+     "It rains every night."
+    ],
+    "en": "It rained all night.",
+    "reason": "\"a plu\" is the passé composé of pleuvoir."
+   },
+   {
+    "id": "im-both-01",
+    "pattern": "im-both",
+    "kind": "choose",
+    "sentence": "Je dormais quand tu ___.",
+    "answer": "as appelé",
+    "wrong": [
+     "appelais",
+     "appelles",
+     "es appelé"
+    ],
+    "en": "I was sleeping when you called.",
+    "reason": "The event that interrupts takes the passé composé."
+   },
+   {
+    "id": "im-both-02",
+    "pattern": "im-both",
+    "kind": "choose",
+    "sentence": "Pendant que je ___ la cuisine, il a téléphoné.",
+    "answer": "faisais",
+    "wrong": [
+     "ai fait",
+     "fais",
+     "ferai"
+    ],
+    "en": "While I was cooking, he called.",
+    "reason": "The action in progress takes the imparfait."
+   },
+   {
+    "id": "im-both-03",
+    "pattern": "im-both",
+    "kind": "choose",
+    "sentence": "Il pleuvait, alors nous ___ un taxi.",
+    "answer": "avons pris",
+    "wrong": [
+     "prenions",
+     "prenons",
+     "sommes pris"
+    ],
+    "en": "It was raining, so we took a taxi.",
+    "reason": "The rain is the background. Taking the taxi is the event."
+   },
+   {
+    "id": "im-both-04",
+    "pattern": "im-both",
+    "kind": "choose",
+    "sentence": "Elle ___ fatiguée, donc elle est rentrée.",
+    "answer": "était",
+    "wrong": [
+     "a été",
+     "est",
+     "sera"
+    ],
+    "en": "She was tired, so she went home.",
+    "reason": "A state that explains an event takes the imparfait."
+   },
+   {
+    "id": "im-both-05",
+    "pattern": "im-both",
+    "kind": "choose",
+    "sentence": "Quand je suis arrivé, ils ___ depuis une heure.",
+    "answer": "attendaient",
+    "wrong": [
+     "ont attendu",
+     "attendent",
+     "attendront"
+    ],
+    "en": "When I arrived, they had been waiting for an hour.",
+    "reason": "Already in progress at that moment: imparfait."
+   },
+   {
+    "id": "im-both-06",
+    "pattern": "im-both",
+    "kind": "type",
+    "sentence": "Nous regardions la télé quand il ___.",
+    "answer": "est arrivé",
+    "wrong": [
+     "arrivait",
+     "a arrivé",
+     "arrive"
+    ],
+    "en": "We were watching TV when he arrived.",
+    "reason": "The interrupting event: passé composé, with être.",
+    "hint": "arriver"
+   },
+   {
+    "id": "im-both-07",
+    "pattern": "im-both",
+    "kind": "type",
+    "sentence": "Je ___ dans la rue quand j'ai vu Paul.",
+    "answer": "marchais",
+    "wrong": [
+     "ai marché",
+     "marche",
+     "marcherai"
+    ],
+    "en": "I was walking in the street when I saw Paul.",
+    "reason": "The action in progress: imparfait.",
+    "hint": "marcher"
+   },
+   {
+    "id": "im-both-08",
+    "pattern": "im-both",
+    "kind": "type",
+    "sentence": "Comme il ___ beau, on est allés au parc.",
+    "answer": "faisait",
+    "wrong": [
+     "a fait",
+     "fait",
+     "fera"
+    ],
+    "en": "As the weather was nice, we went to the park.",
+    "reason": "Weather as the background: imparfait.",
+    "hint": "faire"
+   },
+   {
+    "id": "im-both-09",
+    "pattern": "im-both",
+    "kind": "meaning",
+    "sentence": "Quand elle est entrée, il partait.",
+    "question": "What was he doing?",
+    "answer": "He was just leaving.",
+    "wrong": [
+     "He had left long before.",
+     "He left an hour later.",
+     "He was sleeping."
+    ],
+    "en": "When she came in, he was leaving.",
+    "reason": "partait (imparfait) was already in progress when she came in."
+   },
+   {
+    "id": "im-both-10",
+    "pattern": "im-both",
+    "kind": "meaning",
+    "sentence": "Quand elle est entrée, il est parti.",
+    "question": "What happened first?",
+    "answer": "She came in",
+    "wrong": [
+     "He left",
+     "He was already leaving"
+    ],
+    "en": "When she came in, he left.",
+    "reason": "Two passé composé verbs: one event, then the next."
+   }
+  ]
+ },
+ {
+  "id": "cod",
+  "level": "A2",
+  "title": "Direct object pronouns: le, la, les",
+  "summary": "Stop repeating the noun: \"I see it\", \"I know them\".",
+  "text": "Tu as vu mon téléphone ? Je *le* cherche depuis ce matin. Je *l'*ai posé sur la table, mais je ne *le* trouve plus. Et mes clés ? Je vais *les* perdre aussi !",
+  "textEn": "Have you seen my phone? I've been looking for it since this morning. I put it on the table, but I can't find it any more. And my keys? I'm going to lose them too!",
+  "points": [
+   {
+    "title": "Which pronoun",
+    "body": "le for masculine, la for feminine, les for plural, for people and things. le and la become l' before a vowel sound. For people in the conversation: me, te, nous, vous.",
+    "examples": [
+     {
+      "fr": "Marie ? Je la connais.",
+      "en": "Marie? I know her."
+     },
+     {
+      "fr": "Ce sac ? Je l'adore.",
+      "en": "This bag? I love it."
+     }
+    ]
+   },
+   {
+    "title": "Where it goes",
+    "body": "Just before the verb, inside ne … pas. Only a positive command puts it after, with a hyphen.",
+    "examples": [
+     {
+      "fr": "Je ne le veux pas.",
+      "en": "I don't want it."
+     },
+     {
+      "fr": "Prends-le !",
+      "en": "Take it!"
+     }
+    ]
+   },
+   {
+    "title": "In the passé composé",
+    "body": "Before the helper verb. The participle then agrees with the pronoun.",
+    "examples": [
+     {
+      "fr": "La lettre ? Je l'ai envoyée.",
+      "en": "The letter? I sent it."
+     },
+     {
+      "fr": "Les clés ? Je les ai perdues.",
+      "en": "The keys? I lost them."
+     }
+    ]
+   },
+   {
+    "title": "With two verbs",
+    "body": "Before the infinitive it belongs to.",
+    "examples": [
+     {
+      "fr": "Je vais le lire.",
+      "en": "I'm going to read it."
+     },
+     {
+      "fr": "Tu peux les prendre.",
+      "en": "You can take them."
+     }
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "id": "cod-choice",
+    "label": "le, la, l' or les"
+   },
+   {
+    "id": "cod-place",
+    "label": "Where the pronoun goes"
+   },
+   {
+    "id": "cod-pc",
+    "label": "In the passé composé"
+   },
+   {
+    "id": "cod-inf",
+    "label": "With two verbs"
+   }
+  ],
+  "items": [
+   {
+    "id": "cod-choice-01",
+    "pattern": "cod-choice",
+    "kind": "choose",
+    "sentence": "Tu connais Marie ? Oui, je ___ connais bien.",
+    "answer": "la",
+    "wrong": [
+     "le",
+     "lui",
+     "les"
+    ],
+    "en": "Do you know Marie? Yes, I know her well.",
+    "reason": "Marie is feminine: la."
+   },
+   {
+    "id": "cod-choice-02",
+    "pattern": "cod-choice",
+    "kind": "choose",
+    "sentence": "Où sont mes clés ? Je ne ___ trouve pas.",
+    "answer": "les",
+    "wrong": [
+     "la",
+     "leur",
+     "le"
+    ],
+    "en": "Where are my keys? I can't find them.",
+    "reason": "clés is plural: les."
+   },
+   {
+    "id": "cod-choice-03",
+    "pattern": "cod-choice",
+    "kind": "choose",
+    "sentence": "Ce film est super. Je ___ recommande.",
+    "answer": "le",
+    "wrong": [
+     "la",
+     "lui",
+     "les"
+    ],
+    "en": "This film is great. I recommend it.",
+    "reason": "film is masculine: le."
+   },
+   {
+    "id": "cod-choice-04",
+    "pattern": "cod-choice",
+    "kind": "choose",
+    "sentence": "J'aime cette chanson. Je ___ écoute tous les jours.",
+    "answer": "l'",
+    "wrong": [
+     "la",
+     "le",
+     "lui"
+    ],
+    "en": "I love this song. I listen to it every day.",
+    "reason": "le and la become l' before a vowel sound."
+   },
+   {
+    "id": "cod-choice-05",
+    "pattern": "cod-choice",
+    "kind": "choose",
+    "sentence": "Vos enfants sont gentils. Je ___ aime beaucoup.",
+    "answer": "les",
+    "wrong": [
+     "leur",
+     "l'",
+     "le"
+    ],
+    "en": "Your children are nice. I like them a lot.",
+    "reason": "enfants is plural: les."
+   },
+   {
+    "id": "cod-choice-06",
+    "pattern": "cod-choice",
+    "kind": "type",
+    "sentence": "Le pain ? Je ___ achète ici.",
+    "answer": "l'",
+    "wrong": [
+     "le",
+     "la",
+     "lui"
+    ],
+    "en": "Bread? I buy it here.",
+    "reason": "le becomes l' before achète.",
+    "hint": "pronom"
+   },
+   {
+    "id": "cod-choice-07",
+    "pattern": "cod-choice",
+    "kind": "type",
+    "sentence": "Mes parents ? Je ___ appelle le dimanche.",
+    "answer": "les",
+    "wrong": [
+     "leur",
+     "l'",
+     "lui"
+    ],
+    "en": "My parents? I call them on Sundays.",
+    "reason": "appeler takes a direct object: les.",
+    "hint": "pronom"
+   },
+   {
+    "id": "cod-choice-08",
+    "pattern": "cod-choice",
+    "kind": "type",
+    "sentence": "La leçon ? Je ___ comprends.",
+    "answer": "la",
+    "wrong": [
+     "le",
+     "lui",
+     "les"
+    ],
+    "en": "The lesson? I understand it.",
+    "reason": "leçon is feminine: la.",
+    "hint": "pronom"
+   },
+   {
+    "id": "cod-choice-09",
+    "pattern": "cod-choice",
+    "kind": "meaning",
+    "sentence": "Je la vois demain.",
+    "question": "Who or what is \"la\"?",
+    "answer": "A woman or a feminine thing",
+    "wrong": [
+     "A man",
+     "Several people",
+     "The speaker"
+    ],
+    "en": "I'm seeing her (or it) tomorrow.",
+    "reason": "la replaces a feminine singular noun."
+   },
+   {
+    "id": "cod-choice-10",
+    "pattern": "cod-choice",
+    "kind": "listen",
+    "sentence": "Je les prends.",
+    "question": "What is the speaker taking?",
+    "answer": "Several things",
+    "wrong": [
+     "One thing",
+     "Nothing"
+    ],
+    "en": "I'm taking them.",
+    "reason": "les is plural. One thing would be \"Je le prends\" or \"Je la prends\"."
+   },
+   {
+    "id": "cod-place-01",
+    "pattern": "cod-place",
+    "kind": "choose",
+    "sentence": "Tu veux ce livre ? Non, je ___.",
+    "answer": "ne le veux pas",
+    "wrong": [
+     "ne veux pas le",
+     "ne veux le pas",
+     "le ne veux pas"
+    ],
+    "en": "Do you want this book? No, I don't want it.",
+    "reason": "ne + pronoun + verb + pas."
+   },
+   {
+    "id": "cod-place-02",
+    "pattern": "cod-place",
+    "kind": "choose",
+    "sentence": "Le café ? ___ sans sucre.",
+    "answer": "Je le bois",
+    "wrong": [
+     "Je bois le",
+     "Le je bois",
+     "Je bois lui"
+    ],
+    "en": "Coffee? I drink it without sugar.",
+    "reason": "The pronoun goes just before the verb."
+   },
+   {
+    "id": "cod-place-03",
+    "pattern": "cod-place",
+    "kind": "choose",
+    "sentence": "Son frère ? Elle ___ tous les matins.",
+    "answer": "l'appelle",
+    "wrong": [
+     "appelle le",
+     "appelle l'",
+     "lui appelle"
+    ],
+    "en": "Her brother? She calls him every morning.",
+    "reason": "The pronoun goes before the verb, and le becomes l'."
+   },
+   {
+    "id": "cod-place-04",
+    "pattern": "cod-place",
+    "kind": "choose",
+    "sentence": "Ces chaussures ? Je ___.",
+    "answer": "les aime",
+    "wrong": [
+     "aime les",
+     "leur aime",
+     "aime elles"
+    ],
+    "en": "These shoes? I like them.",
+    "reason": "The pronoun goes before the verb."
+   },
+   {
+    "id": "cod-place-05",
+    "pattern": "cod-place",
+    "kind": "choose",
+    "sentence": "Mon adresse ? Vous ___ déjà.",
+    "answer": "l'avez",
+    "wrong": [
+     "avez la",
+     "avez l'",
+     "la avez"
+    ],
+    "en": "My address? You already have it.",
+    "reason": "la becomes l' and goes before avez."
+   },
+   {
+    "id": "cod-place-06",
+    "pattern": "cod-place",
+    "kind": "choose",
+    "sentence": "Ton sac ? Ne ___ pas ici !",
+    "answer": "le laisse",
+    "wrong": [
+     "laisse le",
+     "laisse-le",
+     "lui laisse"
+    ],
+    "en": "Your bag? Don't leave it here!",
+    "reason": "In a negative command, the pronoun stays before the verb."
+   },
+   {
+    "id": "cod-place-07",
+    "pattern": "cod-place",
+    "kind": "choose",
+    "sentence": "Cette lettre ? ___ maintenant !",
+    "answer": "Envoie-la",
+    "wrong": [
+     "La envoie",
+     "L'envoie",
+     "Envoie-lui"
+    ],
+    "en": "This letter? Send it now!",
+    "reason": "In a positive command, the pronoun goes after, with a hyphen."
+   },
+   {
+    "id": "cod-place-08",
+    "pattern": "cod-place",
+    "kind": "type",
+    "sentence": "Tu regardes la télé ? Non, je ne ___ regarde pas.",
+    "answer": "la",
+    "wrong": [
+     "le",
+     "lui",
+     "les"
+    ],
+    "en": "Do you watch TV? No, I don't watch it.",
+    "reason": "télé is feminine: la.",
+    "hint": "pronom"
+   },
+   {
+    "id": "cod-place-09",
+    "pattern": "cod-place",
+    "kind": "type",
+    "sentence": "Vous prenez le menu ? Oui, nous ___ prenons.",
+    "answer": "le",
+    "wrong": [
+     "la",
+     "lui",
+     "les"
+    ],
+    "en": "Are you having the set menu? Yes, we are.",
+    "reason": "menu is masculine: le.",
+    "hint": "pronom"
+   },
+   {
+    "id": "cod-place-10",
+    "pattern": "cod-place",
+    "kind": "meaning",
+    "sentence": "Il ne m'écoute pas.",
+    "question": "What does it mean?",
+    "answer": "He isn't listening to me.",
+    "wrong": [
+     "I'm not listening to him.",
+     "He isn't listening to them.",
+     "Nobody is listening."
+    ],
+    "en": "He isn't listening to me.",
+    "reason": "m' is the object, and il is the subject."
+   },
+   {
+    "id": "cod-pc-01",
+    "pattern": "cod-pc",
+    "kind": "choose",
+    "sentence": "Ton passeport ? Je ___ trouvé.",
+    "answer": "l'ai",
+    "wrong": [
+     "ai le",
+     "le ai",
+     "lui ai"
+    ],
+    "en": "Your passport? I found it.",
+    "reason": "The pronoun goes before the auxiliary: l'ai."
+   },
+   {
+    "id": "cod-pc-02",
+    "pattern": "cod-pc",
+    "kind": "choose",
+    "sentence": "Les billets ? Elle ___ achetés hier.",
+    "answer": "les a",
+    "wrong": [
+     "a les",
+     "leur a",
+     "l'a"
+    ],
+    "en": "The tickets? She bought them yesterday.",
+    "reason": "The pronoun goes before the auxiliary."
+   },
+   {
+    "id": "cod-pc-03",
+    "pattern": "cod-pc",
+    "kind": "choose",
+    "sentence": "Tes amis ? Je ne ___ vus.",
+    "answer": "les ai pas",
+    "wrong": [
+     "ai les pas",
+     "ai pas les",
+     "leur ai pas"
+    ],
+    "en": "Your friends? I didn't see them.",
+    "reason": "ne + pronoun + auxiliary + pas."
+   },
+   {
+    "id": "cod-pc-04",
+    "pattern": "cod-pc",
+    "kind": "choose",
+    "sentence": "La lettre ? Je l'ai ___.",
+    "answer": "envoyée",
+    "wrong": [
+     "envoyé",
+     "envoyés",
+     "envoyer"
+    ],
+    "en": "The letter? I sent it.",
+    "reason": "A direct object before avoir makes the participle agree: la lettre → -e."
+   },
+   {
+    "id": "cod-pc-05",
+    "pattern": "cod-pc",
+    "kind": "choose",
+    "sentence": "Les photos ? Il les a ___ ce matin.",
+    "answer": "prises",
+    "wrong": [
+     "pris",
+     "prise",
+     "prendre"
+    ],
+    "en": "The photos? He took them this morning.",
+    "reason": "les photos is feminine plural: prises. Here you can hear the s."
+   },
+   {
+    "id": "cod-pc-06",
+    "pattern": "cod-pc",
+    "kind": "choose",
+    "sentence": "Mes clés, tu les as ___ ?",
+    "answer": "vues",
+    "wrong": [
+     "vu",
+     "vus",
+     "vue"
+    ],
+    "en": "My keys, have you seen them?",
+    "reason": "clés is feminine plural: vues."
+   },
+   {
+    "id": "cod-pc-07",
+    "pattern": "cod-pc",
+    "kind": "type",
+    "sentence": "La porte ? Je l'ai ___.",
+    "answer": "fermée",
+    "wrong": [
+     "fermé",
+     "fermés",
+     "fermer"
+    ],
+    "en": "The door? I closed it.",
+    "reason": "la porte comes before the verb, so add -e.",
+    "hint": "fermer"
+   },
+   {
+    "id": "cod-pc-08",
+    "pattern": "cod-pc",
+    "kind": "type",
+    "sentence": "Les gâteaux ? Ils les ont ___.",
+    "answer": "mangés",
+    "wrong": [
+     "mangé",
+     "mangée",
+     "manger"
+    ],
+    "en": "The cakes? They ate them.",
+    "reason": "les gâteaux is masculine plural: add -s.",
+    "hint": "manger"
+   },
+   {
+    "id": "cod-pc-09",
+    "pattern": "cod-pc",
+    "kind": "type",
+    "sentence": "Le film ? Nous ___ vu hier.",
+    "answer": "l'avons",
+    "wrong": [
+     "avons le",
+     "le avons",
+     "lui avons"
+    ],
+    "en": "The film? We saw it yesterday.",
+    "reason": "le becomes l' before avons.",
+    "hint": "pronom + avoir"
+   },
+   {
+    "id": "cod-pc-10",
+    "pattern": "cod-pc",
+    "kind": "listen",
+    "sentence": "Je l'ai déjà lu.",
+    "question": "What does it mean?",
+    "answer": "I've already read it.",
+    "wrong": [
+     "I'm reading it now.",
+     "I'll read it later.",
+     "I haven't read it yet."
+    ],
+    "en": "I've already read it.",
+    "reason": "\"l'ai … lu\" is the passé composé, and déjà means \"already\"."
+   },
+   {
+    "id": "cod-inf-01",
+    "pattern": "cod-inf",
+    "kind": "choose",
+    "sentence": "Ce livre ? Je vais ___ demain.",
+    "answer": "le lire",
+    "wrong": [
+     "lire le",
+     "lui lire",
+     "le lis"
+    ],
+    "en": "This book? I'm going to read it tomorrow.",
+    "reason": "With two verbs, the pronoun goes before the infinitive."
+   },
+   {
+    "id": "cod-inf-02",
+    "pattern": "cod-inf",
+    "kind": "choose",
+    "sentence": "Ces documents ? Vous devez ___.",
+    "answer": "les signer",
+    "wrong": [
+     "signer les",
+     "leur signer",
+     "les signez"
+    ],
+    "en": "These documents? You must sign them.",
+    "reason": "devoir + pronoun + infinitive."
+   },
+   {
+    "id": "cod-inf-03",
+    "pattern": "cod-inf",
+    "kind": "choose",
+    "sentence": "Ma voiture ? Je ___ vendre.",
+    "answer": "veux la",
+    "wrong": [
+     "la veux",
+     "veux lui",
+     "veux le"
+    ],
+    "en": "My car? I want to sell it.",
+    "reason": "The pronoun belongs to vendre, so it goes just before it."
+   },
+   {
+    "id": "cod-inf-04",
+    "pattern": "cod-inf",
+    "kind": "choose",
+    "sentence": "Ton frère ? On ___ inviter.",
+    "answer": "peut l'",
+    "wrong": [
+     "l'peut",
+     "peut le",
+     "peut lui"
+    ],
+    "en": "Your brother? We can invite him.",
+    "reason": "The pronoun goes before inviter, and le becomes l'."
+   },
+   {
+    "id": "cod-inf-05",
+    "pattern": "cod-inf",
+    "kind": "choose",
+    "sentence": "Cette robe ? Je ne ___ acheter.",
+    "answer": "veux pas l'",
+    "wrong": [
+     "la veux pas",
+     "veux l'pas",
+     "veux pas lui"
+    ],
+    "en": "This dress? I don't want to buy it.",
+    "reason": "ne … pas goes around the first verb, and the pronoun before the second."
+   },
+   {
+    "id": "cod-inf-06",
+    "pattern": "cod-inf",
+    "kind": "type",
+    "sentence": "Le problème ? Je ne peux pas ___ expliquer.",
+    "answer": "l'",
+    "wrong": [
+     "lui",
+     "la",
+     "les"
+    ],
+    "en": "The problem? I can't explain it.",
+    "reason": "le becomes l' before expliquer.",
+    "hint": "pronom"
+   },
+   {
+    "id": "cod-inf-07",
+    "pattern": "cod-inf",
+    "kind": "type",
+    "sentence": "Tes parents ? Nous allons ___ voir samedi.",
+    "answer": "les",
+    "wrong": [
+     "leur",
+     "le",
+     "lui"
+    ],
+    "en": "Your parents? We're going to see them on Saturday.",
+    "reason": "voir takes a direct object: les.",
+    "hint": "pronom"
+   },
+   {
+    "id": "cod-inf-08",
+    "pattern": "cod-inf",
+    "kind": "type",
+    "sentence": "La facture ? Je vais ___ payer demain.",
+    "answer": "la",
+    "wrong": [
+     "le",
+     "lui",
+     "les"
+    ],
+    "en": "The bill? I'm going to pay it tomorrow.",
+    "reason": "facture is feminine: la.",
+    "hint": "pronom"
+   },
+   {
+    "id": "cod-inf-09",
+    "pattern": "cod-inf",
+    "kind": "meaning",
+    "sentence": "Elle vient de le finir.",
+    "question": "When did she finish it?",
+    "answer": "A moment ago",
+    "wrong": [
+     "She'll finish it soon",
+     "She hasn't started it"
+    ],
+    "en": "She has just finished it.",
+    "reason": "venir de + infinitive means \"to have just done\"."
+   },
+   {
+    "id": "cod-inf-10",
+    "pattern": "cod-inf",
+    "kind": "listen",
+    "sentence": "Il va nous attendre.",
+    "question": "What does it mean?",
+    "answer": "He will wait for us.",
+    "wrong": [
+     "We will wait for him.",
+     "He waited for us.",
+     "He will wait for them."
+    ],
+    "en": "He's going to wait for us.",
+    "reason": "nous is the object of attendre, and il is the subject."
+   }
+  ]
+ },
+ {
+  "id": "coi",
+  "level": "A2",
+  "title": "Indirect object pronouns: lui, leur",
+  "summary": "Say \"to him\", \"to her\" and \"to them\".",
+  "text": "C'est l'anniversaire de ma sœur. Je *lui* ai téléphoné ce matin et je vais *lui* offrir un livre. Mes parents habitent loin, alors je *leur* envoie des photos. Ils *me* répondent toujours très vite.",
+  "textEn": "It's my sister's birthday. I called her this morning and I'm going to give her a book. My parents live far away, so I send them photos. They always answer me very quickly.",
+  "points": [
+   {
+    "title": "à + person → lui or leur",
+    "body": "lui for one person, man or woman. leur for several. Neither changes before a vowel. The others are me, te, nous, vous.",
+    "examples": [
+     {
+      "fr": "Je parle à Anne. → Je lui parle.",
+      "en": "I talk to Anne. → I talk to her."
+     },
+     {
+      "fr": "Il écrit à ses amis. → Il leur écrit.",
+      "en": "He writes to his friends. → He writes to them."
+     }
+    ]
+   },
+   {
+    "title": "The verb decides",
+    "body": "Learn the verb with its à: téléphoner à, parler à, demander à, répondre à, dire à, donner à, plaire à, manquer à. English often has no \"to\".",
+    "examples": [
+     {
+      "fr": "Je lui téléphone.",
+      "en": "I call him."
+     },
+     {
+      "fr": "Tu me manques.",
+      "en": "I miss you."
+     }
+    ]
+   },
+   {
+    "title": "Direct or indirect?",
+    "body": "No à means le, la, les. Watch out for regarder, écouter, attendre, chercher, aider and remercier: they are direct in French.",
+    "examples": [
+     {
+      "fr": "Je l'attends.",
+      "en": "I'm waiting for him."
+     },
+     {
+      "fr": "Je lui réponds.",
+      "en": "I'm answering him."
+     }
+    ]
+   },
+   {
+    "title": "Where it goes",
+    "body": "In the same places as le, la, les. The participle does not agree with lui or leur.",
+    "examples": [
+     {
+      "fr": "Je ne lui ai pas parlé.",
+      "en": "I didn't talk to her."
+     },
+     {
+      "fr": "Dis-leur bonjour !",
+      "en": "Say hello to them!"
+     }
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "id": "coi-lui",
+    "label": "lui or leur"
+   },
+   {
+    "id": "coi-verb",
+    "label": "Verbs that take à"
+   },
+   {
+    "id": "coi-place",
+    "label": "Where the pronoun goes"
+   },
+   {
+    "id": "coi-vs",
+    "label": "lui, leur or le, la, les"
+   }
+  ],
+  "items": [
+   {
+    "id": "coi-lui-01",
+    "pattern": "coi-lui",
+    "kind": "choose",
+    "sentence": "Je téléphone à ma mère. = Je ___ téléphone.",
+    "answer": "lui",
+    "wrong": [
+     "la",
+     "leur",
+     "l'"
+    ],
+    "en": "I call my mother. = I call her.",
+    "reason": "à + one person → lui, for a man or a woman."
+   },
+   {
+    "id": "coi-lui-02",
+    "pattern": "coi-lui",
+    "kind": "choose",
+    "sentence": "Il parle à ses voisins. = Il ___ parle.",
+    "answer": "leur",
+    "wrong": [
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "en": "He talks to his neighbours. = He talks to them.",
+    "reason": "à + several people → leur, with no s."
+   },
+   {
+    "id": "coi-lui-03",
+    "pattern": "coi-lui",
+    "kind": "choose",
+    "sentence": "Elle écrit à Paul. = Elle ___ écrit.",
+    "answer": "lui",
+    "wrong": [
+     "l'",
+     "le",
+     "leur"
+    ],
+    "en": "She writes to Paul. = She writes to him.",
+    "reason": "à + one person → lui."
+   },
+   {
+    "id": "coi-lui-04",
+    "pattern": "coi-lui",
+    "kind": "choose",
+    "sentence": "Nous donnons des cadeaux aux enfants. = Nous ___ donnons des cadeaux.",
+    "answer": "leur",
+    "wrong": [
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "en": "We give the children presents. = We give them presents.",
+    "reason": "aux enfants = à + several people → leur."
+   },
+   {
+    "id": "coi-lui-05",
+    "pattern": "coi-lui",
+    "kind": "choose",
+    "sentence": "Tu as parlé au directeur ? Oui, je ___ ai parlé.",
+    "answer": "lui",
+    "wrong": [
+     "l'",
+     "le",
+     "leur"
+    ],
+    "en": "Did you talk to the director? Yes, I talked to him.",
+    "reason": "au directeur = à + one person → lui."
+   },
+   {
+    "id": "coi-lui-06",
+    "pattern": "coi-lui",
+    "kind": "type",
+    "sentence": "Vous écrivez à vos amis ? Oui, nous ___ écrivons.",
+    "answer": "leur",
+    "wrong": [
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "en": "Do you write to your friends? Yes, we write to them.",
+    "reason": "à vos amis → leur.",
+    "hint": "pronom"
+   },
+   {
+    "id": "coi-lui-07",
+    "pattern": "coi-lui",
+    "kind": "type",
+    "sentence": "Tu réponds à la cliente ? Oui, je ___ réponds.",
+    "answer": "lui",
+    "wrong": [
+     "la",
+     "leur",
+     "le"
+    ],
+    "en": "Are you answering the customer? Yes, I'm answering her.",
+    "reason": "à la cliente → lui, even for a woman.",
+    "hint": "pronom"
+   },
+   {
+    "id": "coi-lui-08",
+    "pattern": "coi-lui",
+    "kind": "meaning",
+    "sentence": "Je lui ai parlé.",
+    "question": "Who did the speaker talk to?",
+    "answer": "One person: a man or a woman",
+    "wrong": [
+     "A man, for sure",
+     "A woman, for sure",
+     "Several people"
+    ],
+    "en": "I talked to him (or her).",
+    "reason": "lui doesn't show whether it's a man or a woman."
+   },
+   {
+    "id": "coi-lui-09",
+    "pattern": "coi-lui",
+    "kind": "meaning",
+    "sentence": "Elle me prête sa voiture.",
+    "question": "Whose car is it?",
+    "answer": "Hers",
+    "wrong": [
+     "The speaker's",
+     "Their parents'"
+    ],
+    "en": "She lends me her car.",
+    "reason": "sa voiture belongs to elle, and me is the person who gets it."
+   },
+   {
+    "id": "coi-lui-10",
+    "pattern": "coi-lui",
+    "kind": "listen",
+    "sentence": "Je leur envoie la facture.",
+    "question": "Who gets the bill?",
+    "answer": "Several people",
+    "wrong": [
+     "One man",
+     "One woman",
+     "The speaker"
+    ],
+    "en": "I'm sending them the bill.",
+    "reason": "leur means \"to them\"."
+   },
+   {
+    "id": "coi-verb-01",
+    "pattern": "coi-verb",
+    "kind": "choose",
+    "sentence": "Mes parents ? Je ___ rends visite le week-end.",
+    "answer": "leur",
+    "wrong": [
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "en": "My parents? I visit them on weekends.",
+    "reason": "rendre visite à quelqu'un → leur."
+   },
+   {
+    "id": "coi-verb-02",
+    "pattern": "coi-verb",
+    "kind": "choose",
+    "sentence": "Ma sœur ? Je ___ ai demandé de l'aide.",
+    "answer": "lui",
+    "wrong": [
+     "l'",
+     "la",
+     "leur"
+    ],
+    "en": "My sister? I asked her for help.",
+    "reason": "demander quelque chose à quelqu'un → lui."
+   },
+   {
+    "id": "coi-verb-03",
+    "pattern": "coi-verb",
+    "kind": "choose",
+    "sentence": "Mon fils ? Je ne ___ permets pas de sortir le soir.",
+    "answer": "lui",
+    "wrong": [
+     "le",
+     "la",
+     "leur"
+    ],
+    "en": "My son? I don't allow him to go out at night.",
+    "reason": "permettre à quelqu'un de faire → lui."
+   },
+   {
+    "id": "coi-verb-04",
+    "pattern": "coi-verb",
+    "kind": "choose",
+    "sentence": "Vos enfants ? Ce jouet va ___ plaire.",
+    "answer": "leur",
+    "wrong": [
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "en": "Your children? They'll like this toy.",
+    "reason": "plaire à quelqu'un → leur."
+   },
+   {
+    "id": "coi-verb-05",
+    "pattern": "coi-verb",
+    "kind": "choose",
+    "sentence": "Julie ? Cette robe ___ va bien.",
+    "answer": "lui",
+    "wrong": [
+     "la",
+     "le",
+     "leur"
+    ],
+    "en": "Julie? This dress suits her.",
+    "reason": "aller bien à quelqu'un → lui."
+   },
+   {
+    "id": "coi-verb-06",
+    "pattern": "coi-verb",
+    "kind": "choose",
+    "sentence": "Il ressemble à son père ? Oui, il ___ ressemble beaucoup.",
+    "answer": "lui",
+    "wrong": [
+     "le",
+     "l'",
+     "leur"
+    ],
+    "en": "Does he look like his father? Yes, he looks a lot like him.",
+    "reason": "ressembler à quelqu'un → lui."
+   },
+   {
+    "id": "coi-verb-07",
+    "pattern": "coi-verb",
+    "kind": "type",
+    "sentence": "Paul ? Je ___ ai dit la vérité.",
+    "answer": "lui",
+    "wrong": [
+     "l'",
+     "le",
+     "leur"
+    ],
+    "en": "Paul? I told him the truth.",
+    "reason": "dire quelque chose à quelqu'un → lui.",
+    "hint": "pronom"
+   },
+   {
+    "id": "coi-verb-08",
+    "pattern": "coi-verb",
+    "kind": "type",
+    "sentence": "Les clients ? Nous ___ avons offert un café.",
+    "answer": "leur",
+    "wrong": [
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "en": "The customers? We offered them a coffee.",
+    "reason": "offrir quelque chose à quelqu'un → leur.",
+    "hint": "pronom"
+   },
+   {
+    "id": "coi-verb-09",
+    "pattern": "coi-verb",
+    "kind": "meaning",
+    "sentence": "Paris lui manque.",
+    "question": "What does it mean?",
+    "answer": "He or she misses Paris.",
+    "wrong": [
+     "Paris isn't on the list.",
+     "He or she missed the train to Paris.",
+     "He or she dislikes Paris."
+    ],
+    "en": "He or she misses Paris.",
+    "reason": "manquer à works the other way round: Paris is missing to him or her."
+   },
+   {
+    "id": "coi-verb-10",
+    "pattern": "coi-verb",
+    "kind": "meaning",
+    "sentence": "Tu me manques.",
+    "question": "What does it mean?",
+    "answer": "I miss you.",
+    "wrong": [
+     "You miss me.",
+     "You forgot me.",
+     "I'm missing something."
+    ],
+    "en": "I miss you.",
+    "reason": "Literally \"you are missing to me\"."
+   },
+   {
+    "id": "coi-place-01",
+    "pattern": "coi-place",
+    "kind": "choose",
+    "sentence": "Ton chef ? Je ___ parlé.",
+    "answer": "ne lui ai pas",
+    "wrong": [
+     "ne lui pas ai",
+     "n'ai lui pas",
+     "n'ai pas lui"
+    ],
+    "en": "Your boss? I didn't talk to him.",
+    "reason": "ne + pronoun + auxiliary + pas."
+   },
+   {
+    "id": "coi-place-02",
+    "pattern": "coi-place",
+    "kind": "choose",
+    "sentence": "Marie ? Il ___ téléphoner ce soir.",
+    "answer": "va lui",
+    "wrong": [
+     "lui va",
+     "va la",
+     "va leur"
+    ],
+    "en": "Marie? He's going to call her tonight.",
+    "reason": "The pronoun goes before the infinitive."
+   },
+   {
+    "id": "coi-place-03",
+    "pattern": "coi-place",
+    "kind": "choose",
+    "sentence": "Tes amis ? ___ que tu es malade.",
+    "answer": "Dis-leur",
+    "wrong": [
+     "Leur dis",
+     "Dis-les",
+     "Dis-leurs"
+    ],
+    "en": "Your friends? Tell them you're sick.",
+    "reason": "In a positive command, the pronoun goes after, with a hyphen."
+   },
+   {
+    "id": "coi-place-04",
+    "pattern": "coi-place",
+    "kind": "choose",
+    "sentence": "Le professeur ? Ne ___ pas maintenant.",
+    "answer": "lui parle",
+    "wrong": [
+     "parle lui",
+     "parle-lui",
+     "le parle"
+    ],
+    "en": "The teacher? Don't talk to him now.",
+    "reason": "In a negative command, the pronoun stays before the verb."
+   },
+   {
+    "id": "coi-place-05",
+    "pattern": "coi-place",
+    "kind": "choose",
+    "sentence": "Je ___ répondre demain.",
+    "answer": "vais te",
+    "wrong": [
+     "te vais",
+     "vais toi",
+     "vais tu"
+    ],
+    "en": "I'm going to answer you tomorrow.",
+    "reason": "te goes before the infinitive répondre."
+   },
+   {
+    "id": "coi-place-06",
+    "pattern": "coi-place",
+    "kind": "choose",
+    "sentence": "Elle ne ___ jamais.",
+    "answer": "nous écrit",
+    "wrong": [
+     "écrit nous",
+     "nous écrivons",
+     "écrit à nous"
+    ],
+    "en": "She never writes to us.",
+    "reason": "nous (to us) goes before the verb, which still agrees with elle."
+   },
+   {
+    "id": "coi-place-07",
+    "pattern": "coi-place",
+    "kind": "type",
+    "sentence": "Mes voisins ? Je vais ___ prêter ma clé.",
+    "answer": "leur",
+    "wrong": [
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "en": "My neighbours? I'm going to lend them my key.",
+    "reason": "prêter à quelqu'un → leur.",
+    "hint": "pronom"
+   },
+   {
+    "id": "coi-place-08",
+    "pattern": "coi-place",
+    "kind": "type",
+    "sentence": "Sophie ? Je ___ ai écrit hier.",
+    "answer": "lui",
+    "wrong": [
+     "l'",
+     "la",
+     "leur"
+    ],
+    "en": "Sophie? I wrote to her yesterday.",
+    "reason": "écrire à quelqu'un → lui. It doesn't shorten before a vowel.",
+    "hint": "pronom"
+   },
+   {
+    "id": "coi-place-09",
+    "pattern": "coi-place",
+    "kind": "meaning",
+    "sentence": "Donne-moi ton numéro.",
+    "question": "What does the speaker want?",
+    "answer": "Your number",
+    "wrong": [
+     "To give you a number",
+     "To change numbers"
+    ],
+    "en": "Give me your number.",
+    "reason": "After a positive command, me becomes moi."
+   },
+   {
+    "id": "coi-place-10",
+    "pattern": "coi-place",
+    "kind": "listen",
+    "sentence": "Il ne nous a pas répondu.",
+    "question": "What does it mean?",
+    "answer": "He didn't answer us.",
+    "wrong": [
+     "We didn't answer him.",
+     "He answered us.",
+     "He won't answer us."
+    ],
+    "en": "He didn't answer us.",
+    "reason": "nous is the object here, and il is the subject."
+   },
+   {
+    "id": "coi-vs-01",
+    "pattern": "coi-vs",
+    "kind": "choose",
+    "sentence": "Mon médecin ? Je ___ vois lundi.",
+    "answer": "le",
+    "wrong": [
+     "lui",
+     "la",
+     "leur"
+    ],
+    "en": "My doctor? I'm seeing him on Monday.",
+    "reason": "voir quelqu'un: no à, so le."
+   },
+   {
+    "id": "coi-vs-02",
+    "pattern": "coi-vs",
+    "kind": "choose",
+    "sentence": "Mon médecin ? Je ___ téléphone lundi.",
+    "answer": "lui",
+    "wrong": [
+     "le",
+     "la",
+     "l'"
+    ],
+    "en": "My doctor? I'm calling him on Monday.",
+    "reason": "téléphoner à quelqu'un: lui."
+   },
+   {
+    "id": "coi-vs-03",
+    "pattern": "coi-vs",
+    "kind": "choose",
+    "sentence": "Mes collègues ? Je ___ aide souvent.",
+    "answer": "les",
+    "wrong": [
+     "leur",
+     "lui",
+     "l'"
+    ],
+    "en": "My colleagues? I often help them.",
+    "reason": "aider quelqu'un: no à, so les."
+   },
+   {
+    "id": "coi-vs-04",
+    "pattern": "coi-vs",
+    "kind": "choose",
+    "sentence": "Mes collègues ? Je ___ parle souvent.",
+    "answer": "leur",
+    "wrong": [
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "en": "My colleagues? I often talk to them.",
+    "reason": "parler à quelqu'un: leur."
+   },
+   {
+    "id": "coi-vs-05",
+    "pattern": "coi-vs",
+    "kind": "choose",
+    "sentence": "Anne ? Je ___ attends devant la gare.",
+    "answer": "l'",
+    "wrong": [
+     "lui",
+     "la",
+     "leur"
+    ],
+    "en": "Anne? I'm waiting for her outside the station.",
+    "reason": "attendre quelqu'un: no à, so la → l'."
+   },
+   {
+    "id": "coi-vs-06",
+    "pattern": "coi-vs",
+    "kind": "choose",
+    "sentence": "Les touristes ? Elle ___ explique la route.",
+    "answer": "leur",
+    "wrong": [
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "en": "The tourists? She's explaining the way to them.",
+    "reason": "expliquer quelque chose à quelqu'un: leur."
+   },
+   {
+    "id": "coi-vs-07",
+    "pattern": "coi-vs",
+    "kind": "choose",
+    "sentence": "Mes amis arrivent avec ___ enfants.",
+    "answer": "leurs",
+    "wrong": [
+     "leur",
+     "lui",
+     "les"
+    ],
+    "en": "My friends are coming with their children.",
+    "reason": "Before a noun, leur means \"their\" and takes an s in the plural."
+   },
+   {
+    "id": "coi-vs-08",
+    "pattern": "coi-vs",
+    "kind": "type",
+    "sentence": "Léa ? Je ___ remercie.",
+    "answer": "la",
+    "wrong": [
+     "lui",
+     "le",
+     "leur"
+    ],
+    "en": "Léa? I'm thanking her.",
+    "reason": "remercier quelqu'un: no à, so la.",
+    "hint": "pronom"
+   },
+   {
+    "id": "coi-vs-09",
+    "pattern": "coi-vs",
+    "kind": "type",
+    "sentence": "Les étudiants ? Le professeur ___ donne un livre.",
+    "answer": "leur",
+    "wrong": [
+     "les",
+     "lui",
+     "leurs"
+    ],
+    "en": "The students? The teacher gives them a book.",
+    "reason": "donner quelque chose à quelqu'un: leur.",
+    "hint": "pronom"
+   },
+   {
+    "id": "coi-vs-10",
+    "pattern": "coi-vs",
+    "kind": "type",
+    "sentence": "Tes cousins ? On ___ invite !",
+    "answer": "les",
+    "wrong": [
+     "leur",
+     "lui",
+     "l'"
+    ],
+    "en": "Your cousins? We're inviting them!",
+    "reason": "inviter quelqu'un: no à, so les.",
+    "hint": "pronom"
+   }
+  ]
+ },
+ {
+  "id": "y-en",
+  "level": "A2",
+  "title": "Y and en",
+  "summary": "Two short words that replace whole phrases.",
+  "text": "Tu connais ce marché ? J'*y* vais tous les samedis. Il y a de bons fromages et j'*en* achète toujours trop. Mon mari n'aime pas ça, mais il s'*y* habitue ! On peut *y* aller ensemble, si tu veux.",
+  "textEn": "Do you know this market? I go there every Saturday. There are good cheeses, and I always buy too many. My husband doesn't like them, but he's getting used to it! We can go there together, if you like.",
+  "points": [
+   {
+    "title": "y: a place",
+    "body": "Replaces à, en, dans, chez, sur + place.",
+    "examples": [
+     {
+      "fr": "Tu vas à Paris ? J'y vais demain.",
+      "en": "Are you going to Paris? I'm going there tomorrow."
+     },
+     {
+      "fr": "On y va !",
+      "en": "Let's go!"
+     }
+    ]
+   },
+   {
+    "title": "y: à + thing",
+    "body": "After verbs such as penser à, répondre à, jouer à, s'intéresser à. For people, use lui or leur, or à + elle or lui after penser.",
+    "examples": [
+     {
+      "fr": "Ton examen ? J'y pense.",
+      "en": "Your exam? I'm thinking about it."
+     },
+     {
+      "fr": "Ma mère ? Je pense à elle.",
+      "en": "My mother? I'm thinking about her."
+     }
+    ]
+   },
+   {
+    "title": "en: some, or a quantity",
+    "body": "Replaces du, de la, des + noun. With a number or a quantity word, keep that word at the end.",
+    "examples": [
+     {
+      "fr": "Du café ? J'en veux.",
+      "en": "Coffee? I want some."
+     },
+     {
+      "fr": "Des frères ? J'en ai deux.",
+      "en": "Brothers? I have two."
+     }
+    ]
+   },
+   {
+    "title": "en: de + thing",
+    "body": "After parler de, avoir besoin de, avoir peur de, être content de, revenir de. Both y and en go before the verb, like other pronouns.",
+    "examples": [
+     {
+      "fr": "Ce livre ? J'en ai besoin.",
+      "en": "This book? I need it."
+     },
+     {
+      "fr": "Je n'en parle jamais.",
+      "en": "I never talk about it."
+     }
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "id": "y-place",
+    "label": "y for places"
+   },
+   {
+    "id": "y-thing",
+    "label": "y for à + thing"
+   },
+   {
+    "id": "en-quantity",
+    "label": "en for quantities"
+   },
+   {
+    "id": "en-de",
+    "label": "en for de + thing"
+   }
+  ],
+  "items": [
+   {
+    "id": "y-place-01",
+    "pattern": "y-place",
+    "kind": "choose",
+    "sentence": "Tu vas à la banque ? Oui, j'___ vais.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "la",
+     "lui"
+    ],
+    "en": "Are you going to the bank? Yes, I'm going there.",
+    "reason": "à + place → y."
+   },
+   {
+    "id": "y-place-02",
+    "pattern": "y-place",
+    "kind": "choose",
+    "sentence": "Elle habite à Montréal ? Oui, elle ___ habite depuis dix ans.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "la",
+     "l'"
+    ],
+    "en": "Does she live in Montreal? Yes, she's lived there for ten years.",
+    "reason": "à + place → y."
+   },
+   {
+    "id": "y-place-03",
+    "pattern": "y-place",
+    "kind": "choose",
+    "sentence": "Vous êtes déjà allés au musée ? Non, nous n'___ sommes jamais allés.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "le",
+     "lui"
+    ],
+    "en": "Have you ever been to the museum? No, we've never been there.",
+    "reason": "au musée is a place → y, before the auxiliary."
+   },
+   {
+    "id": "y-place-04",
+    "pattern": "y-place",
+    "kind": "choose",
+    "sentence": "On va au marché ? D'accord, ___ !",
+    "answer": "allons-y",
+    "wrong": [
+     "allons-en",
+     "y allons",
+     "allons-le"
+    ],
+    "en": "Shall we go to the market? OK, let's go!",
+    "reason": "In a positive command, y goes after the verb."
+   },
+   {
+    "id": "y-place-05",
+    "pattern": "y-place",
+    "kind": "choose",
+    "sentence": "Tu vas chez le dentiste ? Je ___ demain.",
+    "answer": "vais y aller",
+    "wrong": [
+     "y vais aller",
+     "vais aller y",
+     "vais en aller"
+    ],
+    "en": "Are you going to the dentist's? I'm going there tomorrow.",
+    "reason": "y goes before the infinitive."
+   },
+   {
+    "id": "y-place-06",
+    "pattern": "y-place",
+    "kind": "type",
+    "sentence": "Le bureau ? J'___ suis depuis huit heures.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "la",
+     "le"
+    ],
+    "en": "The office? I've been there since eight.",
+    "reason": "au bureau → y.",
+    "hint": "y ou en"
+   },
+   {
+    "id": "y-place-07",
+    "pattern": "y-place",
+    "kind": "type",
+    "sentence": "Tu travailles dans ce café ? Oui, j'___ travaille souvent.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "le",
+     "la"
+    ],
+    "en": "Do you work in this café? Yes, I often work there.",
+    "reason": "dans + place → y.",
+    "hint": "y ou en"
+   },
+   {
+    "id": "y-place-08",
+    "pattern": "y-place",
+    "kind": "meaning",
+    "sentence": "Il y est encore.",
+    "question": "What does it mean?",
+    "answer": "He is still there.",
+    "wrong": [
+     "There is still some.",
+     "He is back.",
+     "He has one more."
+    ],
+    "en": "He is still there.",
+    "reason": "y is the place, and est comes from être."
+   },
+   {
+    "id": "y-place-09",
+    "pattern": "y-place",
+    "kind": "meaning",
+    "sentence": "J'y passe mes vacances.",
+    "question": "What does \"y\" stand for?",
+    "answer": "A place mentioned earlier",
+    "wrong": [
+     "A person",
+     "A quantity",
+     "A date"
+    ],
+    "en": "I spend my vacation there.",
+    "reason": "y replaces à, dans, en or chez + place."
+   },
+   {
+    "id": "y-place-10",
+    "pattern": "y-place",
+    "kind": "listen",
+    "sentence": "On y va ?",
+    "question": "What does it mean?",
+    "answer": "Shall we go?",
+    "wrong": [
+     "Shall we stay?",
+     "Did we go?",
+     "Are there any?"
+    ],
+    "en": "Shall we go?",
+    "reason": "A very common phrase, literally \"do we go there?\""
+   },
+   {
+    "id": "y-thing-01",
+    "pattern": "y-thing",
+    "kind": "choose",
+    "sentence": "Tu penses à ton examen ? Oui, j'___ pense tout le temps.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "le",
+     "lui"
+    ],
+    "en": "Are you thinking about your exam? Yes, all the time.",
+    "reason": "penser à + thing → y."
+   },
+   {
+    "id": "y-thing-02",
+    "pattern": "y-thing",
+    "kind": "choose",
+    "sentence": "Vous avez répondu à la lettre ? Oui, j'___ ai répondu.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "l'",
+     "lui"
+    ],
+    "en": "Did you answer the letter? Yes, I answered it.",
+    "reason": "répondre à + thing → y. For a person it would be lui."
+   },
+   {
+    "id": "y-thing-03",
+    "pattern": "y-thing",
+    "kind": "choose",
+    "sentence": "Elle s'intéresse à la politique ? Non, elle ne s'___ intéresse pas.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "la",
+     "lui"
+    ],
+    "en": "Is she interested in politics? No, she isn't.",
+    "reason": "s'intéresser à + thing → y."
+   },
+   {
+    "id": "y-thing-04",
+    "pattern": "y-thing",
+    "kind": "choose",
+    "sentence": "Tu joues au tennis ? Oui, j'___ joue le samedi.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "le",
+     "lui"
+    ],
+    "en": "Do you play tennis? Yes, I play on Saturdays.",
+    "reason": "jouer à + sport → y."
+   },
+   {
+    "id": "y-thing-05",
+    "pattern": "y-thing",
+    "kind": "choose",
+    "sentence": "Tu penses à ta mère ? Oui, je pense ___.",
+    "answer": "à elle",
+    "wrong": [
+     "y",
+     "lui",
+     "la"
+    ],
+    "en": "Are you thinking about your mother? Yes, I'm thinking about her.",
+    "reason": "For a person, penser keeps à + elle or lui."
+   },
+   {
+    "id": "y-thing-06",
+    "pattern": "y-thing",
+    "kind": "choose",
+    "sentence": "N'oublie pas ton rendez-vous ! D'accord, je vais ___ penser.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "le",
+     "lui"
+    ],
+    "en": "Don't forget your appointment! OK, I'll remember.",
+    "reason": "penser à + thing → y, before the infinitive."
+   },
+   {
+    "id": "y-thing-07",
+    "pattern": "y-thing",
+    "kind": "type",
+    "sentence": "Tu crois à cette histoire ? Non, je n'___ crois pas.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "la",
+     "lui"
+    ],
+    "en": "Do you believe this story? No, I don't.",
+    "reason": "croire à + thing → y.",
+    "hint": "y ou en"
+   },
+   {
+    "id": "y-thing-08",
+    "pattern": "y-thing",
+    "kind": "type",
+    "sentence": "Tu fais attention à ta santé ? Oui, j'___ fais attention.",
+    "answer": "y",
+    "wrong": [
+     "en",
+     "la",
+     "lui"
+    ],
+    "en": "Do you look after your health? Yes, I do.",
+    "reason": "faire attention à + thing → y.",
+    "hint": "y ou en"
+   },
+   {
+    "id": "y-thing-09",
+    "pattern": "y-thing",
+    "kind": "meaning",
+    "sentence": "J'y réfléchis.",
+    "question": "What does it mean?",
+    "answer": "I'm thinking about it.",
+    "wrong": [
+     "I'm going there.",
+     "I've already decided.",
+     "I have some."
+    ],
+    "en": "I'm thinking about it.",
+    "reason": "réfléchir à + thing → y."
+   },
+   {
+    "id": "y-thing-10",
+    "pattern": "y-thing",
+    "kind": "listen",
+    "sentence": "Je n'y comprends rien.",
+    "question": "What does it mean?",
+    "answer": "I don't understand any of it.",
+    "wrong": [
+     "I don't understand anyone.",
+     "I understand it a little.",
+     "There is nothing there."
+    ],
+    "en": "I don't understand any of it.",
+    "reason": "y is the thing, and rien means \"nothing\"."
+   },
+   {
+    "id": "en-quantity-01",
+    "pattern": "en-quantity",
+    "kind": "choose",
+    "sentence": "Tu veux du café ? Oui, j'___ veux bien.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "le",
+     "lui"
+    ],
+    "en": "Do you want some coffee? Yes, please.",
+    "reason": "du, de la, des + noun → en."
+   },
+   {
+    "id": "en-quantity-02",
+    "pattern": "en-quantity",
+    "kind": "choose",
+    "sentence": "Vous avez des enfants ? Oui, nous ___ avons deux.",
+    "answer": "en",
+    "wrong": [
+     "les",
+     "y",
+     "leur"
+    ],
+    "en": "Do you have children? Yes, we have two.",
+    "reason": "With a number, use en and keep the number."
+   },
+   {
+    "id": "en-quantity-03",
+    "pattern": "en-quantity",
+    "kind": "choose",
+    "sentence": "Il reste du pain ? Non, il n'___ reste plus.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "le",
+     "l'"
+    ],
+    "en": "Is there any bread left? No, there's none left.",
+    "reason": "du pain → en."
+   },
+   {
+    "id": "en-quantity-04",
+    "pattern": "en-quantity",
+    "kind": "choose",
+    "sentence": "Combien de pommes voulez-vous ? ___ trois.",
+    "answer": "J'en veux",
+    "wrong": [
+     "Je les veux",
+     "J'y veux",
+     "Je veux"
+    ],
+    "en": "How many apples do you want? I want three.",
+    "reason": "A number alone isn't enough: en must replace the noun."
+   },
+   {
+    "id": "en-quantity-05",
+    "pattern": "en-quantity",
+    "kind": "choose",
+    "sentence": "Tu as acheté des œufs ? Oui, ___ six.",
+    "answer": "j'en ai acheté",
+    "wrong": [
+     "j'ai acheté en",
+     "je les ai achetés",
+     "j'y ai acheté"
+    ],
+    "en": "Did you buy eggs? Yes, I bought six.",
+    "reason": "en goes before the auxiliary, and the number stays at the end."
+   },
+   {
+    "id": "en-quantity-06",
+    "pattern": "en-quantity",
+    "kind": "choose",
+    "sentence": "Ces gâteaux sont bons ! Prends-___ un autre.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "les",
+     "le"
+    ],
+    "en": "These cakes are good! Have another one.",
+    "reason": "un autre (gâteau) → en, after a positive command."
+   },
+   {
+    "id": "en-quantity-07",
+    "pattern": "en-quantity",
+    "kind": "type",
+    "sentence": "Elle a une voiture ? Oui, elle ___ a une.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "la",
+     "l'"
+    ],
+    "en": "Does she have a car? Yes, she has one.",
+    "reason": "une voiture → en … une.",
+    "hint": "y ou en"
+   },
+   {
+    "id": "en-quantity-08",
+    "pattern": "en-quantity",
+    "kind": "type",
+    "sentence": "Tu bois beaucoup d'eau ? Oui, j'___ bois beaucoup.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "le",
+     "la"
+    ],
+    "en": "Do you drink a lot of water? Yes, I drink a lot.",
+    "reason": "beaucoup de + noun → en … beaucoup.",
+    "hint": "y ou en"
+   },
+   {
+    "id": "en-quantity-09",
+    "pattern": "en-quantity",
+    "kind": "meaning",
+    "sentence": "Je n'en ai plus.",
+    "question": "What does it mean?",
+    "answer": "I don't have any left.",
+    "wrong": [
+     "I'm not there any more.",
+     "I have more.",
+     "I don't want it any more."
+    ],
+    "en": "I don't have any left.",
+    "reason": "en is the thing, and ne … plus means \"no more\"."
+   },
+   {
+    "id": "en-quantity-10",
+    "pattern": "en-quantity",
+    "kind": "listen",
+    "sentence": "J'en prends deux.",
+    "question": "How many?",
+    "answer": "Two",
+    "wrong": [
+     "One",
+     "Twelve",
+     "None"
+    ],
+    "en": "I'll take two.",
+    "reason": "deux is 2. Twelve would be douze."
+   },
+   {
+    "id": "en-de-01",
+    "pattern": "en-de",
+    "kind": "choose",
+    "sentence": "Tu parles de ton travail ? Non, je n'___ parle jamais.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "le",
+     "lui"
+    ],
+    "en": "Do you talk about your work? No, I never talk about it.",
+    "reason": "parler de + thing → en."
+   },
+   {
+    "id": "en-de-02",
+    "pattern": "en-de",
+    "kind": "choose",
+    "sentence": "Vous avez besoin de ce livre ? Oui, j'___ ai besoin.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "l'",
+     "le"
+    ],
+    "en": "Do you need this book? Yes, I need it.",
+    "reason": "avoir besoin de → en."
+   },
+   {
+    "id": "en-de-03",
+    "pattern": "en-de",
+    "kind": "choose",
+    "sentence": "Elle est contente de sa note ? Oui, elle ___ est contente.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "la",
+     "l'"
+    ],
+    "en": "Is she happy with her grade? Yes, she is.",
+    "reason": "être content de → en."
+   },
+   {
+    "id": "en-de-04",
+    "pattern": "en-de",
+    "kind": "choose",
+    "sentence": "Tu reviens de la banque ? Oui, j'___ reviens.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "la",
+     "le"
+    ],
+    "en": "Are you coming back from the bank? Yes, I am.",
+    "reason": "de + place → en. à + place would be y."
+   },
+   {
+    "id": "en-de-05",
+    "pattern": "en-de",
+    "kind": "choose",
+    "sentence": "Il a peur des chiens ? Oui, il ___ a peur.",
+    "answer": "en",
+    "wrong": [
+     "les",
+     "y",
+     "leur"
+    ],
+    "en": "Is he afraid of dogs? Yes, he is.",
+    "reason": "avoir peur de → en."
+   },
+   {
+    "id": "en-de-06",
+    "pattern": "en-de",
+    "kind": "choose",
+    "sentence": "Tu te souviens de cette date ? Non, je ne m'___ souviens pas.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "la",
+     "le"
+    ],
+    "en": "Do you remember this date? No, I don't.",
+    "reason": "se souvenir de → en."
+   },
+   {
+    "id": "en-de-07",
+    "pattern": "en-de",
+    "kind": "type",
+    "sentence": "Ce film, qu'est-ce que tu ___ penses ?",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "le",
+     "la"
+    ],
+    "en": "This film, what do you think of it?",
+    "reason": "penser de (opinion) → en. penser à (have in mind) → y.",
+    "hint": "y ou en"
+   },
+   {
+    "id": "en-de-08",
+    "pattern": "en-de",
+    "kind": "type",
+    "sentence": "On parle beaucoup de ce livre ? Oui, tout le monde ___ parle.",
+    "answer": "en",
+    "wrong": [
+     "y",
+     "le",
+     "la"
+    ],
+    "en": "Do people talk about this book a lot? Yes, everyone does.",
+    "reason": "parler de + thing → en.",
+    "hint": "y ou en"
+   },
+   {
+    "id": "en-de-09",
+    "pattern": "en-de",
+    "kind": "meaning",
+    "sentence": "J'en viens.",
+    "question": "What does it mean?",
+    "answer": "I've just come from there.",
+    "wrong": [
+     "I'm going there.",
+     "I'll come with you.",
+     "I want some."
+    ],
+    "en": "I've just come from there.",
+    "reason": "venir de + place → en."
+   },
+   {
+    "id": "en-de-10",
+    "pattern": "en-de",
+    "kind": "listen",
+    "sentence": "On en parle demain.",
+    "question": "What does it mean?",
+    "answer": "We'll talk about it tomorrow.",
+    "wrong": [
+     "We'll go there tomorrow.",
+     "We talked about it yesterday.",
+     "We'll call them tomorrow."
+    ],
+    "en": "We'll talk about it tomorrow.",
+    "reason": "parler de + thing → en."
+   }
+  ]
+ },
+ {
+  "id": "comparatives",
+  "level": "A2",
+  "title": "Comparing things",
+  "summary": "Better, as good as, the best.",
+  "patterns": [],
+  "items": []
+ },
+ {
+  "id": "futur",
+  "level": "A2",
+  "title": "Two ways to talk about the future",
+  "summary": "je vais faire and je ferai.",
+  "patterns": [],
+  "items": []
+ },
+ {
+  "id": "articles",
+  "level": "A2",
+  "title": "du, de la, des and de",
+  "summary": "Some, any and none.",
+  "patterns": [],
+  "items": []
+ },
+ {
+  "id": "negation",
+  "level": "A2",
+  "title": "Beyond ne … pas",
+  "summary": "Never, nothing, nobody, no longer.",
+  "patterns": [],
+  "items": []
+ },
+ {
+  "id": "reflexive",
+  "level": "A2",
+  "title": "Reflexive verbs",
+  "summary": "se lever, se coucher and others.",
+  "patterns": [],
+  "items": []
+ }
+]

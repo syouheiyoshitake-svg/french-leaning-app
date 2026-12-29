@@ -1,14 +1,19 @@
 import { clearLocal, openLocal, type LocalDB, type StoredSettings } from "./local";
 import type { Remote } from "./remote";
-import { getScheduler, replayAll, replayWord, type CardState, type Scheduler } from "./srs";
+import { getScheduler, replayAll, replayPatterns, replayWord, type CardState, type PatternState, type Scheduler } from "./srs";
 import { syncOnce } from "./sync";
-import { DEFAULT_SETTINGS, type Flag, type FlagStatus, type LogEntry, type Settings } from "./types";
+import { DEFAULT_SETTINGS, type Flag, type FlagStatus, type GrammarLog, type LogEntry, type Settings } from "./types";
 
 export type SyncState = "idle" | "syncing" | "offline" | "error" | "signed-out";
 export type AppState = {
   ready: boolean;
   error: string | null;
   logs: LogEntry[];
+  grammar: GrammarLog[];
+  /** Review state for each grammar pattern */
+  patterns: Map<string, PatternState>;
+  /** The grammar table hasn't been created in Supabase yet */
+  grammarMissing: boolean;
   cards: Map<string, CardState>;
   flags: Map<string, Flag>;
   settings: Settings;
@@ -20,6 +25,9 @@ const EMPTY: AppState = {
   ready: false,
   error: null,
   logs: [],
+  grammar: [],
+  patterns: new Map(),
+  grammarMissing: false,
   cards: new Map(),
   flags: new Map(),
   settings: DEFAULT_SETTINGS,
@@ -65,9 +73,9 @@ export class Store {
 
   async init(): Promise<void> {
     try {
-      [this.db, this.scheduler] = await Promise.all([openLocal(this.opts.dbName), getScheduler()]);
+      [this.db, this.scheduler] = await Promise.all([openLocal(this.opts.dbName, () => this.set({ error: "Another tab has an older version of the app open. Close it, then reload this page." })), getScheduler()]);
       await this.load();
-      this.set({ ready: true });
+      this.set({ ready: true, error: null });
     } catch (e) {
       this.set({ error: e instanceof Error ? e.message : String(e) });
       return;
@@ -76,17 +84,20 @@ export class Store {
   }
 
   private load = () => this.turn(async () => {
-    const [logs, flags, settings] = await Promise.all([
+    const [logs, grammar, flags, settings] = await Promise.all([
       this.db.getAll("logs"),
+      this.db.getAll("grammar"),
       this.db.getAll("flags"),
       this.db.get("kv", "settings") as Promise<StoredSettings | undefined>,
     ]);
     this.set({
       logs,
       cards: replayAll(this.scheduler, logs),
+      grammar,
+      patterns: replayPatterns(this.scheduler, grammar),
       flags: new Map(flags.map((f) => [f.word_id, f])),
       settings: settings ?? DEFAULT_SETTINGS,
-      pending: logs.filter((l) => l.pending).length + flags.filter((f) => f.pending).length + (settings?.pending ?? 0),
+      pending: logs.filter((l) => l.pending).length + grammar.filter((l) => l.pending).length + flags.filter((f) => f.pending).length + (settings?.pending ?? 0),
     });
   });
 
@@ -102,6 +113,15 @@ export class Store {
     const cards = new Map(this.state.cards);
     if (card) cards.set(entry.word_id, card);
     this.set({ logs, cards, pending: this.state.pending + 1 });
+  }
+
+  async answerGrammar(entry: GrammarLog): Promise<void> {
+    await this.turn(async () => {
+      await this.db.put("grammar", { ...entry, pending: 1 });
+      const grammar = [...this.state.grammar, entry];
+      this.set({ grammar, patterns: replayPatterns(this.scheduler, grammar), pending: this.state.pending + 1 });
+    });
+    void this.sync();
   }
 
   async setFlag(word_id: string, status: FlagStatus): Promise<void> {
@@ -152,9 +172,9 @@ export class Store {
         await this.db.put("kv", user, "owner");
         await this.load();
       }
-      await syncOnce(this.db, this.opts.remote);
+      const { grammarMissing } = await syncOnce(this.db, this.opts.remote);
       await this.load();
-      this.set({ sync: "idle" });
+      this.set({ sync: "idle", grammarMissing });
     } catch {
       this.set({ sync: this.opts.isOnline() ? "error" : "offline" });
     }

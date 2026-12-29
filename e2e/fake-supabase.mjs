@@ -2,8 +2,8 @@
 import { createServer } from "node:http";
 
 const user = { id: "00000000-0000-0000-0000-000000000001", aud: "authenticated", role: "authenticated", email: "test@example.com" };
-const tables = { review_log: new Map(), word_flags: new Map(), user_settings: new Map() };
-const keyOf = { review_log: (r) => r.id, word_flags: (r) => r.word_id, user_settings: () => user.id };
+const tables = { review_log: new Map(), grammar_log: new Map(), word_flags: new Map(), user_settings: new Map() };
+const keyOf = { review_log: (r) => r.id, grammar_log: (r) => r.id, word_flags: (r) => r.word_id, user_settings: () => user.id };
 
 createServer(async (req, res) => {
   const url = new URL(req.url, "http://x");
@@ -28,7 +28,7 @@ createServer(async (req, res) => {
     for await (const c of req) body += c;
     for (const row of [JSON.parse(body)].flat()) {
       const old = table.get(keyOf[name](row));
-      if (name === "review_log" ? !old : !old || old.updated_at <= row.updated_at)
+      if (name.endsWith("_log") ? !old : !old || old.updated_at <= row.updated_at)
         table.set(keyOf[name](row), { ...row, received_at: new Date().toISOString() });
     }
     return res.writeHead(201).end();
