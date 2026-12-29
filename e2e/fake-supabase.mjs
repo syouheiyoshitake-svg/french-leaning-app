@@ -2,8 +2,8 @@
 import { createServer } from "node:http";
 
 const user = { id: "00000000-0000-0000-0000-000000000001", aud: "authenticated", role: "authenticated", email: "test@example.com" };
-const tables = { review_log: new Map(), grammar_log: new Map(), word_flags: new Map(), user_settings: new Map() };
-const keyOf = { review_log: (r) => r.id, grammar_log: (r) => r.id, word_flags: (r) => r.word_id, user_settings: () => user.id };
+const tables = { review_log: new Map(), grammar_log: new Map(), event_log: new Map(), word_flags: new Map(), user_settings: new Map() };
+const keyOf = { review_log: (r) => r.id, grammar_log: (r) => r.id, event_log: (r) => r.id, word_flags: (r) => r.word_id, user_settings: () => user.id };
 
 createServer(async (req, res) => {
   const url = new URL(req.url, "http://x");
@@ -20,6 +20,7 @@ createServer(async (req, res) => {
     return res.end(JSON.stringify({ access_token, refresh_token: "r", token_type: "bearer", expires_in: 3600, expires_at: exp, user }));
   }
   if (url.pathname.startsWith("/auth/v1/")) return res.end("{}");
+  if (url.pathname === "/rest/v1/rpc/speech_totals") return res.end(JSON.stringify({ day: 30, month: 600, dayLimit: 900, monthLimit: 16200 }));
   const name = url.pathname.replace("/rest/v1/", "");
   const table = tables[name];
   if (!table) return res.writeHead(404).end("{}");

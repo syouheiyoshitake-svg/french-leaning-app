@@ -3,12 +3,13 @@ import { expect, it } from "vitest";
 import { openDB } from "idb";
 import { MissingTable, type FromServer, type Remote } from "./remote";
 import { Store } from "./store";
-import type { Flag, GrammarLog, LogEntry, Settings } from "./types";
+import type { AppEvent, Flag, GrammarLog, LogEntry, Settings } from "./types";
 import { WORDS } from "./words";
 
 function server() {
   const logs = new Map<string, FromServer<LogEntry>>();
   const grammar = new Map<string, FromServer<GrammarLog>>();
+  const events = new Map<string, FromServer<AppEvent>>();
   const flags = new Map<string, Flag>();
   let settings: Settings | null = null;
   let tick = Date.parse("2026-01-05T12:00:00Z");
@@ -23,6 +24,10 @@ function server() {
       for (const x of l) if (!grammar.has(x.id)) grammar.set(x.id, { ...x, received_at: new Date((tick += 1000)).toISOString() });
     },
     pullGrammar: async (since) => [...grammar.values()].filter((l) => !since || l.received_at >= since),
+    async pushEvents(l) {
+      for (const x of l) if (!events.has(x.id)) events.set(x.id, { ...x, received_at: new Date((tick += 1000)).toISOString() });
+    },
+    pullEvents: async (since) => [...events.values()].filter((l) => !since || l.received_at >= since),
     async pushFlags(f) {
       for (const x of f) if (!flags.has(x.word_id) || flags.get(x.word_id)!.updated_at <= x.updated_at) flags.set(x.word_id, x);
     },
@@ -157,10 +162,10 @@ it("keeps vocabulary syncing, and grammar answers safe, when the grammar table i
   await phone.store.answer(entry(A.id));
   await phone.store.sync();
   expect(logs.size).toBe(1);
-  expect(phone.store.getState()).toMatchObject({ sync: "idle", grammarMissing: true, pending: 1 });
+  expect(phone.store.getState()).toMatchObject({ sync: "idle", missing: ["0002_grammar.sql"], pending: 1 });
   Object.assign(parts, { pushGrammar: remote.pushGrammar, pullGrammar: remote.pullGrammar });
   await phone.store.sync();
-  expect(phone.store.getState()).toMatchObject({ grammarMissing: false, pending: 0 });
+  expect(phone.store.getState()).toMatchObject({ missing: [], pending: 0 });
 });
 
 it("keeps the history of someone updating from the first version", async () => {
@@ -178,4 +183,17 @@ it("keeps the history of someone updating from the first version", async () => {
   await phone.store.init();
   expect(phone.store.getState()).toMatchObject({ error: null, ready: true, pending: 0 });
   expect(phone.store.getState().cards.size).toBe(1);
+});
+
+it("syncs listening and speaking results", async () => {
+  const { remote } = server();
+  const phone = device(remote);
+  const laptop = device(remote);
+  await Promise.all([phone.store.init(), laptop.store.init()]);
+  phone.online = false;
+  await phone.store.addEvent({ id: crypto.randomUUID(), kind: "clip", data: { clip: "a01", first: 3, questions: 3, catches: 2, replays: 0, exam: false, ms: 1 }, device: "phone", reviewed_at: "2026-01-05T10:00:00.000Z" });
+  phone.online = true;
+  await phone.store.sync();
+  await laptop.store.sync();
+  expect(laptop.store.getState().events).toMatchObject([{ kind: "clip", data: { clip: "a01" } }]);
 });

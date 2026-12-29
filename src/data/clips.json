@@ -1,0 +1,3279 @@
+[
+ {
+  "id": "a01",
+  "level": "A2",
+  "title": "Chez le médecin",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "M",
+    "fr": "Bonjour docteur. J'ai mal à la gorge depuis trois jours.",
+    "en": "Hello, doctor. I've had a sore throat for three days.",
+    "links": [
+     [
+      31,
+      36,
+      "x-gorge-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Vous avez de la fièvre ?",
+    "en": "Do you have a fever?",
+    "links": [
+     [
+      16,
+      22,
+      "fievre-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Oui, un peu, surtout le soir. Et je tousse la nuit.",
+    "en": "Yes, a little, especially in the evening. And I cough at night.",
+    "links": [
+     [
+      13,
+      20,
+      "surtout-adv"
+     ],
+     [
+      36,
+      42,
+      "x-tousser-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "D'accord. Ce n'est pas grave. Je vous donne un sirop et vous devez vous reposer.",
+    "en": "OK. It's nothing serious. I'm giving you a syrup, and you must rest.",
+    "links": [
+     [
+      23,
+      28,
+      "x-grave-adj"
+     ],
+     [
+      47,
+      52,
+      "x-sirop-n"
+     ],
+     [
+      72,
+      79,
+      "x-se-reposer-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Est-ce que je peux travailler demain ?",
+    "en": "Can I work tomorrow?",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Non, restez chez vous jusqu'à vendredi. Si ça ne va pas mieux lundi, revenez me voir.",
+    "en": "No, stay at home until Friday. If you're not better on Monday, come back and see me.",
+    "links": []
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is this conversation about?",
+    "answer": "A sick man seeing a doctor",
+    "wrong": [
+     "A man looking for a job",
+     "A man buying medicine for his son"
+    ]
+   },
+   {
+    "question": "When is the man's fever worst?",
+    "answer": "In the evening",
+    "wrong": [
+     "In the morning",
+     "At lunchtime",
+     "All day long"
+    ]
+   },
+   {
+    "question": "What should he do if he isn't better on Monday?",
+    "answer": "See the doctor again",
+    "wrong": [
+     "Go to the hospital",
+     "Go back to work",
+     "Take another syrup"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Et je tousse la nuit.",
+    "wrong": [
+     "Je ne tousse pas la nuit.",
+     "Et je tousse l'après-midi."
+    ]
+   },
+   {
+    "answer": "Restez chez vous jusqu'à vendredi.",
+    "wrong": [
+     "Restez chez vous jusqu'à mercredi.",
+     "Vous restez chez vous vendredi."
+    ]
+   }
+  ],
+  "words": [
+   "x-gorge-n",
+   "x-tousser-v",
+   "x-sirop-n",
+   "x-se-reposer-v",
+   "x-grave-adj"
+  ],
+  "count": 65
+ },
+ {
+  "id": "a02",
+  "level": "A2",
+  "title": "Au téléphone avec le propriétaire",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "F",
+    "fr": "Allô, bonjour. Je vous appelle pour l'appartement de la rue Victor Hugo.",
+    "en": "Hello. I'm calling about the apartment on Victor Hugo Street.",
+    "links": [
+     [
+      0,
+      4,
+      "x-allo-x"
+     ],
+     [
+      38,
+      49,
+      "appartement-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Oui, bonjour madame. Il est toujours libre.",
+    "en": "Yes, hello. It's still available.",
+    "links": [
+     [
+      37,
+      42,
+      "x-libre-adj"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Très bien. Le loyer est de combien ?",
+    "en": "Great. How much is the rent?",
+    "links": [
+     [
+      14,
+      19,
+      "loyer-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Huit cent cinquante euros par mois, avec le chauffage.",
+    "en": "Eight hundred and fifty euros a month, including heating.",
+    "links": [
+     [
+      30,
+      34,
+      "x-mois-n"
+     ],
+     [
+      44,
+      53,
+      "chauffage-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Et il est à quel étage ?",
+    "en": "And what floor is it on?",
+    "links": [
+     [
+      17,
+      22,
+      "etage-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Au quatrième, mais il y a un ascenseur.",
+    "en": "On the fourth, but there's an elevator.",
+    "links": [
+     [
+      29,
+      38,
+      "ascenseur-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Est-ce que je peux le visiter samedi matin ?",
+    "en": "Can I visit it on Saturday morning?",
+    "links": [
+     [
+      22,
+      29,
+      "x-visiter-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Samedi matin, je ne suis pas là. Venez plutôt à quinze heures.",
+    "en": "I'm not there on Saturday morning. Come at 3 p.m. instead.",
+    "links": [
+     [
+      39,
+      45,
+      "plutot-adv"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why is the woman calling?",
+    "answer": "To rent an apartment",
+    "wrong": [
+     "To sell an apartment",
+     "To complain about the heating"
+    ]
+   },
+   {
+    "question": "What is included in the 850 euros?",
+    "answer": "The heating",
+    "wrong": [
+     "The electricity",
+     "The furniture",
+     "The parking"
+    ]
+   },
+   {
+    "question": "When will she visit?",
+    "answer": "Saturday afternoon",
+    "wrong": [
+     "Saturday morning",
+     "Friday afternoon",
+     "Sunday morning"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Il est toujours libre.",
+    "wrong": [
+     "Il n'est plus libre.",
+     "Il est bientôt libre."
+    ]
+   },
+   {
+    "answer": "Au quatrième, mais il y a un ascenseur.",
+    "wrong": [
+     "Au troisième, avec un ascenseur.",
+     "Au quatrième, mais il n'y a pas d'ascenseur."
+    ]
+   }
+  ],
+  "words": [
+   "x-libre-adj",
+   "x-visiter-v",
+   "x-mois-n",
+   "x-allo-x"
+  ],
+  "count": 72
+ },
+ {
+  "id": "a03",
+  "level": "A2",
+  "title": "Annonce à la gare",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "F",
+    "fr": "Mesdames et messieurs, votre attention, s'il vous plaît.",
+    "en": "Ladies and gentlemen, your attention, please.",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Le train numéro six mille douze, à destination de Lyon, va partir avec vingt-cinq minutes de retard.",
+    "en": "Train number 6012 to Lyon will leave 25 minutes late.",
+    "links": [
+     [
+      93,
+      99,
+      "retard-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Un arbre est tombé sur la voie à cause de l'orage.",
+    "en": "A tree has fallen on the track because of the storm.",
+    "links": [
+     [
+      3,
+      8,
+      "arbre-n"
+     ],
+     [
+      13,
+      18,
+      "x-tomber-v"
+     ],
+     [
+      26,
+      30,
+      "x-voie-n"
+     ],
+     [
+      44,
+      49,
+      "orage-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Le train partira de la voie sept, et non de la voie quatre.",
+    "en": "The train will leave from platform 7, not platform 4.",
+    "links": [
+     [
+      23,
+      27,
+      "x-voie-n"
+     ],
+     [
+      47,
+      51,
+      "x-voie-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Les voyageurs qui ont une correspondance à Lyon peuvent parler à un employé à l'accueil.",
+    "en": "Travellers with a connection in Lyon can speak to an employee at the information desk.",
+    "links": [
+     [
+      4,
+      13,
+      "x-voyageur-n"
+     ],
+     [
+      26,
+      40,
+      "correspondance-n"
+     ],
+     [
+      68,
+      75,
+      "employe-n"
+     ],
+     [
+      80,
+      87,
+      "x-accueil-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Nous vous remercions de votre patience.",
+    "en": "Thank you for your patience.",
+    "links": [
+     [
+      10,
+      20,
+      "remercier-v"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the main message?",
+    "answer": "A train is late",
+    "wrong": [
+     "A train is cancelled",
+     "A new train line is opening"
+    ]
+   },
+   {
+    "question": "Why is there a problem?",
+    "answer": "A tree fell on the track",
+    "wrong": [
+     "A driver is sick",
+     "There is a strike",
+     "There is snow"
+    ]
+   },
+   {
+    "question": "Where should passengers go to take the train?",
+    "answer": "Platform 7",
+    "wrong": [
+     "Platform 4",
+     "Platform 6",
+     "The information desk"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Avec vingt-cinq minutes de retard.",
+    "wrong": [
+     "Avec quinze minutes de retard.",
+     "Avec trente-cinq minutes de retard."
+    ]
+   },
+   {
+    "answer": "À cause de l'orage.",
+    "wrong": [
+     "À cause de la neige.",
+     "À cause de l'heure."
+    ]
+   }
+  ],
+  "words": [
+   "x-voie-n",
+   "x-tomber-v",
+   "x-accueil-n",
+   "x-voyageur-n"
+  ],
+  "count": 70
+ },
+ {
+  "id": "a04",
+  "level": "A2",
+  "title": "Le premier jour",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "M",
+    "fr": "Salut, je m'appelle Karim. Tu es la nouvelle stagiaire ?",
+    "en": "Hi, my name is Karim. Are you the new intern?",
+    "links": [
+     [
+      45,
+      54,
+      "x-stagiaire-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Oui, bonjour. Moi, c'est Lucie. Je commence aujourd'hui.",
+    "en": "Yes, hello. I'm Lucie. I'm starting today.",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Bienvenue ! Ton bureau est ici, à côté de la fenêtre.",
+    "en": "Welcome! Your desk is here, next to the window.",
+    "links": [
+     [
+      0,
+      9,
+      "x-bienvenue-x"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Merci. Il y a une réunion ce matin, non ?",
+    "en": "Thanks. There's a meeting this morning, isn't there?",
+    "links": [
+     [
+      18,
+      25,
+      "reunion-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Oui, à dix heures, au deuxième étage. Et à midi, on mange souvent ensemble en bas.",
+    "en": "Yes, at ten, on the second floor. And at noon we often eat together downstairs.",
+    "links": [
+     [
+      31,
+      36,
+      "etage-n"
+     ],
+     [
+      66,
+      74,
+      "x-ensemble-adv"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Super. Et le mot de passe pour l'ordinateur ?",
+    "en": "Great. And the password for the computer?",
+    "links": [
+     [
+      33,
+      43,
+      "x-ordinateur-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Demande à Sophie, elle s'occupe de ça.",
+    "en": "Ask Sophie, she takes care of that.",
+    "links": [
+     [
+      25,
+      31,
+      "x-s-occuper-v"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is happening?",
+    "answer": "A new intern is arriving at work",
+    "wrong": [
+     "Two old friends are meeting",
+     "A woman is leaving her job"
+    ]
+   },
+   {
+    "question": "Where is Lucie's desk?",
+    "answer": "Next to the window",
+    "wrong": [
+     "On the second floor",
+     "Next to the door",
+     "Downstairs"
+    ]
+   },
+   {
+    "question": "Who should Lucie ask about the password?",
+    "answer": "Sophie",
+    "wrong": [
+     "Karim",
+     "The director",
+     "Nobody, she has it"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Tu es la nouvelle stagiaire ?",
+    "wrong": [
+     "Tu as une nouvelle stagiaire ?",
+     "Tu es le nouveau stagiaire ?"
+    ]
+   },
+   {
+    "answer": "On mange souvent ensemble en bas.",
+    "wrong": [
+     "On mange souvent chez ma mère en bas.",
+     "On mange rarement ensemble en bas."
+    ]
+   }
+  ],
+  "words": [
+   "x-stagiaire-n",
+   "x-bienvenue-x",
+   "x-ordinateur-n",
+   "x-s-occuper-v",
+   "x-ensemble-adv"
+  ],
+  "count": 71
+ },
+ {
+  "id": "a05",
+  "level": "A2",
+  "title": "Au marché",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "M",
+    "fr": "Bonjour madame, vous désirez ?",
+    "en": "Good morning, what would you like?",
+    "links": [
+     [
+      21,
+      28,
+      "x-desirer-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Je voudrais un kilo de tomates et une salade, s'il vous plaît.",
+    "en": "I'd like a kilo of tomatoes and a lettuce, please.",
+    "links": [
+     [
+      23,
+      30,
+      "x-tomate-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Et avec ça ? Les fraises sont très bonnes en ce moment.",
+    "en": "Anything else? The strawberries are very good right now.",
+    "links": [
+     [
+      17,
+      24,
+      "x-fraise-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Elles coûtent combien ?",
+    "en": "How much are they?",
+    "links": [
+     [
+      6,
+      13,
+      "couter-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Quatre euros la barquette, ou sept euros les deux.",
+    "en": "Four euros a box, or seven euros for two.",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Alors j'en prends deux. Mes enfants adorent ça.",
+    "en": "Then I'll take two. My children love them.",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Voilà. Ça fait onze euros cinquante.",
+    "en": "Here you are. That's eleven euros fifty.",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Je n'ai qu'un billet de vingt.",
+    "en": "I only have a twenty.",
+    "links": [
+     [
+      14,
+      20,
+      "billet-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Pas de problème, j'ai de la monnaie.",
+    "en": "No problem, I have change.",
+    "links": [
+     [
+      7,
+      15,
+      "x-probleme-n"
+     ],
+     [
+      28,
+      35,
+      "monnaie-n"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "Where are they?",
+    "answer": "At a market",
+    "wrong": [
+     "In a restaurant",
+     "At a bank"
+    ]
+   },
+   {
+    "question": "How much are two boxes of strawberries?",
+    "answer": "7 euros",
+    "wrong": [
+     "4 euros",
+     "8 euros",
+     "11.50 euros"
+    ]
+   },
+   {
+    "question": "Why does she buy two?",
+    "answer": "Her children love them",
+    "wrong": [
+     "They are free",
+     "She is making a cake",
+     "They are the last ones"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Alors j'en prends deux.",
+    "wrong": [
+     "Alors j'en prends douze.",
+     "Alors je prends deux."
+    ]
+   },
+   {
+    "answer": "Je n'ai qu'un billet de vingt.",
+    "wrong": [
+     "Je n'ai pas un billet de vingt.",
+     "J'ai un billet de vingt."
+    ]
+   }
+  ],
+  "words": [
+   "x-fraise-n",
+   "x-desirer-v",
+   "x-tomate-n",
+   "x-probleme-n"
+  ],
+  "count": 69
+ },
+ {
+  "id": "a06",
+  "level": "A2",
+  "title": "Un message de Paul",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "M",
+    "fr": "Salut Anne, c'est Paul. Je t'appelle parce que je ne peux pas venir ce soir.",
+    "en": "Hi Anne, it's Paul. I'm calling because I can't come tonight.",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Ma voiture est en panne et il n'y a plus de bus après vingt heures.",
+    "en": "My car has broken down and there are no more buses after 8 p.m.",
+    "links": [
+     [
+      18,
+      23,
+      "panne-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Je suis vraiment désolé, j'avais préparé un gâteau au chocolat !",
+    "en": "I'm really sorry, I had made a chocolate cake!",
+    "links": [
+     [
+      17,
+      23,
+      "x-desole-adj"
+     ],
+     [
+      33,
+      40,
+      "x-preparer-v"
+     ],
+     [
+      44,
+      50,
+      "x-gateau-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Est-ce qu'on peut se voir dimanche ? On pourrait déjeuner chez moi.",
+    "en": "Can we meet on Sunday? We could have lunch at my place.",
+    "links": [
+     [
+      49,
+      57,
+      "x-dejeuner-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Rappelle-moi demain, mais pas avant onze heures parce que je travaille.",
+    "en": "Call me back tomorrow, but not before eleven because I'm working.",
+    "links": [
+     [
+      0,
+      8,
+      "x-rappeler-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Bonne soirée et dis bonjour à tout le monde !",
+    "en": "Have a nice evening, and say hello to everyone!",
+    "links": []
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why is Paul calling?",
+    "answer": "He can't come tonight",
+    "wrong": [
+     "He is late",
+     "He wants to borrow a car"
+    ]
+   },
+   {
+    "question": "What does he suggest for Sunday?",
+    "answer": "Lunch at his place",
+    "wrong": [
+     "Dinner at a restaurant",
+     "A bus trip",
+     "A birthday party"
+    ]
+   },
+   {
+    "question": "When should Anne call him back?",
+    "answer": "After eleven tomorrow",
+    "wrong": [
+     "Tonight after eight",
+     "Before eleven tomorrow",
+     "On Sunday"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Il n'y a plus de bus.",
+    "wrong": [
+     "Il y a plus de bus.",
+     "Il n'y a pas de but."
+    ]
+   },
+   {
+    "answer": "On peut se voir dimanche.",
+    "wrong": [
+     "On pourrait se voir demain.",
+     "On va se voir dimanche."
+    ]
+   }
+  ],
+  "words": [
+   "x-gateau-n",
+   "x-preparer-v",
+   "x-dejeuner-v",
+   "x-desole-adj",
+   "x-rappeler-v"
+  ],
+  "count": 74
+ },
+ {
+  "id": "a07",
+  "level": "A2",
+  "title": "La météo du week-end",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "F",
+    "fr": "Et maintenant, le temps pour ce week-end.",
+    "en": "And now, the weather for this weekend.",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Samedi, il fera froid dans le nord, avec trois degrés le matin et un peu de neige sur les montagnes.",
+    "en": "On Saturday it will be cold in the north, with three degrees in the morning and a little snow in the mountains.",
+    "links": [
+     [
+      47,
+      53,
+      "x-degre-n"
+     ],
+     [
+      76,
+      81,
+      "neige-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Dans le sud, il y aura du soleil, mais aussi beaucoup de vent.",
+    "en": "In the south it will be sunny, but also very windy.",
+    "links": [
+     [
+      26,
+      32,
+      "x-soleil-n"
+     ],
+     [
+      57,
+      61,
+      "x-vent-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Dimanche, la pluie arrivera par l'ouest et elle durera toute la journée.",
+    "en": "On Sunday, rain will arrive from the west and last all day.",
+    "links": [
+     [
+      13,
+      18,
+      "pluie-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "N'oubliez pas votre parapluie !",
+    "en": "Don't forget your umbrella!",
+    "links": [
+     [
+      20,
+      29,
+      "x-parapluie-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Lundi, le temps sera plus doux, avec douze degrés à Paris.",
+    "en": "On Monday it will be milder, with twelve degrees in Paris.",
+    "links": [
+     [
+      26,
+      30,
+      "x-doux-adj"
+     ],
+     [
+      43,
+      49,
+      "x-degre-n"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is this?",
+    "answer": "A weather forecast",
+    "wrong": [
+     "A travel advertisement",
+     "A news story about an accident"
+    ]
+   },
+   {
+    "question": "What will the south be like on Saturday?",
+    "answer": "Sunny and windy",
+    "wrong": [
+     "Cold and snowy",
+     "Rainy all day",
+     "Warm with no wind"
+    ]
+   },
+   {
+    "question": "How long will Sunday's rain last?",
+    "answer": "All day",
+    "wrong": [
+     "The morning only",
+     "One hour",
+     "Until Monday night"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Avec douze degrés à Paris.",
+    "wrong": [
+     "Avec deux degrés à Paris.",
+     "Avec dix degrés à Paris."
+    ]
+   },
+   {
+    "answer": "Elle durera toute la journée.",
+    "wrong": [
+     "Elle dure toute la journée.",
+     "Elle durera deux journées."
+    ]
+   }
+  ],
+  "words": [
+   "x-parapluie-n",
+   "x-vent-n",
+   "x-doux-adj",
+   "x-degre-n",
+   "x-soleil-n"
+  ],
+  "count": 68
+ },
+ {
+  "id": "a08",
+  "level": "A2",
+  "title": "À la bibliothèque",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "F",
+    "fr": "Bonjour, je voudrais m'inscrire, s'il vous plaît.",
+    "en": "Hello, I'd like to sign up, please.",
+    "links": [
+     [
+      23,
+      31,
+      "inscrire-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Bien sûr. Vous habitez dans la ville ?",
+    "en": "Of course. Do you live in the city?",
+    "links": [
+     [
+      31,
+      36,
+      "x-ville-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Oui, depuis deux mois.",
+    "en": "Yes, for two months now.",
+    "links": [
+     [
+      17,
+      21,
+      "x-mois-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Alors c'est gratuit. Il me faut une pièce d'identité et une facture à votre nom.",
+    "en": "Then it's free. I need some ID and a bill in your name.",
+    "links": [
+     [
+      12,
+      19,
+      "gratuit-adj"
+     ],
+     [
+      44,
+      52,
+      "x-identite-n"
+     ],
+     [
+      60,
+      67,
+      "facture-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Voilà ma carte, mais je n'ai pas de facture avec moi.",
+    "en": "Here's my card, but I don't have a bill with me.",
+    "links": [
+     [
+      9,
+      14,
+      "x-carte-n"
+     ],
+     [
+      36,
+      43,
+      "facture-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Ce n'est pas grave, vous pouvez l'envoyer par courriel.",
+    "en": "That's all right, you can send it by email.",
+    "links": [
+     [
+      13,
+      18,
+      "x-grave-adj"
+     ],
+     [
+      34,
+      41,
+      "envoyer-v"
+     ],
+     [
+      46,
+      54,
+      "x-courriel-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Et combien de livres est-ce que je peux emprunter ?",
+    "en": "And how many books can I borrow?",
+    "links": [
+     [
+      40,
+      49,
+      "emprunter-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Cinq livres pendant trois semaines, et deux films.",
+    "en": "Five books for three weeks, and two films.",
+    "links": [
+     [
+      26,
+      34,
+      "x-semaine-n"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What does the woman want to do?",
+    "answer": "Join a library",
+    "wrong": [
+     "Buy some books",
+     "Open a bank account"
+    ]
+   },
+   {
+    "question": "What does she have to send by email?",
+    "answer": "A bill",
+    "wrong": [
+     "A photo",
+     "Her address",
+     "An ID card"
+    ]
+   },
+   {
+    "question": "How long can she keep the books?",
+    "answer": "Three weeks",
+    "wrong": [
+     "Two weeks",
+     "Five weeks",
+     "Two months"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Alors c'est gratuit.",
+    "wrong": [
+     "Alors ce n'est pas gratuit.",
+     "Alors c'était gratuit."
+    ]
+   },
+   {
+    "answer": "Je n'ai pas de facture avec moi.",
+    "wrong": [
+     "Je n'ai plus de facture avec moi.",
+     "J'ai une facture avec moi."
+    ]
+   }
+  ],
+  "words": [
+   "x-carte-n",
+   "x-identite-n",
+   "x-semaine-n",
+   "x-courriel-n",
+   "x-ville-n"
+  ],
+  "count": 72
+ },
+ {
+  "id": "a09",
+  "level": "A2",
+  "title": "Une nouvelle recette",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "F",
+    "fr": "Qu'est-ce que tu fais ? Ça sent bon !",
+    "en": "What are you making? It smells good!",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Je prépare une soupe de légumes. C'est la recette de ma grand-mère.",
+    "en": "I'm making a vegetable soup. It's my grandmother's recipe.",
+    "links": [
+     [
+      3,
+      10,
+      "x-preparer-v"
+     ],
+     [
+      24,
+      31,
+      "x-legume-n"
+     ],
+     [
+      42,
+      49,
+      "x-recette-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Qu'est-ce que tu mets dedans ?",
+    "en": "What do you put in it?",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Des carottes, des pommes de terre, un oignon et un peu de crème.",
+    "en": "Carrots, potatoes, an onion and a little cream.",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Tu ne mets pas de sel ?",
+    "en": "You don't add salt?",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Si, mais à la fin. D'abord, il faut couper les légumes, puis les faire cuire pendant une demi-heure.",
+    "en": "Yes, but at the end. First you have to cut the vegetables, then cook them for half an hour.",
+    "links": [
+     [
+      36,
+      42,
+      "x-couper-v"
+     ],
+     [
+      47,
+      54,
+      "x-legume-n"
+     ],
+     [
+      71,
+      76,
+      "x-cuire-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "J'ai déjà faim. Je peux t'aider ?",
+    "en": "I'm already hungry. Can I help you?",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Oui, tu peux mettre la table !",
+    "en": "Yes, you can set the table!",
+    "links": []
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the man doing?",
+    "answer": "Making soup",
+    "wrong": [
+     "Ordering a meal",
+     "Washing the dishes"
+    ]
+   },
+   {
+    "question": "When does he add the salt?",
+    "answer": "At the end",
+    "wrong": [
+     "At the beginning",
+     "Never",
+     "After ten minutes"
+    ]
+   },
+   {
+    "question": "What does he ask her to do?",
+    "answer": "Set the table",
+    "wrong": [
+     "Cut the vegetables",
+     "Buy some cream",
+     "Call his grandmother"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Tu ne mets pas de sel ?",
+    "wrong": [
+     "Tu mets un peu de sel ?",
+     "Tu ne mets plus de sel ?"
+    ]
+   },
+   {
+    "answer": "Je peux t'aider ?",
+    "wrong": [
+     "Je veux t'aider ?",
+     "Tu peux m'aider ?"
+    ]
+   }
+  ],
+  "words": [
+   "x-recette-n",
+   "x-couper-v",
+   "x-sel-n",
+   "x-legume-n",
+   "x-cuire-v"
+  ],
+  "count": 79
+ },
+ {
+  "id": "a10",
+  "level": "A2",
+  "title": "Des vacances ratées",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "M",
+    "fr": "Alors, ces vacances en Bretagne ?",
+    "en": "So, how was the vacation in Brittany?",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Oh là là, une catastrophe ! Il a plu tous les jours.",
+    "en": "Oh dear, a disaster! It rained every day.",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Mais vous étiez à l'hôtel, non ?",
+    "en": "But you were in a hotel, weren't you?",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Non, on faisait du camping ! La deuxième nuit, notre tente était pleine d'eau.",
+    "en": "No, we were camping! On the second night, our tent was full of water.",
+    "links": [
+     [
+      53,
+      58,
+      "x-tente-n"
+     ],
+     [
+      65,
+      71,
+      "x-plein-adj"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Et qu'est-ce que vous avez fait ?",
+    "en": "And what did you do?",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "On a dormi dans la voiture. Le lendemain, on est rentrés à la maison.",
+    "en": "We slept in the car. The next day, we went home.",
+    "links": [
+     [
+      5,
+      10,
+      "x-dormir-v"
+     ],
+     [
+      31,
+      40,
+      "x-lendemain-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Et les enfants étaient tristes ?",
+    "en": "And were the children sad?",
+    "links": [
+     [
+      23,
+      30,
+      "x-triste-adj"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Pas du tout ! Ils ont adoré dormir dans la voiture.",
+    "en": "Not at all! They loved sleeping in the car.",
+    "links": [
+     [
+      28,
+      34,
+      "x-dormir-v"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "How was the vacation?",
+    "answer": "It went badly",
+    "wrong": [
+     "It was relaxing",
+     "It hasn't started yet"
+    ]
+   },
+   {
+    "question": "Where were they supposed to sleep?",
+    "answer": "In a tent",
+    "wrong": [
+     "In a hotel",
+     "In the car",
+     "At a friend's house"
+    ]
+   },
+   {
+    "question": "How did the children feel?",
+    "answer": "They loved sleeping in the car",
+    "wrong": [
+     "They were sad",
+     "They were sick",
+     "They were afraid of the rain"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Il a plu tous les jours.",
+    "wrong": [
+     "Il pleut tous les jours.",
+     "Il a plu toute la journée."
+    ]
+   },
+   {
+    "answer": "On est rentrés à la maison.",
+    "wrong": [
+     "On est restés à la maison.",
+     "On va rentrer à la maison."
+    ]
+   }
+  ],
+  "words": [
+   "x-lendemain-n",
+   "x-plein-adj",
+   "x-tente-n",
+   "x-triste-adj",
+   "x-dormir-v"
+  ],
+  "count": 77
+ },
+ {
+  "id": "a11",
+  "level": "A2",
+  "title": "Demander son chemin",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "F",
+    "fr": "Excusez-moi, monsieur. Je cherche la mairie.",
+    "en": "Excuse me, sir. I'm looking for the town hall.",
+    "links": [
+     [
+      0,
+      7,
+      "excuser-v"
+     ],
+     [
+      37,
+      43,
+      "mairie-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Vous êtes à pied ?",
+    "en": "Are you on foot?",
+    "links": [
+     [
+      12,
+      16,
+      "x-pied-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Oui, c'est loin ?",
+    "en": "Yes, is it far?",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Non, dix minutes. Vous allez tout droit jusqu'à la pharmacie, puis vous tournez à gauche.",
+    "en": "No, ten minutes. Go straight on to the pharmacy, then turn left.",
+    "links": [
+     [
+      51,
+      60,
+      "x-pharmacie-n"
+     ],
+     [
+      72,
+      79,
+      "x-tourner-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "À gauche après la pharmacie, d'accord.",
+    "en": "Left after the pharmacy, OK.",
+    "links": [
+     [
+      18,
+      27,
+      "x-pharmacie-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Ensuite, vous traversez le pont, et la mairie est en face du parc.",
+    "en": "Then you cross the bridge, and the town hall is opposite the park.",
+    "links": [
+     [
+      0,
+      7,
+      "ensuite-adv"
+     ],
+     [
+      14,
+      23,
+      "traverser-v"
+     ],
+     [
+      27,
+      31,
+      "x-pont-n"
+     ],
+     [
+      39,
+      45,
+      "mairie-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Merci beaucoup ! Vous savez si c'est ouvert le midi ?",
+    "en": "Thank you very much! Do you know if it's open at lunchtime?",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Je crois que ça ferme entre midi et quatorze heures.",
+    "en": "I think it closes between noon and 2 p.m.",
+    "links": [
+     [
+      3,
+      8,
+      "croire-v"
+     ],
+     [
+      16,
+      21,
+      "x-fermer-v"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What does the woman want?",
+    "answer": "Directions to the town hall",
+    "wrong": [
+     "Directions to a pharmacy",
+     "A bus ticket"
+    ]
+   },
+   {
+    "question": "What does she do at the pharmacy?",
+    "answer": "Turn left",
+    "wrong": [
+     "Turn right",
+     "Cross the bridge",
+     "Buy medicine"
+    ]
+   },
+   {
+    "question": "Where is the town hall?",
+    "answer": "Opposite the park",
+    "wrong": [
+     "Next to the pharmacy",
+     "Before the bridge",
+     "Behind the station"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Vous tournez à gauche.",
+    "wrong": [
+     "Vous tournez à droite.",
+     "Vous retournez à gauche."
+    ]
+   },
+   {
+    "answer": "C'est ouvert le midi ?",
+    "wrong": [
+     "C'est ouvert le lundi ?",
+     "C'est fermé le midi ?"
+    ]
+   }
+  ],
+  "words": [
+   "x-pied-n",
+   "x-pont-n",
+   "x-tourner-v",
+   "x-pharmacie-n",
+   "x-fermer-v"
+  ],
+  "count": 70
+ },
+ {
+  "id": "a12",
+  "level": "A2",
+  "title": "Le colis perdu",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "M",
+    "fr": "Service clients, bonjour.",
+    "en": "Customer service, hello.",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Bonjour. J'ai commandé des chaussures il y a deux semaines et je n'ai rien reçu.",
+    "en": "Hello. I ordered some shoes two weeks ago and I haven't received anything.",
+    "links": [
+     [
+      14,
+      22,
+      "x-commander-v"
+     ],
+     [
+      50,
+      58,
+      "x-semaine-n"
+     ],
+     [
+      75,
+      79,
+      "recevoir-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Je regarde. Vous avez le numéro de la commande ?",
+    "en": "Let me look. Do you have the order number?",
+    "links": [
+     [
+      38,
+      46,
+      "x-commande-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Oui, c'est le quatre-vingt-dix, zéro six.",
+    "en": "Yes, it's 90 06.",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Le colis est chez votre voisin depuis lundi, madame.",
+    "en": "The parcel has been at your neighbour's since Monday.",
+    "links": [
+     [
+      3,
+      8,
+      "colis-n"
+     ],
+     [
+      24,
+      30,
+      "voisin-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Chez mon voisin ? Il ne m'a rien dit !",
+    "en": "At my neighbour's? He didn't tell me!",
+    "links": [
+     [
+      9,
+      15,
+      "voisin-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Le livreur a laissé un papier dans votre boîte aux lettres.",
+    "en": "The delivery person left a note in your mailbox.",
+    "links": [
+     [
+      3,
+      10,
+      "x-livreur-n"
+     ],
+     [
+      41,
+      46,
+      "x-boite-n"
+     ],
+     [
+      51,
+      58,
+      "x-lettre-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Ah, je n'ai pas encore regardé. Je suis désolée. Merci !",
+    "en": "Ah, I haven't looked yet. I'm sorry. Thank you!",
+    "links": [
+     [
+      40,
+      47,
+      "x-desole-adj"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "Why is the woman calling?",
+    "answer": "Her order hasn't arrived",
+    "wrong": [
+     "Her shoes are too small",
+     "She wants to order shoes"
+    ]
+   },
+   {
+    "question": "Where is the parcel?",
+    "answer": "At her neighbour's",
+    "wrong": [
+     "In her mailbox",
+     "At the store",
+     "At the post office"
+    ]
+   },
+   {
+    "question": "What had she not done?",
+    "answer": "Checked her mailbox",
+    "wrong": [
+     "Paid for the shoes",
+     "Given her address",
+     "Called her neighbour's wife"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Je n'ai rien reçu.",
+    "wrong": [
+     "Je n'ai pas reçu.",
+     "Je l'ai bien reçu."
+    ]
+   },
+   {
+    "answer": "Je n'ai pas encore regardé.",
+    "wrong": [
+     "Je n'ai pas bien regardé.",
+     "Je n'ai jamais regardé."
+    ]
+   }
+  ],
+  "words": [
+   "x-commander-v",
+   "x-commande-n",
+   "x-boite-n",
+   "x-lettre-n",
+   "x-livreur-n"
+  ],
+  "count": 75
+ },
+ {
+  "id": "b01",
+  "level": "B1",
+  "title": "Un entretien d'embauche",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "F",
+    "fr": "Merci d'être venu. Pouvez-vous me parler de votre dernier emploi ?",
+    "en": "Thank you for coming. Can you tell me about your last job?",
+    "links": [
+     [
+      58,
+      64,
+      "emploi-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Oui. Pendant quatre ans, j'ai travaillé dans une entreprise de transport. Je m'occupais des données et des rapports.",
+    "en": "Yes. For four years, I worked for a transport company. I was in charge of data and reports.",
+    "links": [
+     [
+      49,
+      59,
+      "entreprise-n"
+     ],
+     [
+      79,
+      87,
+      "x-s-occuper-v"
+     ],
+     [
+      92,
+      99,
+      "x-donnee-n"
+     ],
+     [
+      107,
+      115,
+      "x-rapport-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Et pourquoi avez-vous quitté ce poste ?",
+    "en": "And why did you leave that position?",
+    "links": [
+     [
+      22,
+      28,
+      "x-quitter-v"
+     ],
+     [
+      32,
+      37,
+      "poste-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "L'entreprise a déménagé dans une autre ville, et je ne voulais pas quitter la région, parce que ma femme travaille ici.",
+    "en": "The company moved to another city, and I didn't want to leave the area, because my wife works here.",
+    "links": [
+     [
+      2,
+      12,
+      "entreprise-n"
+     ],
+     [
+      15,
+      23,
+      "demenager-v"
+     ],
+     [
+      39,
+      44,
+      "x-ville-n"
+     ],
+     [
+      67,
+      74,
+      "x-quitter-v"
+     ],
+     [
+      78,
+      84,
+      "x-region-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Je comprends. Quelle est votre principale qualité, selon vous ?",
+    "en": "I understand. What would you say is your main strength?",
+    "links": [
+     [
+      42,
+      49,
+      "qualite-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Je pense que je suis patient. J'aime expliquer les choses compliquées simplement.",
+    "en": "I think I'm patient. I like explaining complicated things simply.",
+    "links": [
+     [
+      3,
+      8,
+      "penser-v"
+     ],
+     [
+      37,
+      46,
+      "expliquer-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "C'est important chez nous. Vous seriez disponible à partir de quand ?",
+    "en": "That's important here. When would you be available?",
+    "links": [
+     [
+      39,
+      49,
+      "x-disponible-adj"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "À partir du quinze mars, si c'est possible.",
+    "en": "From March 15, if possible.",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Parfait. Nous vous donnerons une réponse avant la fin de la semaine.",
+    "en": "Perfect. We'll give you an answer before the end of the week.",
+    "links": [
+     [
+      60,
+      67,
+      "x-semaine-n"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is this conversation?",
+    "answer": "A job interview",
+    "wrong": [
+     "A meeting about a move",
+     "A performance review"
+    ]
+   },
+   {
+    "question": "Why did the man leave his last job?",
+    "answer": "The company moved away",
+    "wrong": [
+     "He was laid off",
+     "He wanted a higher salary",
+     "His wife changed jobs"
+    ]
+   },
+   {
+    "question": "When will he get an answer?",
+    "answer": "By the end of the week",
+    "wrong": [
+     "On March 15",
+     "The next day",
+     "In two weeks"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Je ne voulais pas quitter la région.",
+    "wrong": [
+     "Je ne veux pas quitter la région.",
+     "Je ne pouvais pas quitter la région."
+    ]
+   },
+   {
+    "answer": "Vous seriez disponible à partir de quand ?",
+    "wrong": [
+     "Vous serez disponible à partir de quand ?",
+     "Vous étiez disponible à partir de quand ?"
+    ]
+   }
+  ],
+  "words": [
+   "x-disponible-adj",
+   "x-rapport-n",
+   "x-quitter-v",
+   "x-donnee-n",
+   "x-region-n"
+  ],
+  "count": 111
+ },
+ {
+  "id": "b02",
+  "level": "B1",
+  "title": "Le télétravail",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "M",
+    "fr": "Depuis quelques années, de plus en plus de salariés travaillent chez eux un ou deux jours par semaine.",
+    "en": "In the last few years, more and more employees have been working from home one or two days a week.",
+    "links": [
+     [
+      43,
+      51,
+      "x-salarie-n"
+     ],
+     [
+      94,
+      101,
+      "x-semaine-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Selon une enquête récente, sept personnes sur dix sont satisfaites de cette organisation.",
+    "en": "According to a recent survey, seven out of ten people are happy with this arrangement.",
+    "links": [
+     [
+      10,
+      17,
+      "enquete-n"
+     ],
+     [
+      18,
+      25,
+      "x-recent-adj"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Elles disent qu'elles perdent moins de temps dans les transports et qu'elles dorment mieux.",
+    "en": "They say they waste less time travelling and sleep better.",
+    "links": [
+     [
+      77,
+      84,
+      "x-dormir-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Mais il y a aussi des inconvénients. Certains se sentent seuls et ont du mal à séparer le travail et la vie de famille.",
+    "en": "But there are drawbacks too. Some feel lonely and find it hard to separate work and family life.",
+    "links": [
+     [
+      22,
+      35,
+      "inconvenient-n"
+     ],
+     [
+      57,
+      62,
+      "x-seul-adj"
+     ],
+     [
+      79,
+      86,
+      "x-separer-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Pour les entreprises, la solution est souvent un mélange : deux jours à la maison et trois jours au bureau.",
+    "en": "For companies, the solution is often a mix: two days at home and three at the office.",
+    "links": [
+     [
+      9,
+      20,
+      "entreprise-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "« Il faut garder des moments ensemble », explique une directrice, « sinon on ne se connaît plus. »",
+    "en": "\"You have to keep some time together,\" explains one director, \"otherwise people no longer know each other.\"",
+    "links": [
+     [
+      10,
+      16,
+      "x-garder-v"
+     ],
+     [
+      29,
+      37,
+      "x-ensemble-adv"
+     ],
+     [
+      41,
+      49,
+      "expliquer-v"
+     ],
+     [
+      54,
+      64,
+      "directeur-n"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the report about?",
+    "answer": "Working from home",
+    "wrong": [
+     "Public transport",
+     "Family vacations"
+    ]
+   },
+   {
+    "question": "What do most people in the survey say?",
+    "answer": "They are happy with it",
+    "wrong": [
+     "They feel lonely",
+     "They want to stop",
+     "They work longer hours"
+    ]
+   },
+   {
+    "question": "What solution do companies often choose?",
+    "answer": "A mix of home and office",
+    "wrong": [
+     "Five days at the office",
+     "Working only from home",
+     "Smaller offices"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Certains se sentent seuls.",
+    "wrong": [
+     "Certains sont partis seuls.",
+     "Certains ne se sentent pas seuls."
+    ]
+   },
+   {
+    "answer": "Sinon on ne se connaît plus.",
+    "wrong": [
+     "Sinon on se connaît plus.",
+     "Sinon on ne se connaît pas."
+    ]
+   }
+  ],
+  "words": [
+   "x-salarie-n",
+   "x-recent-adj",
+   "x-seul-adj",
+   "x-garder-v",
+   "x-separer-v"
+  ],
+  "count": 108
+ },
+ {
+  "id": "b03",
+  "level": "B1",
+  "title": "Une fuite dans la salle de bains",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "F",
+    "fr": "Bonjour monsieur Martin, c'est Claire Petit, la locataire du troisième. J'ai un gros problème.",
+    "en": "Hello Mr. Martin, it's Claire Petit, the third-floor tenant. I have a big problem.",
+    "links": [
+     [
+      48,
+      57,
+      "locataire-n"
+     ],
+     [
+      85,
+      93,
+      "x-probleme-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Qu'est-ce qui se passe ?",
+    "en": "What's going on?",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Il y a une fuite dans la salle de bains. Il y a de l'eau partout, et ça commence à couler chez les voisins du dessous.",
+    "en": "There's a leak in the bathroom. There's water everywhere, and it's starting to drip into the neighbours' below.",
+    "links": [
+     [
+      11,
+      16,
+      "fuite-n"
+     ],
+     [
+      83,
+      89,
+      "x-couler-v"
+     ],
+     [
+      99,
+      106,
+      "voisin-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Vous avez fermé l'eau ?",
+    "en": "Did you turn off the water?",
+    "links": [
+     [
+      10,
+      15,
+      "x-fermer-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "J'ai essayé, mais je n'ai pas trouvé le robinet.",
+    "en": "I tried, but I couldn't find the tap.",
+    "links": [
+     [
+      5,
+      11,
+      "essayer-v"
+     ],
+     [
+      40,
+      47,
+      "x-robinet-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Il est sous l'évier de la cuisine, à droite. Fermez-le tout de suite.",
+    "en": "It's under the kitchen sink, on the right. Turn it off right away.",
+    "links": [
+     [
+      14,
+      19,
+      "x-evier-n"
+     ],
+     [
+      26,
+      33,
+      "cuisine-n"
+     ],
+     [
+      45,
+      51,
+      "x-fermer-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "D'accord. Et vous pouvez envoyer quelqu'un ?",
+    "en": "OK. And can you send someone?",
+    "links": [
+     [
+      25,
+      32,
+      "envoyer-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "J'appelle le plombier. Il devrait passer avant dix-huit heures. Pensez aussi à prévenir votre assurance.",
+    "en": "I'll call the plumber. He should come by before 6 p.m. Remember to let your insurance company know too.",
+    "links": [
+     [
+      13,
+      21,
+      "x-plombier-n"
+     ],
+     [
+      64,
+      70,
+      "penser-v"
+     ],
+     [
+      79,
+      87,
+      "x-prevenir-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Je le ferai dès que l'eau sera fermée. Merci !",
+    "en": "I'll do it as soon as the water is off. Thank you!",
+    "links": [
+     [
+      31,
+      37,
+      "x-fermer-v"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the problem?",
+    "answer": "There is a water leak",
+    "wrong": [
+     "The heating is broken",
+     "The neighbours are too loud"
+    ]
+   },
+   {
+    "question": "Where is the tap to turn off the water?",
+    "answer": "Under the kitchen sink",
+    "wrong": [
+     "In the bathroom",
+     "At the neighbours'",
+     "Next to the door"
+    ]
+   },
+   {
+    "question": "What will she do after turning the water off?",
+    "answer": "Contact her insurance company",
+    "wrong": [
+     "Call the plumber",
+     "Go to the neighbours'",
+     "Clean the kitchen"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Il devrait passer avant dix-huit heures.",
+    "wrong": [
+     "Il devait passer avant dix-huit heures.",
+     "Il devrait passer après dix-huit heures."
+    ]
+   },
+   {
+    "answer": "Je n'ai pas trouvé le robinet.",
+    "wrong": [
+     "Je n'ai pas fermé le robinet.",
+     "J'ai retrouvé le robinet."
+    ]
+   }
+  ],
+  "words": [
+   "x-couler-v",
+   "x-prevenir-v",
+   "x-robinet-n",
+   "x-evier-n",
+   "x-plombier-n"
+  ],
+  "count": 104
+ },
+ {
+  "id": "b04",
+  "level": "B1",
+  "title": "Moins de déchets",
+  "accent": "QC",
+  "lines": [
+   {
+    "speaker": "F",
+    "fr": "Dans notre quartier, à Montréal, une épicerie pas comme les autres a ouvert ses portes au printemps.",
+    "en": "In our neighbourhood in Montreal, an unusual grocery store opened this spring.",
+    "links": [
+     [
+      11,
+      19,
+      "quartier-n"
+     ],
+     [
+      37,
+      45,
+      "x-epicerie-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Ici, il n'y a presque pas d'emballage. Les clients apportent leurs propres contenants et achètent la quantité dont ils ont besoin.",
+    "en": "Here, there's almost no packaging. Customers bring their own containers and buy the amount they need.",
+    "links": [
+     [
+      14,
+      21,
+      "presque-adv"
+     ],
+     [
+      28,
+      37,
+      "x-emballage-n"
+     ],
+     [
+      101,
+      109,
+      "x-quantite-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Au début, les gens étaient surpris, raconte la propriétaire. Ils oubliaient leurs pots à la maison !",
+    "en": "At first, people were surprised, says the owner. They would forget their jars at home!",
+    "links": [
+     [
+      27,
+      34,
+      "x-surpris-adj"
+     ],
+     [
+      47,
+      59,
+      "proprietaire-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Aujourd'hui, elle reçoit plus de deux cents personnes par jour.",
+    "en": "Today, she gets more than two hundred people a day.",
+    "links": [
+     [
+      18,
+      24,
+      "recevoir-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Les prix sont parfois un peu plus élevés qu'au supermarché, mais on gaspille moins, donc on finit par économiser.",
+    "en": "Prices are sometimes a little higher than at the supermarket, but you waste less, so you end up saving money.",
+    "links": [
+     [
+      4,
+      8,
+      "prix-n"
+     ],
+     [
+      34,
+      40,
+      "x-eleve-adj"
+     ],
+     [
+      68,
+      76,
+      "gaspiller-v"
+     ],
+     [
+      84,
+      88,
+      "donc-conj"
+     ],
+     [
+      102,
+      112,
+      "economiser-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "La propriétaire espère ouvrir un deuxième magasin l'année prochaine.",
+    "en": "The owner hopes to open a second store next year.",
+    "links": [
+     [
+      3,
+      15,
+      "proprietaire-n"
+     ],
+     [
+      16,
+      22,
+      "esperer-v"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is special about this store?",
+    "answer": "It uses almost no packaging",
+    "wrong": [
+     "It is open all night",
+     "It sells only vegetables"
+    ]
+   },
+   {
+    "question": "What did customers do at first?",
+    "answer": "They forgot their containers",
+    "wrong": [
+     "They complained about the prices",
+     "They bought too much",
+     "They stayed away"
+    ]
+   },
+   {
+    "question": "Why can people save money there?",
+    "answer": "They waste less",
+    "wrong": [
+     "Everything is cheaper",
+     "Containers are free",
+     "There are sales every week"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "La quantité dont ils ont besoin.",
+    "wrong": [
+     "La quantité dont ils avaient besoin.",
+     "La quantité dont ils auront besoin."
+    ]
+   },
+   {
+    "answer": "On finit par économiser.",
+    "wrong": [
+     "On finira par économiser.",
+     "On a fini par économiser."
+    ]
+   }
+  ],
+  "words": [
+   "x-epicerie-n",
+   "x-emballage-n",
+   "x-quantite-n",
+   "x-eleve-adj",
+   "x-surpris-adj"
+  ],
+  "count": 93
+ },
+ {
+  "id": "b05",
+  "level": "B1",
+  "title": "Apprendre une langue après trente ans",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "M",
+    "fr": "Est-ce qu'il est plus difficile d'apprendre une langue quand on est adulte ?",
+    "en": "Is it harder to learn a language as an adult?",
+    "links": [
+     [
+      68,
+      74,
+      "x-adulte-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Pas forcément. Les enfants prononcent mieux, c'est vrai, mais les adultes apprennent la grammaire et le vocabulaire plus vite.",
+    "en": "Not necessarily. Children pronounce better, that's true, but adults learn grammar and vocabulary faster.",
+    "links": [
+     [
+      4,
+      13,
+      "x-forcement-adv"
+     ],
+     [
+      27,
+      37,
+      "x-prononcer-v"
+     ],
+     [
+      66,
+      73,
+      "x-adulte-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Alors pourquoi est-ce que beaucoup de gens abandonnent ?",
+    "en": "So why do many people give up?",
+    "links": [
+     [
+      43,
+      54,
+      "x-abandonner-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Parce qu'ils veulent aller trop vite. Ils étudient trois heures le dimanche, puis plus rien pendant dix jours.",
+    "en": "Because they want to go too fast. They study for three hours on Sunday, then nothing for ten days.",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Qu'est-ce que vous leur conseillez ?",
+    "en": "What do you advise them?",
+    "links": [
+     [
+      24,
+      34,
+      "conseiller-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Quinze minutes par jour, tous les jours. Il vaut mieux étudier peu, mais souvent. Et surtout, il ne faut pas avoir peur de faire des erreurs.",
+    "en": "Fifteen minutes a day, every day. It's better to study a little, but often. And above all, don't be afraid of making mistakes.",
+    "links": [
+     [
+      85,
+      92,
+      "surtout-adv"
+     ],
+     [
+      115,
+      119,
+      "peur-n"
+     ],
+     [
+      133,
+      140,
+      "erreur-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Et regarder des films, ça aide ?",
+    "en": "And does watching films help?",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Oui, à condition de ne pas lire les sous-titres dans votre langue !",
+    "en": "Yes, as long as you don't read the subtitles in your own language!",
+    "links": [
+     [
+      36,
+      47,
+      "x-sous-titre-n"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the conversation about?",
+    "answer": "Adults learning languages",
+    "wrong": [
+     "Children at school",
+     "Making films"
+    ]
+   },
+   {
+    "question": "What do adults do better than children?",
+    "answer": "Learn grammar and vocabulary",
+    "wrong": [
+     "Pronounce words",
+     "Remember films",
+     "Study for longer"
+    ]
+   },
+   {
+    "question": "What does the woman recommend?",
+    "answer": "A little study every day",
+    "wrong": [
+     "Three hours on Sundays",
+     "Reading subtitles",
+     "Moving abroad"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Il vaut mieux étudier peu, mais souvent.",
+    "wrong": [
+     "Il faut mieux étudier, plus souvent.",
+     "Il vaut mieux étudier plus, mais souvent."
+    ]
+   },
+   {
+    "answer": "Pas forcément.",
+    "wrong": [
+     "Pas vraiment.",
+     "Par moments."
+    ]
+   }
+  ],
+  "words": [
+   "x-abandonner-v",
+   "x-adulte-n",
+   "x-forcement-adv",
+   "x-sous-titre-n",
+   "x-prononcer-v"
+  ],
+  "count": 111
+ },
+ {
+  "id": "b06",
+  "level": "B1",
+  "title": "La grève des transports",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "F",
+    "fr": "Demain, il sera difficile de se déplacer dans la capitale. Les conducteurs de bus et de métro seront en grève pour la deuxième fois ce mois-ci.",
+    "en": "Tomorrow it will be hard to get around the capital. Bus and metro drivers will be on strike for the second time this month.",
+    "links": [
+     [
+      49,
+      57,
+      "x-capitale-n"
+     ],
+     [
+      63,
+      74,
+      "x-conducteur-n"
+     ],
+     [
+      104,
+      109,
+      "greve-n"
+     ],
+     [
+      135,
+      139,
+      "x-mois-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Ils demandent une augmentation de salaire et de meilleures conditions de travail.",
+    "en": "They are asking for a pay raise and better working conditions.",
+    "links": [
+     [
+      18,
+      30,
+      "x-augmentation-n"
+     ],
+     [
+      34,
+      41,
+      "salaire-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Selon la direction, un métro sur trois va circuler le matin, et un sur quatre l'après-midi.",
+    "en": "According to management, one metro in three will run in the morning, and one in four in the afternoon.",
+    "links": [
+     [
+      42,
+      50,
+      "x-circuler-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Les trains de banlieue, eux, ne sont pas concernés.",
+    "en": "Suburban trains are not affected.",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "La ville propose de louer gratuitement des vélos pendant toute la journée.",
+    "en": "The city is offering free bike rental all day.",
+    "links": [
+     [
+      3,
+      8,
+      "x-ville-n"
+     ],
+     [
+      9,
+      16,
+      "proposer-v"
+     ],
+     [
+      20,
+      25,
+      "louer-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Les syndicats ont prévu de rencontrer la direction jeudi. S'ils ne trouvent pas d'accord, la grève pourrait continuer la semaine prochaine.",
+    "en": "The unions plan to meet management on Thursday. If they don't reach an agreement, the strike could continue next week.",
+    "links": [
+     [
+      4,
+      13,
+      "syndicat-n"
+     ],
+     [
+      18,
+      23,
+      "prevoir-v"
+     ],
+     [
+      27,
+      37,
+      "rencontrer-v"
+     ],
+     [
+      82,
+      88,
+      "x-accord-n"
+     ],
+     [
+      93,
+      98,
+      "greve-n"
+     ],
+     [
+      121,
+      128,
+      "x-semaine-n"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What is the news story about?",
+    "answer": "A transport strike",
+    "wrong": [
+     "A new metro line",
+     "An accident on the metro"
+    ]
+   },
+   {
+    "question": "Which transport will run normally?",
+    "answer": "Suburban trains",
+    "wrong": [
+     "Buses",
+     "The metro in the morning",
+     "The metro in the afternoon"
+    ]
+   },
+   {
+    "question": "What could happen after Thursday?",
+    "answer": "The strike could continue",
+    "wrong": [
+     "Bikes will no longer be free",
+     "Drivers will lose their jobs",
+     "The metro will close"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Un métro sur trois va circuler.",
+    "wrong": [
+     "Un métro sur trois a circulé.",
+     "Deux métros sur trois vont circuler."
+    ]
+   },
+   {
+    "answer": "La grève pourrait continuer.",
+    "wrong": [
+     "La grève pouvait continuer.",
+     "La grève pourra continuer."
+    ]
+   }
+  ],
+  "words": [
+   "x-capitale-n",
+   "x-conducteur-n",
+   "x-augmentation-n",
+   "x-accord-n",
+   "x-circuler-v"
+  ],
+  "count": 96
+ },
+ {
+  "id": "b07",
+  "level": "B1",
+  "title": "Déménager à l'étranger",
+  "accent": "QC",
+  "lines": [
+   {
+    "speaker": "M",
+    "fr": "Ça fait un an que tu vis à Québec. Est-ce que tu regrettes ?",
+    "en": "You've been living in Quebec City for a year. Do you have any regrets?",
+    "links": [
+     [
+      49,
+      58,
+      "x-regretter-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Pas du tout, mais les premiers mois ont été difficiles. L'hiver est tellement long !",
+    "en": "Not at all, but the first months were hard. Winter is so long!",
+    "links": [
+     [
+      31,
+      35,
+      "x-mois-n"
+     ],
+     [
+      68,
+      77,
+      "x-tellement-adv"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Et la langue ? Tu parlais déjà français, non ?",
+    "en": "And the language? You already spoke French, didn't you?",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Oui, mais je ne comprenais pas toujours l'accent. Au travail, je demandais aux gens de répéter tout le temps.",
+    "en": "Yes, but I didn't always understand the accent. At work, I was always asking people to repeat.",
+    "links": [
+     [
+      42,
+      48,
+      "x-accent-n"
+     ],
+     [
+      87,
+      94,
+      "x-repeter-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Et maintenant ?",
+    "en": "And now?",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Ça va beaucoup mieux. Ce qui m'a aidée, c'est le club de marche du samedi. J'y ai rencontré presque tous mes amis.",
+    "en": "Much better. What helped me was the Saturday walking club. I met almost all my friends there.",
+    "links": [
+     [
+      57,
+      63,
+      "x-marche-n"
+     ],
+     [
+      82,
+      91,
+      "rencontrer-v"
+     ],
+     [
+      92,
+      99,
+      "presque-adv"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Donc tu restes ?",
+    "en": "So you're staying?",
+    "links": [
+     [
+      0,
+      4,
+      "donc-conj"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Au moins trois ans. Après, on verra. Ma famille me manque, mais ils viennent cet été.",
+    "en": "At least three years. After that, we'll see. I miss my family, but they're coming this summer.",
+    "links": [
+     [
+      51,
+      57,
+      "manquer-v"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What are they talking about?",
+    "answer": "The woman's life in Quebec City",
+    "wrong": [
+     "A trip they took together",
+     "The man's new job"
+    ]
+   },
+   {
+    "question": "What was difficult at work?",
+    "answer": "Understanding the accent",
+    "wrong": [
+     "The long hours",
+     "Making friends",
+     "The cold office"
+    ]
+   },
+   {
+    "question": "Where did she meet most of her friends?",
+    "answer": "At a walking club",
+    "wrong": [
+     "At work",
+     "In a French class",
+     "Online"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Ma famille me manque.",
+    "wrong": [
+     "Je manque à ma famille.",
+     "Ma famille me marque."
+    ]
+   },
+   {
+    "answer": "J'y ai rencontré presque tous mes amis.",
+    "wrong": [
+     "J'ai rencontré presque tous mes amis.",
+     "J'y ai rencontré tous mes amis."
+    ]
+   }
+  ],
+  "words": [
+   "x-regretter-v",
+   "x-accent-n",
+   "x-repeter-v",
+   "x-tellement-adv",
+   "x-marche-n"
+  ],
+  "count": 103
+ },
+ {
+  "id": "b08",
+  "level": "B1",
+  "title": "Acheter ou réparer ?",
+  "accent": "FR",
+  "lines": [
+   {
+    "speaker": "M",
+    "fr": "Mon téléphone ne marche plus. Je crois que je vais en acheter un nouveau.",
+    "en": "My phone doesn't work any more. I think I'm going to buy a new one.",
+    "links": [
+     [
+      33,
+      38,
+      "croire-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Tu l'as depuis combien de temps ?",
+    "en": "How long have you had it?",
+    "links": []
+   },
+   {
+    "speaker": "M",
+    "fr": "Deux ans seulement. C'est la batterie.",
+    "en": "Only two years. It's the battery.",
+    "links": []
+   },
+   {
+    "speaker": "F",
+    "fr": "Alors fais-la changer ! Ça coûte cinquante euros, au lieu de sept cents.",
+    "en": "Then have it replaced! It costs fifty euros, instead of seven hundred.",
+    "links": [
+     [
+      14,
+      21,
+      "x-changer-v"
+     ],
+     [
+      27,
+      32,
+      "couter-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Le vendeur m'a dit que ça ne valait pas la peine.",
+    "en": "The salesman told me it wasn't worth it.",
+    "links": [
+     [
+      3,
+      10,
+      "x-vendeur-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Évidemment, il veut vendre ! Il y a un atelier près de chez moi où des bénévoles t'apprennent à réparer tes appareils.",
+    "en": "Of course, he wants to sell! There's a workshop near my place where volunteers teach you to repair your devices.",
+    "links": [
+     [
+      39,
+      46,
+      "x-atelier-n"
+     ],
+     [
+      71,
+      80,
+      "benevole-n"
+     ],
+     [
+      96,
+      103,
+      "reparer-v"
+     ],
+     [
+      108,
+      117,
+      "x-appareil-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Et si je le casse ?",
+    "en": "And what if I break it?",
+    "links": [
+     [
+      12,
+      17,
+      "x-casser-v"
+     ]
+    ]
+   },
+   {
+    "speaker": "F",
+    "fr": "Il est déjà en panne, tu n'as rien à perdre. En plus, c'est mieux pour l'environnement.",
+    "en": "It's already broken, you have nothing to lose. Besides, it's better for the environment.",
+    "links": [
+     [
+      15,
+      20,
+      "panne-n"
+     ],
+     [
+      73,
+      86,
+      "environnement-n"
+     ]
+    ]
+   },
+   {
+    "speaker": "M",
+    "fr": "Bon, tu m'as convaincu. On y va samedi ?",
+    "en": "OK, you've convinced me. Shall we go on Saturday?",
+    "links": [
+     [
+      13,
+      22,
+      "convaincre-v"
+     ]
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "What are they discussing?",
+    "answer": "Whether to repair a phone",
+    "wrong": [
+     "Which phone is the best",
+     "How to sell a phone"
+    ]
+   },
+   {
+    "question": "What did the salesman say?",
+    "answer": "Changing the battery wasn't worth it",
+    "wrong": [
+     "The battery was free",
+     "The phone was too old",
+     "He could repair it"
+    ]
+   },
+   {
+    "question": "What will they probably do on Saturday?",
+    "answer": "Go to a repair workshop",
+    "wrong": [
+     "Buy a new phone",
+     "See the salesman again",
+     "Sell the old phone"
+    ]
+   }
+  ],
+  "catches": [
+   {
+    "answer": "Tu n'as rien à perdre.",
+    "wrong": [
+     "Tu n'as rien perdu.",
+     "Tu as tout à perdre."
+    ]
+   },
+   {
+    "answer": "Ça ne valait pas la peine.",
+    "wrong": [
+     "Ça ne vaut pas la peine.",
+     "Ça valait la peine."
+    ]
+   }
+  ],
+  "words": [
+   "x-appareil-n",
+   "x-vendeur-n",
+   "x-casser-v",
+   "x-changer-v",
+   "x-atelier-n"
+  ],
+  "count": 104
+ }
+]

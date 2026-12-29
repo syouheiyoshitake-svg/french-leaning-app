@@ -1,8 +1,6 @@
-import { createServerClient } from "@supabase/ssr";
-import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import { isAllowedEmail } from "@/lib/allowed";
-import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase/env";
+import { createServer } from "@/lib/supabase/server";
 
 /** Google sends the person back here with a code, which is exchanged for a session. */
 export async function GET(request: Request) {
@@ -10,17 +8,7 @@ export async function GET(request: Request) {
   const code = searchParams.get("code");
   let reason = searchParams.get("error_code") ?? searchParams.get("error") ?? "no_code";
   if (code) {
-    const store = await cookies();
-    const supabase = createServerClient(
-      SUPABASE_URL,
-      SUPABASE_KEY,
-      {
-        cookies: {
-          getAll: () => store.getAll(),
-          setAll: (list) => list.forEach(({ name, value, options }) => store.set(name, value, options)),
-        },
-      },
-    );
+    const supabase = await createServer();
     const { data, error } = await supabase.auth.exchangeCodeForSession(code);
     if (!error) {
       if (isAllowedEmail(data.user?.email)) return NextResponse.redirect(`${origin}/`);

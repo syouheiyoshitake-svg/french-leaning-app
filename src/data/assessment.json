@@ -1,0 +1,1262 @@
+{
+ "items": [
+  {
+   "id": "g-a2-01",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "Il y a trop ___ bruit ici.",
+   "question": "",
+   "answer": "de",
+   "wrong": [
+    "du",
+    "des",
+    "le"
+   ]
+  },
+  {
+   "id": "g-a2-02",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "Je ne connais ___ à Toronto.",
+   "question": "",
+   "answer": "personne",
+   "wrong": [
+    "rien",
+    "jamais",
+    "aucun"
+   ]
+  },
+  {
+   "id": "g-a2-03",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "Nous ___ allés au concert samedi.",
+   "question": "",
+   "answer": "sommes",
+   "wrong": [
+    "avons",
+    "étions été",
+    "allons"
+   ]
+  },
+  {
+   "id": "g-a2-04",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "Tes lunettes ? Je ___ ai vues dans la cuisine.",
+   "question": "",
+   "answer": "les",
+   "wrong": [
+    "leur",
+    "la",
+    "lui"
+   ]
+  },
+  {
+   "id": "g-a2-05",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "Quand j'étais petit, nous ___ un chien.",
+   "question": "",
+   "answer": "avions",
+   "wrong": [
+    "avons eu",
+    "aurons",
+    "avons"
+   ]
+  },
+  {
+   "id": "g-a2-06",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "Ma tante ? Je ___ écris souvent.",
+   "question": "",
+   "answer": "lui",
+   "wrong": [
+    "la",
+    "le",
+    "leur"
+   ]
+  },
+  {
+   "id": "g-a2-07",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "Ce gâteau est ___ que le premier.",
+   "question": "",
+   "answer": "meilleur",
+   "wrong": [
+    "mieux",
+    "plus bon",
+    "bien"
+   ]
+  },
+  {
+   "id": "g-a2-08",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "Tu dois ___ avant sept heures.",
+   "question": "",
+   "answer": "te lever",
+   "wrong": [
+    "se lever",
+    "lever toi",
+    "te lèves"
+   ]
+  },
+  {
+   "id": "g-a2-09",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "La semaine prochaine, ils ___ en vacances.",
+   "question": "",
+   "answer": "seront",
+   "wrong": [
+    "étaient",
+    "ont été",
+    "sont été"
+   ]
+  },
+  {
+   "id": "g-a2-10",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "Du riz ? Oui, j'___ mange souvent.",
+   "question": "",
+   "answer": "en",
+   "wrong": [
+    "y",
+    "le",
+    "lui"
+   ]
+  },
+  {
+   "id": "g-a2-11",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "Elle travaille ici ___ cinq ans.",
+   "question": "",
+   "answer": "depuis",
+   "wrong": [
+    "pendant que",
+    "il y a",
+    "dès que"
+   ]
+  },
+  {
+   "id": "g-a2-12",
+   "skill": "grammar",
+   "level": "A2",
+   "text": "C'est le film ___ long de l'année.",
+   "question": "",
+   "answer": "le plus",
+   "wrong": [
+    "plus",
+    "la plus",
+    "très"
+   ]
+  },
+  {
+   "id": "g-b1-01",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "C'est la personne ___ je t'ai parlé.",
+   "question": "",
+   "answer": "dont",
+   "wrong": [
+    "que",
+    "qui",
+    "où"
+   ]
+  },
+  {
+   "id": "g-b1-02",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "Il faut que tu ___ à l'heure.",
+   "question": "",
+   "answer": "sois",
+   "wrong": [
+    "es",
+    "seras",
+    "étais"
+   ]
+  },
+  {
+   "id": "g-b1-03",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "Si j'avais le temps, je ___ du sport.",
+   "question": "",
+   "answer": "ferais",
+   "wrong": [
+    "ferai",
+    "faisais",
+    "fais"
+   ]
+  },
+  {
+   "id": "g-b1-04",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "Quand je suis arrivé, le train ___.",
+   "question": "",
+   "answer": "était déjà parti",
+   "wrong": [
+    "est déjà parti",
+    "part déjà",
+    "partira déjà"
+   ]
+  },
+  {
+   "id": "g-b1-05",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "Elle m'a dit qu'elle ___ le lendemain.",
+   "question": "",
+   "answer": "viendrait",
+   "wrong": [
+    "viendra",
+    "vienne",
+    "est venue"
+   ]
+  },
+  {
+   "id": "g-b1-06",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "Voici le café ___ nous nous sommes rencontrés.",
+   "question": "",
+   "answer": "où",
+   "wrong": [
+    "que",
+    "dont",
+    "qui"
+   ]
+  },
+  {
+   "id": "g-b1-07",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "Je suis content que vous ___ venir.",
+   "question": "",
+   "answer": "puissiez",
+   "wrong": [
+    "pouvez",
+    "pourrez",
+    "pouviez"
+   ]
+  },
+  {
+   "id": "g-b1-08",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "Il parle ___ que les autres ne comprennent rien.",
+   "question": "",
+   "answer": "si vite",
+   "wrong": [
+    "très vite",
+    "trop vite",
+    "aussi vite"
+   ]
+  },
+  {
+   "id": "g-b1-09",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "Ces livres, je ___ ai prêtés à Marc.",
+   "question": "",
+   "answer": "les lui",
+   "wrong": [
+    "lui les",
+    "leur les",
+    "les leur y"
+   ]
+  },
+  {
+   "id": "g-b1-10",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "Il est parti sans ___ au revoir.",
+   "question": "",
+   "answer": "dire",
+   "wrong": [
+    "disant",
+    "dit",
+    "qu'il dit"
+   ]
+  },
+  {
+   "id": "g-b1-11",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "On ___ que le directeur va démissionner.",
+   "question": "",
+   "answer": "dit",
+   "wrong": [
+    "est dit",
+    "dise",
+    "se dit de"
+   ]
+  },
+  {
+   "id": "g-b1-12",
+   "skill": "grammar",
+   "level": "B1",
+   "text": "Avant de ___, éteins la lumière.",
+   "question": "",
+   "answer": "sortir",
+   "wrong": [
+    "sortant",
+    "sors",
+    "sorti"
+   ]
+  },
+  {
+   "id": "g-b2-01",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "Bien qu'il ___ malade, il est venu travailler.",
+   "question": "",
+   "answer": "soit",
+   "wrong": [
+    "est",
+    "sera",
+    "était"
+   ]
+  },
+  {
+   "id": "g-b2-02",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "Si tu m'avais prévenu, je t'___.",
+   "question": "",
+   "answer": "aurais attendu",
+   "wrong": [
+    "aurai attendu",
+    "attendrais",
+    "avais attendu"
+   ]
+  },
+  {
+   "id": "g-b2-03",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "La maison ___ mes voisins ont achetée est immense.",
+   "question": "",
+   "answer": "que",
+   "wrong": [
+    "dont",
+    "qui",
+    "laquelle"
+   ]
+  },
+  {
+   "id": "g-b2-04",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "C'est un problème ___ il faut réfléchir.",
+   "question": "",
+   "answer": "auquel",
+   "wrong": [
+    "dont",
+    "que",
+    "duquel"
+   ]
+  },
+  {
+   "id": "g-b2-05",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "Je regrette qu'elle ne ___ pas venue.",
+   "question": "",
+   "answer": "soit",
+   "wrong": [
+    "est",
+    "sera",
+    "ait"
+   ]
+  },
+  {
+   "id": "g-b2-06",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "Le pont ___ l'année dernière.",
+   "question": "",
+   "answer": "a été construit",
+   "wrong": [
+    "est construisant",
+    "a construit",
+    "s'a construit"
+   ]
+  },
+  {
+   "id": "g-b2-07",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "Il s'est blessé en ___ le toit.",
+   "question": "",
+   "answer": "réparant",
+   "wrong": [
+    "réparer",
+    "réparé",
+    "répare"
+   ]
+  },
+  {
+   "id": "g-b2-08",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "Je cherche quelqu'un qui ___ parler japonais.",
+   "question": "",
+   "answer": "sache",
+   "wrong": [
+    "savait",
+    "saurait que",
+    "saches"
+   ]
+  },
+  {
+   "id": "g-b2-09",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "Elle a réussi ___ ses efforts.",
+   "question": "",
+   "answer": "grâce à",
+   "wrong": [
+    "à cause que",
+    "malgré que",
+    "parce que"
+   ]
+  },
+  {
+   "id": "g-b2-10",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "Les candidats ___ le dossier est incomplet seront refusés.",
+   "question": "",
+   "answer": "dont",
+   "wrong": [
+    "que",
+    "lesquels",
+    "auxquels"
+   ]
+  },
+  {
+   "id": "g-b2-11",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "Quoi que tu ___, il ne changera pas d'avis.",
+   "question": "",
+   "answer": "fasses",
+   "wrong": [
+    "fais",
+    "feras",
+    "ferais"
+   ]
+  },
+  {
+   "id": "g-b2-12",
+   "skill": "grammar",
+   "level": "B2",
+   "text": "Le film ___ je pense est sorti en 2010.",
+   "question": "",
+   "answer": "auquel",
+   "wrong": [
+    "dont que",
+    "que",
+    "lequel"
+   ]
+  },
+  {
+   "id": "l-a2-01",
+   "skill": "listening",
+   "level": "A2",
+   "text": "Le magasin ouvre à neuf heures et demie, sauf le lundi.",
+   "question": "When is the store closed in the morning?",
+   "answer": "On Mondays",
+   "wrong": [
+    "At 9:30",
+    "Every day",
+    "On Sundays"
+   ],
+   "en": "The store opens at 9:30, except on Mondays."
+  },
+  {
+   "id": "l-a2-02",
+   "skill": "listening",
+   "level": "A2",
+   "text": "Je voudrais un aller-retour pour Nantes, s'il vous plaît.",
+   "question": "What does the person want?",
+   "answer": "A return ticket",
+   "wrong": [
+    "Directions to Nantes",
+    "A hotel room",
+    "A single ticket"
+   ],
+   "en": "I'd like a return ticket to Nantes, please."
+  },
+  {
+   "id": "l-a2-03",
+   "skill": "listening",
+   "level": "A2",
+   "text": "Mon frère a vingt-deux ans et ma sœur en a dix-neuf.",
+   "question": "How old is the sister?",
+   "answer": "19",
+   "wrong": [
+    "22",
+    "29",
+    "12"
+   ],
+   "en": "My brother is 22 and my sister is 19."
+  },
+  {
+   "id": "l-a2-04",
+   "skill": "listening",
+   "level": "A2",
+   "text": "N'oublie pas d'acheter du lait en rentrant.",
+   "question": "What should the listener buy?",
+   "answer": "Milk",
+   "wrong": [
+    "Bread",
+    "Butter",
+    "Nothing"
+   ],
+   "en": "Don't forget to buy milk on your way home."
+  },
+  {
+   "id": "l-a2-05",
+   "skill": "listening",
+   "level": "A2",
+   "text": "Il fait trop chaud, tu peux ouvrir la fenêtre ?",
+   "question": "What does the speaker want?",
+   "answer": "The window open",
+   "wrong": [
+    "The window closed",
+    "The heating on",
+    "A cold drink"
+   ],
+   "en": "It's too hot, can you open the window?"
+  },
+  {
+   "id": "l-a2-06",
+   "skill": "listening",
+   "level": "A2",
+   "text": "La réunion n'est pas mardi, elle est mercredi.",
+   "question": "When is the meeting?",
+   "answer": "Wednesday",
+   "wrong": [
+    "Tuesday",
+    "Monday",
+    "Thursday"
+   ],
+   "en": "The meeting isn't on Tuesday, it's on Wednesday."
+  },
+  {
+   "id": "l-a2-07",
+   "skill": "listening",
+   "level": "A2",
+   "text": "J'ai laissé mes clés chez ma mère.",
+   "question": "Where are the keys?",
+   "answer": "At the speaker's mother's",
+   "wrong": [
+    "In the car",
+    "At work",
+    "The speaker has them"
+   ],
+   "en": "I left my keys at my mother's."
+  },
+  {
+   "id": "l-a2-08",
+   "skill": "listening",
+   "level": "A2",
+   "text": "On prend le bus ou on y va à pied ?",
+   "question": "What are they deciding?",
+   "answer": "How to get there",
+   "wrong": [
+    "When to leave",
+    "Where to eat",
+    "Who is coming"
+   ],
+   "en": "Shall we take the bus or walk?"
+  },
+  {
+   "id": "l-a2-09",
+   "skill": "listening",
+   "level": "A2",
+   "text": "Je n'aime pas beaucoup le poisson, je préfère le poulet.",
+   "question": "What would the speaker rather eat?",
+   "answer": "Chicken",
+   "wrong": [
+    "Fish",
+    "Both",
+    "Vegetables"
+   ],
+   "en": "I don't like fish much, I prefer chicken."
+  },
+  {
+   "id": "l-a2-10",
+   "skill": "listening",
+   "level": "A2",
+   "text": "Elle habitait à Bruxelles, mais maintenant elle vit à Genève.",
+   "question": "Where does she live now?",
+   "answer": "Geneva",
+   "wrong": [
+    "Brussels",
+    "Both cities",
+    "Paris"
+   ],
+   "en": "She used to live in Brussels, but now she lives in Geneva."
+  },
+  {
+   "id": "l-b1-01",
+   "skill": "listening",
+   "level": "B1",
+   "text": "J'aurais bien aimé venir, mais je dois finir ce rapport avant demain.",
+   "question": "Is the speaker coming?",
+   "answer": "No, there's work to finish",
+   "wrong": [
+    "Yes, after work",
+    "Yes, tomorrow",
+    "Maybe later"
+   ],
+   "en": "I would have liked to come, but I have to finish this report before tomorrow."
+  },
+  {
+   "id": "l-b1-02",
+   "skill": "listening",
+   "level": "B1",
+   "text": "Contrairement à ce qu'on m'avait dit, l'examen était plutôt facile.",
+   "question": "How was the exam?",
+   "answer": "Easier than expected",
+   "wrong": [
+    "Harder than expected",
+    "As expected",
+    "It was cancelled"
+   ],
+   "en": "Contrary to what I'd been told, the exam was rather easy."
+  },
+  {
+   "id": "l-b1-03",
+   "skill": "listening",
+   "level": "B1",
+   "text": "Le docteur m'a conseillé d'arrêter le café, mais je n'y arrive pas.",
+   "question": "What is the problem?",
+   "answer": "The speaker can't give up coffee",
+   "wrong": [
+    "The speaker doesn't like coffee",
+    "The doctor is away",
+    "The coffee is bad"
+   ],
+   "en": "The doctor advised me to stop drinking coffee, but I can't manage it."
+  },
+  {
+   "id": "l-b1-04",
+   "skill": "listening",
+   "level": "B1",
+   "text": "Si vous n'êtes pas satisfait, vous avez trente jours pour nous rendre l'article.",
+   "question": "What can unhappy customers do?",
+   "answer": "Return the item",
+   "wrong": [
+    "Wait 30 days for a reply",
+    "Get a second item",
+    "Pay later"
+   ],
+   "en": "If you're not satisfied, you have thirty days to return the item."
+  },
+  {
+   "id": "l-b1-05",
+   "skill": "listening",
+   "level": "B1",
+   "text": "Il paraît que la rue sera fermée jusqu'à la fin des travaux.",
+   "question": "Why will the street be closed?",
+   "answer": "Because of construction work",
+   "wrong": [
+    "Because of a party",
+    "Because of an accident",
+    "Because of snow"
+   ],
+   "en": "Apparently the street will be closed until the work is finished."
+  },
+  {
+   "id": "l-b1-06",
+   "skill": "listening",
+   "level": "B1",
+   "text": "Je pensais que tu l'avais prévenue ! Elle nous attend sûrement au restaurant.",
+   "question": "What went wrong?",
+   "answer": "Nobody told her about a change",
+   "wrong": [
+    "She is late",
+    "The restaurant is closed",
+    "She is angry with the waiter"
+   ],
+   "en": "I thought you had told her! She must be waiting for us at the restaurant."
+  },
+  {
+   "id": "l-b1-07",
+   "skill": "listening",
+   "level": "B1",
+   "text": "Au lieu de me répondre, il a changé de sujet.",
+   "question": "What did he do?",
+   "answer": "He avoided the question",
+   "wrong": [
+    "He answered quickly",
+    "He apologized",
+    "He left the room"
+   ],
+   "en": "Instead of answering me, he changed the subject."
+  },
+  {
+   "id": "l-b1-08",
+   "skill": "listening",
+   "level": "B1",
+   "text": "Plus je travaille avec elle, plus je l'apprécie.",
+   "question": "How does the speaker feel about her?",
+   "answer": "More and more positive",
+   "wrong": [
+    "Less and less positive",
+    "Indifferent",
+    "Jealous"
+   ],
+   "en": "The more I work with her, the more I like her."
+  },
+  {
+   "id": "l-b1-09",
+   "skill": "listening",
+   "level": "B1",
+   "text": "On a failli rater l'avion à cause des embouteillages.",
+   "question": "Did they catch the plane?",
+   "answer": "Yes, but only just",
+   "wrong": [
+    "No, they missed it",
+    "No, it was cancelled",
+    "Yes, easily"
+   ],
+   "en": "We nearly missed the plane because of traffic jams."
+  },
+  {
+   "id": "l-b1-10",
+   "skill": "listening",
+   "level": "B1",
+   "text": "Ça ne me dérange pas que tu fumes, mais pas à l'intérieur.",
+   "question": "What does the speaker want?",
+   "answer": "No smoking indoors",
+   "wrong": [
+    "No smoking at all",
+    "To smoke too",
+    "The window closed"
+   ],
+   "en": "I don't mind you smoking, but not indoors."
+  },
+  {
+   "id": "l-b2-01",
+   "skill": "listening",
+   "level": "B2",
+   "text": "Le maire a beau promettre de nouveaux logements, les habitants n'y croient plus.",
+   "question": "What do the residents think?",
+   "answer": "They no longer trust the promises",
+   "wrong": [
+    "They are happy with the new housing",
+    "They want fewer homes",
+    "They haven't heard the news"
+   ],
+   "en": "However much the mayor promises new housing, residents no longer believe it."
+  },
+  {
+   "id": "l-b2-02",
+   "skill": "listening",
+   "level": "B2",
+   "text": "Quitte à payer aussi cher, autant acheter de la bonne qualité.",
+   "question": "What is the speaker's point?",
+   "answer": "If it costs that much, choose quality",
+   "wrong": [
+    "Quality doesn't matter",
+    "It's better not to buy",
+    "Cheap things last longer"
+   ],
+   "en": "If you're going to pay that much, you might as well buy good quality."
+  },
+  {
+   "id": "l-b2-03",
+   "skill": "listening",
+   "level": "B2",
+   "text": "Cette mesure, censée réduire les inégalités, risque au contraire de les aggraver.",
+   "question": "What does the speaker fear?",
+   "answer": "The measure will have the opposite effect",
+   "wrong": [
+    "The measure costs too much",
+    "The measure comes too late",
+    "Nobody knows about it"
+   ],
+   "en": "This measure, supposed to reduce inequality, may instead make it worse."
+  },
+  {
+   "id": "l-b2-04",
+   "skill": "listening",
+   "level": "B2",
+   "text": "Je ne dis pas que tu as tort, je dis simplement qu'il faudrait nuancer.",
+   "question": "What does the speaker think of the idea?",
+   "answer": "It's too simple",
+   "wrong": [
+    "It's completely wrong",
+    "It's perfect",
+    "It's already been done"
+   ],
+   "en": "I'm not saying you're wrong, I'm just saying it needs more nuance."
+  },
+  {
+   "id": "l-b2-05",
+   "skill": "listening",
+   "level": "B2",
+   "text": "Faute de moyens, l'association a dû renoncer à son projet.",
+   "question": "Why was the project dropped?",
+   "answer": "There wasn't enough money",
+   "wrong": [
+    "Nobody was interested",
+    "It was against the law",
+    "It was finished early"
+   ],
+   "en": "For lack of funds, the association had to give up its project."
+  },
+  {
+   "id": "l-b2-06",
+   "skill": "listening",
+   "level": "B2",
+   "text": "Il s'en est fallu de peu pour que les négociations échouent.",
+   "question": "What happened to the negotiations?",
+   "answer": "They nearly failed",
+   "wrong": [
+    "They failed",
+    "They haven't started",
+    "They were easy"
+   ],
+   "en": "The negotiations came very close to failing."
+  },
+  {
+   "id": "l-b2-07",
+   "skill": "listening",
+   "level": "B2",
+   "text": "Loin de s'excuser, il a rejeté la faute sur ses collègues.",
+   "question": "What did he do?",
+   "answer": "He blamed others",
+   "wrong": [
+    "He apologized",
+    "He resigned",
+    "He thanked his colleagues"
+   ],
+   "en": "Far from apologizing, he put the blame on his colleagues."
+  },
+  {
+   "id": "l-b2-08",
+   "skill": "listening",
+   "level": "B2",
+   "text": "À supposer que le budget soit accepté, les travaux ne débuteront pas avant l'automne.",
+   "question": "What is certain?",
+   "answer": "Work won't start before the fall",
+   "wrong": [
+    "The budget is accepted",
+    "Work has begun",
+    "The project is cancelled"
+   ],
+   "en": "Even assuming the budget is accepted, work won't start before the fall."
+  },
+  {
+   "id": "l-b2-09",
+   "skill": "listening",
+   "level": "B2",
+   "text": "Son discours était convaincant, à ceci près qu'il évitait la question du financement.",
+   "question": "What was missing from the speech?",
+   "answer": "How it would be paid for",
+   "wrong": [
+    "A conclusion",
+    "Humour",
+    "The names of the partners"
+   ],
+   "en": "His speech was convincing, except that it avoided the question of funding."
+  },
+  {
+   "id": "l-b2-10",
+   "skill": "listening",
+   "level": "B2",
+   "text": "Je me serais bien passé de cette réunion.",
+   "question": "How does the speaker feel about the meeting?",
+   "answer": "It was unwelcome",
+   "wrong": [
+    "It was very useful",
+    "It was too short",
+    "It was missed by accident"
+   ],
+   "en": "I could have done without that meeting."
+  },
+  {
+   "id": "r-a2-01",
+   "skill": "reading",
+   "level": "A2",
+   "text": "Chers voisins, samedi soir, je fête mes trente ans. Il y aura un peu de musique jusqu'à minuit. Si le bruit vous dérange, appelez-moi. Vous pouvez aussi venir boire un verre ! Julien, 2e étage",
+   "question": "Why did Julien write this?",
+   "answer": "To warn about noise and invite people",
+   "wrong": [
+    "To complain about noise",
+    "To look for a roommate",
+    "To sell his stereo"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-a2-02",
+   "skill": "reading",
+   "level": "A2",
+   "text": "Perdu : petit chat noir et blanc, très timide. Il s'appelle Félix et il a disparu mardi dans le quartier de la gare. Si vous le trouvez, ne courez pas après lui : il a peur. Téléphonez-nous, même la nuit.",
+   "question": "What should you do if you see the cat?",
+   "answer": "Call the owners",
+   "wrong": [
+    "Run after him",
+    "Take him to the station",
+    "Give him food"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-a2-03",
+   "skill": "reading",
+   "level": "A2",
+   "text": "La piscine sera fermée du 3 au 10 mars pour nettoyage. Les cours de natation des enfants auront lieu à la piscine Jean-Moulin, aux mêmes heures. Le prix d'entrée ne change pas.",
+   "question": "What changes for the children's lessons?",
+   "answer": "The place",
+   "wrong": [
+    "The time",
+    "The price",
+    "The teacher"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-a2-04",
+   "skill": "reading",
+   "level": "A2",
+   "text": "Bonjour Léa, je suis bien arrivée. L'hôtel est propre, mais la chambre est petite et il n'y a pas de fenêtre ! Demain, je vais demander une autre chambre. À part ça, la ville est magnifique. Bises, Emma",
+   "question": "What doesn't Emma like?",
+   "answer": "Her room",
+   "wrong": [
+    "The city",
+    "The weather",
+    "The staff"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-a2-05",
+   "skill": "reading",
+   "level": "A2",
+   "text": "Offre d'emploi : boulangerie cherche vendeur ou vendeuse pour le week-end, de 6 h à 13 h. Pas besoin d'expérience, mais il faut aimer se lever tôt et parler avec les clients.",
+   "question": "What does the person need?",
+   "answer": "To be an early riser",
+   "wrong": [
+    "Experience in a bakery",
+    "A driver's licence",
+    "To be free on weekdays"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-a2-06",
+   "skill": "reading",
+   "level": "A2",
+   "text": "Pour votre santé, prenez l'escalier ! Monter trois étages par jour fait travailler le cœur et ne coûte rien. L'ascenseur est réservé aux personnes qui en ont besoin.",
+   "question": "What is the sign asking people to do?",
+   "answer": "Use the stairs",
+   "wrong": [
+    "Join a gym",
+    "Repair the elevator",
+    "Pay to use the elevator"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b1-01",
+   "skill": "reading",
+   "level": "B1",
+   "text": "Beaucoup de parents s'inquiètent du temps que leurs enfants passent devant les écrans. Pourtant, selon plusieurs spécialistes, ce n'est pas seulement la durée qui compte, mais aussi ce que l'enfant regarde et avec qui. Un film partagé en famille n'a pas le même effet que deux heures seul devant un téléphone.",
+   "question": "What is the main idea?",
+   "answer": "How screens are used matters, not just how long",
+   "wrong": [
+    "Screens should be banned",
+    "Films are bad for children",
+    "Parents watch too much television"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b1-02",
+   "skill": "reading",
+   "level": "B1",
+   "text": "J'ai commandé une lampe sur votre site le 2 mai. Elle est arrivée cassée. J'ai envoyé des photos comme vous me l'aviez demandé, mais je n'ai reçu aucune réponse depuis dix jours. Je vous demande donc de me rembourser ou de m'envoyer une nouvelle lampe.",
+   "question": "Why is the customer writing now?",
+   "answer": "The company hasn't replied",
+   "wrong": [
+    "The lamp never arrived",
+    "The lamp is the wrong colour",
+    "The price was wrong"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b1-03",
+   "skill": "reading",
+   "level": "B1",
+   "text": "Le village de Saint-Aubin a perdu la moitié de ses habitants en trente ans. Pour attirer de jeunes familles, la mairie vend maintenant d'anciennes maisons pour un euro. En échange, les acheteurs doivent s'engager à les rénover et à y vivre au moins cinq ans.",
+   "question": "What must the buyers do?",
+   "answer": "Renovate the house and live there",
+   "wrong": [
+    "Pay in thirty years",
+    "Bring other families",
+    "Work for the town hall"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b1-04",
+   "skill": "reading",
+   "level": "B1",
+   "text": "Je n'avais jamais aimé courir. C'est un collègue qui m'a convaincue d'essayer, un midi, pendant dix minutes. Le lendemain, j'avais mal partout, mais j'y suis retournée. Deux ans plus tard, j'ai terminé mon premier marathon, et lui, il a arrêté de courir !",
+   "question": "What is surprising at the end?",
+   "answer": "The colleague no longer runs",
+   "wrong": [
+    "She hates running",
+    "She got hurt",
+    "They ran together"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b1-05",
+   "skill": "reading",
+   "level": "B1",
+   "text": "La cantine de l'école propose désormais un repas sans viande une fois par semaine. Certains parents ont protesté au début. Mais après trois mois, on jette deux fois moins de nourriture ce jour-là que les autres jours.",
+   "question": "What does the result suggest?",
+   "answer": "Children eat the meatless meal well",
+   "wrong": [
+    "Parents still protest",
+    "The meals cost more",
+    "Children bring their own food"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b1-06",
+   "skill": "reading",
+   "level": "B1",
+   "text": "Louer un vélo électrique avant d'en acheter un est souvent une bonne idée. Cela permet de savoir si l'on va vraiment s'en servir tous les jours. En hiver, par exemple, beaucoup de cyclistes débutants reprennent leur voiture.",
+   "question": "Why does the text advise renting first?",
+   "answer": "To see if you'll really use it",
+   "wrong": [
+    "Because renting is safer",
+    "Because winter prices are lower",
+    "To learn to ride"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b2-01",
+   "skill": "reading",
+   "level": "B2",
+   "text": "On présente souvent le numérique comme une solution écologique, puisqu'il remplace le papier et les déplacements. C'est oublier que les centres de données consomment énormément d'électricité et que la fabrication d'un seul téléphone exige des dizaines de kilos de matières premières. Le virtuel, en somme, n'a rien d'immatériel.",
+   "question": "What is the author's view?",
+   "answer": "Digital technology has a real environmental cost",
+   "wrong": [
+    "Digital technology saves the planet",
+    "Paper is worse than phones",
+    "People should travel more"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b2-02",
+   "skill": "reading",
+   "level": "B2",
+   "text": "Si l'entreprise se félicite d'avoir embauché cent personnes cette année, elle se garde bien de préciser que la plupart de ces contrats prendront fin au printemps. Les syndicats, eux, parlent d'une opération de communication.",
+   "question": "What does the text suggest about the company?",
+   "answer": "It is hiding part of the truth",
+   "wrong": [
+    "It is growing steadily",
+    "It is generous",
+    "It refuses to hire"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b2-03",
+   "skill": "reading",
+   "level": "B2",
+   "text": "Traduire, c'est choisir. Le traducteur qui prétend rester neutre ignore qu'en préférant un mot à un autre, il interprète déjà. Mieux vaudrait assumer cette part de création que de la dissimuler derrière une prétendue fidélité.",
+   "question": "What does the author think translators should do?",
+   "answer": "Accept that they interpret",
+   "wrong": [
+    "Stay strictly neutral",
+    "Avoid creative texts",
+    "Translate word for word"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b2-04",
+   "skill": "reading",
+   "level": "B2",
+   "text": "La gratuité des transports séduit de plus en plus de villes. Encore faut-il que le réseau suive : à quoi bon un bus gratuit s'il ne passe qu'une fois par heure ? Les études montrent d'ailleurs que les usagers réclament avant tout de la fréquence.",
+   "question": "What matters most to users, according to the text?",
+   "answer": "Frequent service",
+   "wrong": [
+    "Free tickets",
+    "Newer buses",
+    "Longer routes"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b2-05",
+   "skill": "reading",
+   "level": "B2",
+   "text": "Longtemps considérée comme une perte de temps, la sieste fait aujourd'hui son entrée au bureau. Ses défenseurs invoquent la productivité, comme si se reposer ne pouvait se justifier que par le travail qui suivra.",
+   "question": "What is the author's tone about the productivity argument?",
+   "answer": "Critical",
+   "wrong": [
+    "Enthusiastic",
+    "Neutral",
+    "Worried about health"
+   ],
+   "en": ""
+  },
+  {
+   "id": "r-b2-06",
+   "skill": "reading",
+   "level": "B2",
+   "text": "Contrairement aux idées reçues, les jeunes ne lisent pas moins qu'avant : ils lisent autrement. Messages, articles, forums : jamais ils n'ont eu autant de texte sous les yeux. Reste à savoir si cette lecture fragmentée permet le même recul que celle d'un roman.",
+   "question": "What question does the author leave open?",
+   "answer": "Whether this reading allows the same depth",
+   "wrong": [
+    "Whether young people can read",
+    "Whether novels will disappear",
+    "Whether phones are too expensive"
+   ],
+   "en": ""
+  }
+ ],
+ "vocabulary": [
+  {
+   "bands": [
+    [
+     "mort",
+     "amuser",
+     "glace",
+     "étrange",
+     "voler"
+    ],
+    [
+     "effacer",
+     "prétendre",
+     "précieux",
+     "commettre",
+     "date"
+    ],
+    [
+     "courrier",
+     "légume",
+     "rocher",
+     "dentiste",
+     "occupé"
+    ],
+    [
+     "malheureux",
+     "tourmenter",
+     "noeud",
+     "tendance",
+     "affiche"
+    ],
+    [
+     "britannique",
+     "escorte",
+     "copier",
+     "voyageur",
+     "fusion"
+    ],
+    [
+     "bouder",
+     "gêné",
+     "brouhaha",
+     "fondamental",
+     "orange"
+    ]
+   ],
+   "fake": [
+    "grolier",
+    "taveuse",
+    "blandisser",
+    "courmelle",
+    "vendriller",
+    "tarvent",
+    "mouclasser",
+    "fertaine",
+    "ploucher",
+    "ristoner"
+   ]
+  },
+  {
+   "bands": [
+    [
+     "crever",
+     "match",
+     "faute",
+     "papier",
+     "merveilleux"
+    ],
+    [
+     "ombre",
+     "pantalon",
+     "puce",
+     "pressé",
+     "chauffeur"
+    ],
+    [
+     "batterie",
+     "plume",
+     "peintre",
+     "tournée",
+     "brigade"
+    ],
+    [
+     "octobre",
+     "banc",
+     "grossier",
+     "visiteur",
+     "choquer"
+    ],
+    [
+     "maudire",
+     "veuf",
+     "rédiger",
+     "céleste",
+     "pitoyable"
+    ],
+    [
+     "gracieux",
+     "craie",
+     "nécessité",
+     "bilan",
+     "sourcil"
+    ]
+   ],
+   "fake": [
+    "bravelle",
+    "dénuiter",
+    "chamoudin",
+    "perlisser",
+    "gondrelle",
+    "étrouper",
+    "marvissage",
+    "lopinier",
+    "froustiller",
+    "candresse"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Mot à mot
 
-A French vocabulary and grammar app for phone and laptop. Pronunciation, listening and a level test come later.
+A French learning app for phone and laptop: vocabulary, grammar, listening, pronunciation and a level check, aimed at TEF/TCF.
 
 ## What it does
 
@@ -8,6 +8,9 @@ A French vocabulary and grammar app for phone and laptop. Pronunciation, listeni
 - **Three exercises:** read a word, hear a word, and understand it in a sentence
 - **Spaced repetition (FSRS)** at 90% target retention. Missed words come back in the same session
 - **Grammar:** a diagnostic, then one topic a week in three steps (learn, practise, mix). Answers are typed on the laptop and chosen on the phone. Missed rules come back with new sentences
+- **Listening:** 20 clips from A2 to B1, with questions first and the transcript after. Tap a word to add it to your vocabulary
+- **Sounds:** 11 pairs of sounds that are easy to mix up, spelling, and fast speech. Record yourself, with optional scores from Azure Speech and a hard limit on usage
+- **Level check** every 8 weeks: vocabulary, grammar, listening and reading
 - **Works offline**, then syncs between devices
 - **Level check:** 48 real and 16 invented words, to estimate vocabulary size
 
@@ -26,7 +29,8 @@ Every answer is saved on the device first (IndexedDB) and added to an append-onl
 ```
 src/data/        word lists, level-check words and grammar topics
 src/lib/         scheduling, sessions, storage and sync (with tests)
-src/screens/     Today, Study, Grammar, Words, Progress, Settings, level check
+src/screens/     one file for each part of the app
+src/app/api/     the scoring server, which keeps the Azure key and the limit
 public/sw.js     keeps the app available offline
 supabase/        database script
 e2e/             browser test with a stand-in for Supabase

@@ -6,7 +6,7 @@ import { getStore, useApp } from "@/lib/app";
 import { speak } from "@/lib/speech";
 import { isKnown } from "@/lib/srs";
 import { useNow } from "@/lib/useNow";
-import { WORDS, type Word } from "@/lib/words";
+import { ALL_WORDS, isClipWord, type Word } from "@/lib/words";
 import { Details } from "./Study";
 
 const plain = (s: string) => s.toLowerCase().replace(/œ/g, "oe").normalize("NFD").replace(/\p{M}/gu, "");
@@ -25,10 +25,11 @@ export default function Words() {
     const c = cards.get(w.id);
     return !c ? "New" : isKnown(c) ? "Known" : "Learning";
   };
+  const mine = useMemo(() => ALL_WORDS.filter((w) => !isClipWord(w.id) || flags.has(w.id)), [flags]);
   const found = useMemo(() => {
     const q = plain(query.trim());
-    return q ? WORDS.filter((w) => plain(w.word).includes(q) || plain(w.meaning).includes(q)) : WORDS;
-  }, [query]);
+    return q ? mine.filter((w) => plain(w.word).includes(q) || plain(w.meaning).includes(q)) : mine;
+  }, [query, mine]);
   const list = filter === "All" ? found : found.filter((w) => groupOf(w) === filter);
 
   return (

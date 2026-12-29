@@ -4,6 +4,7 @@ import { useSyncExternalStore } from "react";
 import { createClient } from "./supabase/client";
 import { supabaseRemote } from "./remote";
 import { Store } from "./store";
+import type { AppEvent, EventData, EventKind } from "./types";
 
 let store: Store | null = null;
 export function getStore(): Store {
@@ -31,3 +32,8 @@ export async function signOut() {
 }
 
 export const deviceKind = () => (window.matchMedia("(pointer: coarse)").matches ? "phone" : "laptop") as "phone" | "laptop";
+
+/** Saves a result from sounds, speaking, listening or a level check. */
+export function record<K extends EventKind>(kind: K, data: EventData<K>): Promise<void> {
+  return getStore().addEvent({ id: crypto.randomUUID(), kind, data, device: deviceKind(), reviewed_at: new Date().toISOString() } as AppEvent);
+}

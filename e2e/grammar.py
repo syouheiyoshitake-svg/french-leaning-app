@@ -13,7 +13,7 @@ cookie = {"name": "sb-127-auth-token", "url": U, "value": "base64-" + b64({"acce
 VOICE = """
 window.spoken=[];
 const v=[{name:'Test FR',lang:'fr-FR',voiceURI:'t',localService:true}];
-Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>v,addEventListener(){},cancel(){},speak(u){window.spoken.push(u.text)}}});
+Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>v,addEventListener(){},cancel(){},speak(u){window.spoken.push(u.text);setTimeout(()=>u.onend&&u.onend(),30)}}});
 window.SpeechSynthesisUtterance=function(t){this.text=t};
 """
 topics = json.load(open("src/data/grammar/topics.json"))

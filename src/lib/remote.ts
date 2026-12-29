@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import type { Flag, GrammarLog, LogEntry, Settings } from "./types";
+import type { AppEvent, Flag, GrammarLog, LogEntry, Settings } from "./types";
 
 export type FromServer<T> = T & { received_at: string };
 
@@ -12,6 +12,8 @@ export interface Remote {
   pullLogs(since: string | null): Promise<FromServer<LogEntry>[]>;
   pushGrammar(logs: GrammarLog[]): Promise<void>;
   pullGrammar(since: string | null): Promise<FromServer<GrammarLog>[]>;
+  pushEvents(events: AppEvent[]): Promise<void>;
+  pullEvents(since: string | null): Promise<FromServer<AppEvent>[]>;
   pushFlags(flags: Flag[]): Promise<void>;
   pullFlags(): Promise<Flag[]>;
   pushSettings(s: Settings): Promise<void>;
@@ -51,6 +53,8 @@ export function supabaseRemote(client: () => SupabaseClient): Remote {
     pullLogs: (since) => pull<LogEntry>("review_log", LOG_COLUMNS, since),
     pushGrammar: (logs) => push("grammar_log", logs),
     pullGrammar: (since) => pull<GrammarLog>("grammar_log", GRAMMAR_COLUMNS, since),
+    pushEvents: (events) => push("event_log", events),
+    pullEvents: (since) => pull<AppEvent>("event_log", "id, kind, data, device, reviewed_at, received_at", since),
     async pushFlags(flags) {
       check(await client().from("word_flags").upsert(flags, { onConflict: "user_id,word_id" }));
     },

@@ -1,7 +1,7 @@
 import { isProbablyKnown } from "./placement";
 import type { CardState } from "./srs";
 import type { Exercise, Flag, Settings } from "./types";
-import type { Word } from "./words";
+import { isClipWord, type Word } from "./words";
 
 /** New words pause while more reviews than this are waiting. */
 export const REVIEW_LIMIT = 100;
@@ -20,15 +20,18 @@ type Input = {
 
 /** What there is to study right now. */
 export function queueStatus({ words, cards, flags, settings, now }: Input) {
-  const active = words.filter((w) => (flags.get(w.id)?.status ?? "active") === "active");
+  const active = words.filter((w) => (flags.get(w.id)?.status ?? (isClipWord(w.id) ? "removed" : "active")) === "active");
   const due = active
     .filter((w) => (cards.get(w.id)?.dueAt.getTime() ?? Infinity) <= now.getTime())
     .sort((a, b) => cards.get(a.id)!.dueAt.getTime() - cards.get(b.id)!.dueAt.getTime())
     .map((w) => w.id);
   const unseen = active.filter((w) => !cards.has(w.id));
+  const chosen = (w: Word) => flags.has(w.id); // picked by hand, such as from a listening clip
+  const rest = unseen.filter((w) => !chosen(w));
   const fresh = [
-    ...unseen.filter((w) => !isProbablyKnown(w.rank, settings.placement)),
-    ...unseen.filter((w) => isProbablyKnown(w.rank, settings.placement)),
+    ...unseen.filter(chosen),
+    ...rest.filter((w) => !isProbablyKnown(w.rank, settings.placement)),
+    ...rest.filter((w) => isProbablyKnown(w.rank, settings.placement)),
   ].map((w) => w.id);
   const today = dayKey(now);
   const startedToday = [...cards.values()].filter((c) => dayKey(new Date(c.firstSeen)) === today).length;
@@ -38,11 +41,11 @@ export function queueStatus({ words, cards, flags, settings, now }: Input) {
 }
 
 /** The next exercise for a word: read it first, then hear it, then rotate. */
-export function pickExercise(card: CardState | undefined, canListen: boolean): Exercise {
+export function pickExercise(card: CardState | undefined, canListen: boolean, hardToHear = false): Exercise {
   if (!card) return "read";
   if (canListen && !card.passedListening) return "listen";
   if (!card.passedReading) return "read";
-  const order: Exercise[] = canListen ? ["sentence", "listen", "read"] : ["sentence", "read"];
+  const order: Exercise[] = canListen ? (hardToHear ? ["listen", "sentence"] : ["sentence", "listen", "read"]) : ["sentence", "read"];
   return order[card.reviews % order.length];
 }
 
@@ -56,10 +59,12 @@ export type Session = {
   first: Record<string, boolean>;
 };
 
-export function startSession(input: Input & { id: string; canListen: boolean; extraNew?: number }): Session {
+export function startSession(input: Input & { id: string; canListen: boolean; extraNew?: number; weakSounds?: string[] }): Session {
   const { due, fresh, newLeft } = queueStatus(input);
   const size = input.settings.session_size;
   const reviews = due.slice(0, size);
+  const ipa = new Map(input.words.map((w) => [w.id, w.ipa]));
+  const hard = (id: string) => (input.weakSounds ?? []).some((s) => ipa.get(id)?.includes(s));
   const newCount = input.extraNew
     ? Math.min(input.extraNew, fresh.length)
     : Math.min(newLeft, size - reviews.length);
@@ -71,7 +76,7 @@ export function startSession(input: Input & { id: string; canListen: boolean; ex
     queue: [
       ...reviews.map((id) => ({
         wordId: id,
-        exercise: pickExercise(input.cards.get(id), input.canListen),
+        exercise: pickExercise(input.cards.get(id), input.canListen, hard(id)),
         attempt: 1,
         isNew: false,
       })),
@@ -109,8 +114,9 @@ export function progress(s: Session) {
 // ---- Figures for the progress screen ----
 
 const MAX_ANSWER_MS = 60_000; // a phone left lying around doesn't count as study time
+const MAX_LONG_MS = 25 * 60_000; // clips and level checks are saved as one long answer
 
-type Answer = { reviewed_at: string; response_ms: number; attempt: number; exercise?: Exercise; is_correct?: boolean };
+type Answer = { reviewed_at: string; response_ms: number; attempt: number; exercise?: Exercise; is_correct?: boolean; long?: boolean };
 
 export function stats(logs: Answer[], now: Date) {
   const days = new Map<string, { answers: number; ms: number }>();
@@ -119,7 +125,7 @@ export function stats(logs: Answer[], now: Date) {
     const k = dayKey(new Date(l.reviewed_at));
     const d = days.get(k) ?? { answers: 0, ms: 0 };
     d.answers += 1;
-    d.ms += Math.min(l.response_ms, MAX_ANSWER_MS);
+    d.ms += Math.min(l.response_ms, l.long ? MAX_LONG_MS : MAX_ANSWER_MS);
     days.set(k, d);
     if (l.attempt === 1 && l.exercise) {
       const s = l.exercise === "listen" ? skill.listening : skill.reading;

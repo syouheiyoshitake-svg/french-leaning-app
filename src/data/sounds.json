@@ -1,0 +1,3244 @@
+{
+ "contrasts": [
+  {
+   "id": "y-u",
+   "title": "u and ou",
+   "tip": "For u, say \"ee\", keep your tongue there, and round your lips. For ou, pull the tongue back.",
+   "sounds": [
+    "y",
+    "u"
+   ],
+   "sets": [
+    [
+     {
+      "word": "tu",
+      "ipa": "ty",
+      "sounds": [
+       "t",
+       "y"
+      ]
+     },
+     {
+      "word": "tout",
+      "ipa": "tu",
+      "sounds": [
+       "t",
+       "u"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "vu",
+      "ipa": "vy",
+      "sounds": [
+       "v",
+       "y"
+      ]
+     },
+     {
+      "word": "vous",
+      "ipa": "vu",
+      "sounds": [
+       "v",
+       "u"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "rue",
+      "ipa": "ʁy",
+      "sounds": [
+       "ʁ",
+       "y"
+      ]
+     },
+     {
+      "word": "roue",
+      "ipa": "ʁu",
+      "sounds": [
+       "ʁ",
+       "u"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "pur",
+      "ipa": "pyʁ",
+      "sounds": [
+       "p",
+       "y",
+       "ʁ"
+      ]
+     },
+     {
+      "word": "pour",
+      "ipa": "puʁ",
+      "sounds": [
+       "p",
+       "u",
+       "ʁ"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "dessus",
+      "ipa": "dəsy",
+      "sounds": [
+       "d",
+       "ə",
+       "s",
+       "y"
+      ]
+     },
+     {
+      "word": "dessous",
+      "ipa": "dəsu",
+      "sounds": [
+       "d",
+       "ə",
+       "s",
+       "u"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "bu",
+      "ipa": "by",
+      "sounds": [
+       "b",
+       "y"
+      ]
+     },
+     {
+      "word": "bout",
+      "ipa": "bu",
+      "sounds": [
+       "b",
+       "u"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "nu",
+      "ipa": "ny",
+      "sounds": [
+       "n",
+       "y"
+      ]
+     },
+     {
+      "word": "nous",
+      "ipa": "nu",
+      "sounds": [
+       "n",
+       "u"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "sur",
+      "ipa": "syʁ",
+      "sounds": [
+       "s",
+       "y",
+       "ʁ"
+      ]
+     },
+     {
+      "word": "sourd",
+      "ipa": "suʁ",
+      "sounds": [
+       "s",
+       "u",
+       "ʁ"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "y-2",
+   "title": "u and eu",
+   "tip": "Both have rounded lips. For eu, open your mouth a little more than for u.",
+   "sounds": [
+    "y",
+    "ø"
+   ],
+   "sets": [
+    [
+     {
+      "word": "vu",
+      "ipa": "vy",
+      "sounds": [
+       "v",
+       "y"
+      ]
+     },
+     {
+      "word": "veut",
+      "ipa": "vø",
+      "sounds": [
+       "v",
+       "ø"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "du",
+      "ipa": "dy",
+      "sounds": [
+       "d",
+       "y"
+      ]
+     },
+     {
+      "word": "deux",
+      "ipa": "dø",
+      "sounds": [
+       "d",
+       "ø"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "jus",
+      "ipa": "ʒy",
+      "sounds": [
+       "ʒ",
+       "y"
+      ]
+     },
+     {
+      "word": "jeu",
+      "ipa": "ʒø",
+      "sounds": [
+       "ʒ",
+       "ø"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "pu",
+      "ipa": "py",
+      "sounds": [
+       "p",
+       "y"
+      ]
+     },
+     {
+      "word": "peu",
+      "ipa": "pø",
+      "sounds": [
+       "p",
+       "ø"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "nu",
+      "ipa": "ny",
+      "sounds": [
+       "n",
+       "y"
+      ]
+     },
+     {
+      "word": "nœud",
+      "ipa": "nø",
+      "sounds": [
+       "n",
+       "ø"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "nasal",
+   "title": "an, in and on",
+   "tip": "The air goes through your nose and the n is not pronounced. an: mouth open. in: lips spread. on: lips tightly rounded.",
+   "sounds": [
+    "ɑ̃",
+    "ɛ̃",
+    "ɔ̃"
+   ],
+   "sets": [
+    [
+     {
+      "word": "vent",
+      "ipa": "vɑ̃",
+      "sounds": [
+       "v",
+       "ɑ̃"
+      ]
+     },
+     {
+      "word": "vin",
+      "ipa": "vɛ̃",
+      "sounds": [
+       "v",
+       "ɛ̃"
+      ]
+     },
+     {
+      "word": "vont",
+      "ipa": "vɔ̃",
+      "sounds": [
+       "v",
+       "ɔ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "sans",
+      "ipa": "sɑ̃",
+      "sounds": [
+       "s",
+       "ɑ̃"
+      ]
+     },
+     {
+      "word": "sain",
+      "ipa": "sɛ̃",
+      "sounds": [
+       "s",
+       "ɛ̃"
+      ]
+     },
+     {
+      "word": "son",
+      "ipa": "sɔ̃",
+      "sounds": [
+       "s",
+       "ɔ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "banc",
+      "ipa": "bɑ̃",
+      "sounds": [
+       "b",
+       "ɑ̃"
+      ]
+     },
+     {
+      "word": "bain",
+      "ipa": "bɛ̃",
+      "sounds": [
+       "b",
+       "ɛ̃"
+      ]
+     },
+     {
+      "word": "bon",
+      "ipa": "bɔ̃",
+      "sounds": [
+       "b",
+       "ɔ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "temps",
+      "ipa": "tɑ̃",
+      "sounds": [
+       "t",
+       "ɑ̃"
+      ]
+     },
+     {
+      "word": "teint",
+      "ipa": "tɛ̃",
+      "sounds": [
+       "t",
+       "ɛ̃"
+      ]
+     },
+     {
+      "word": "ton",
+      "ipa": "tɔ̃",
+      "sounds": [
+       "t",
+       "ɔ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "lent",
+      "ipa": "lɑ̃",
+      "sounds": [
+       "l",
+       "ɑ̃"
+      ]
+     },
+     {
+      "word": "lin",
+      "ipa": "lɛ̃",
+      "sounds": [
+       "l",
+       "ɛ̃"
+      ]
+     },
+     {
+      "word": "long",
+      "ipa": "lɔ̃",
+      "sounds": [
+       "l",
+       "ɔ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "rang",
+      "ipa": "ʁɑ̃",
+      "sounds": [
+       "ʁ",
+       "ɑ̃"
+      ]
+     },
+     {
+      "word": "rein",
+      "ipa": "ʁɛ̃",
+      "sounds": [
+       "ʁ",
+       "ɛ̃"
+      ]
+     },
+     {
+      "word": "rond",
+      "ipa": "ʁɔ̃",
+      "sounds": [
+       "ʁ",
+       "ɔ̃"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "on-o",
+   "title": "on and o",
+   "tip": "Same lip shape, but for on the air also goes through the nose.",
+   "sounds": [
+    "ɔ̃",
+    "o"
+   ],
+   "sets": [
+    [
+     {
+      "word": "bon",
+      "ipa": "bɔ̃",
+      "sounds": [
+       "b",
+       "ɔ̃"
+      ]
+     },
+     {
+      "word": "beau",
+      "ipa": "bo",
+      "sounds": [
+       "b",
+       "o"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "son",
+      "ipa": "sɔ̃",
+      "sounds": [
+       "s",
+       "ɔ̃"
+      ]
+     },
+     {
+      "word": "seau",
+      "ipa": "so",
+      "sounds": [
+       "s",
+       "o"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "mon",
+      "ipa": "mɔ̃",
+      "sounds": [
+       "m",
+       "ɔ̃"
+      ]
+     },
+     {
+      "word": "mot",
+      "ipa": "mo",
+      "sounds": [
+       "m",
+       "o"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "pont",
+      "ipa": "pɔ̃",
+      "sounds": [
+       "p",
+       "ɔ̃"
+      ]
+     },
+     {
+      "word": "pot",
+      "ipa": "po",
+      "sounds": [
+       "p",
+       "o"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "ton",
+      "ipa": "tɔ̃",
+      "sounds": [
+       "t",
+       "ɔ̃"
+      ]
+     },
+     {
+      "word": "tôt",
+      "ipa": "to",
+      "sounds": [
+       "t",
+       "o"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "long",
+      "ipa": "lɔ̃",
+      "sounds": [
+       "l",
+       "ɔ̃"
+      ]
+     },
+     {
+      "word": "lot",
+      "ipa": "lo",
+      "sounds": [
+       "l",
+       "o"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "R-l",
+   "title": "r and l",
+   "tip": "For r, the back of the tongue comes close to the throat, as if you were gargling softly. For l, the tip touches behind the teeth.",
+   "sounds": [
+    "ʁ",
+    "l"
+   ],
+   "sets": [
+    [
+     {
+      "word": "rue",
+      "ipa": "ʁy",
+      "sounds": [
+       "ʁ",
+       "y"
+      ]
+     },
+     {
+      "word": "lu",
+      "ipa": "ly",
+      "sounds": [
+       "l",
+       "y"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "rire",
+      "ipa": "ʁiʁ",
+      "sounds": [
+       "ʁ",
+       "i",
+       "ʁ"
+      ]
+     },
+     {
+      "word": "lire",
+      "ipa": "liʁ",
+      "sounds": [
+       "l",
+       "i",
+       "ʁ"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "roi",
+      "ipa": "ʁwa",
+      "sounds": [
+       "ʁ",
+       "w",
+       "a"
+      ]
+     },
+     {
+      "word": "loi",
+      "ipa": "lwa",
+      "sounds": [
+       "l",
+       "w",
+       "a"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "rang",
+      "ipa": "ʁɑ̃",
+      "sounds": [
+       "ʁ",
+       "ɑ̃"
+      ]
+     },
+     {
+      "word": "lent",
+      "ipa": "lɑ̃",
+      "sounds": [
+       "l",
+       "ɑ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "riz",
+      "ipa": "ʁi",
+      "sounds": [
+       "ʁ",
+       "i"
+      ]
+     },
+     {
+      "word": "lit",
+      "ipa": "li",
+      "sounds": [
+       "l",
+       "i"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "reine",
+      "ipa": "ʁɛn",
+      "sounds": [
+       "ʁ",
+       "ɛ",
+       "n"
+      ]
+     },
+     {
+      "word": "laine",
+      "ipa": "lɛn",
+      "sounds": [
+       "l",
+       "ɛ",
+       "n"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "rond",
+      "ipa": "ʁɔ̃",
+      "sounds": [
+       "ʁ",
+       "ɔ̃"
+      ]
+     },
+     {
+      "word": "long",
+      "ipa": "lɔ̃",
+      "sounds": [
+       "l",
+       "ɔ̃"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b-v",
+   "title": "b and v",
+   "tip": "For b, both lips close. For v, the top teeth touch the bottom lip and the air keeps flowing.",
+   "sounds": [
+    "b",
+    "v"
+   ],
+   "sets": [
+    [
+     {
+      "word": "boire",
+      "ipa": "bwaʁ",
+      "sounds": [
+       "b",
+       "w",
+       "a",
+       "ʁ"
+      ]
+     },
+     {
+      "word": "voir",
+      "ipa": "vwaʁ",
+      "sounds": [
+       "v",
+       "w",
+       "a",
+       "ʁ"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "bon",
+      "ipa": "bɔ̃",
+      "sounds": [
+       "b",
+       "ɔ̃"
+      ]
+     },
+     {
+      "word": "vont",
+      "ipa": "vɔ̃",
+      "sounds": [
+       "v",
+       "ɔ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "bain",
+      "ipa": "bɛ̃",
+      "sounds": [
+       "b",
+       "ɛ̃"
+      ]
+     },
+     {
+      "word": "vin",
+      "ipa": "vɛ̃",
+      "sounds": [
+       "v",
+       "ɛ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "bol",
+      "ipa": "bɔl",
+      "sounds": [
+       "b",
+       "ɔ",
+       "l"
+      ]
+     },
+     {
+      "word": "vol",
+      "ipa": "vɔl",
+      "sounds": [
+       "v",
+       "ɔ",
+       "l"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "banc",
+      "ipa": "bɑ̃",
+      "sounds": [
+       "b",
+       "ɑ̃"
+      ]
+     },
+     {
+      "word": "vent",
+      "ipa": "vɑ̃",
+      "sounds": [
+       "v",
+       "ɑ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "bu",
+      "ipa": "by",
+      "sounds": [
+       "b",
+       "y"
+      ]
+     },
+     {
+      "word": "vu",
+      "ipa": "vy",
+      "sounds": [
+       "v",
+       "y"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "S-s",
+   "title": "ch and s",
+   "tip": "For ch, round your lips and pull the tongue back a little. For s, the tongue is right behind the teeth.",
+   "sounds": [
+    "ʃ",
+    "s"
+   ],
+   "sets": [
+    [
+     {
+      "word": "chien",
+      "ipa": "ʃjɛ̃",
+      "sounds": [
+       "ʃ",
+       "j",
+       "ɛ̃"
+      ]
+     },
+     {
+      "word": "sien",
+      "ipa": "sjɛ̃",
+      "sounds": [
+       "s",
+       "j",
+       "ɛ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "chou",
+      "ipa": "ʃu",
+      "sounds": [
+       "ʃ",
+       "u"
+      ]
+     },
+     {
+      "word": "sous",
+      "ipa": "su",
+      "sounds": [
+       "s",
+       "u"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "chat",
+      "ipa": "ʃa",
+      "sounds": [
+       "ʃ",
+       "a"
+      ]
+     },
+     {
+      "word": "sa",
+      "ipa": "sa",
+      "sounds": [
+       "s",
+       "a"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "champ",
+      "ipa": "ʃɑ̃",
+      "sounds": [
+       "ʃ",
+       "ɑ̃"
+      ]
+     },
+     {
+      "word": "sans",
+      "ipa": "sɑ̃",
+      "sounds": [
+       "s",
+       "ɑ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "chez",
+      "ipa": "ʃe",
+      "sounds": [
+       "ʃ",
+       "e"
+      ]
+     },
+     {
+      "word": "ses",
+      "ipa": "se",
+      "sounds": [
+       "s",
+       "e"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "cache",
+      "ipa": "kaʃ",
+      "sounds": [
+       "k",
+       "a",
+       "ʃ"
+      ]
+     },
+     {
+      "word": "casse",
+      "ipa": "kas",
+      "sounds": [
+       "k",
+       "a",
+       "s"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "S-Z",
+   "title": "ch and j",
+   "tip": "Same position, but for j your throat vibrates.",
+   "sounds": [
+    "ʃ",
+    "ʒ"
+   ],
+   "sets": [
+    [
+     {
+      "word": "chou",
+      "ipa": "ʃu",
+      "sounds": [
+       "ʃ",
+       "u"
+      ]
+     },
+     {
+      "word": "joue",
+      "ipa": "ʒu",
+      "sounds": [
+       "ʒ",
+       "u"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "champ",
+      "ipa": "ʃɑ̃",
+      "sounds": [
+       "ʃ",
+       "ɑ̃"
+      ]
+     },
+     {
+      "word": "gens",
+      "ipa": "ʒɑ̃",
+      "sounds": [
+       "ʒ",
+       "ɑ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "bouche",
+      "ipa": "buʃ",
+      "sounds": [
+       "b",
+       "u",
+       "ʃ"
+      ]
+     },
+     {
+      "word": "bouge",
+      "ipa": "buʒ",
+      "sounds": [
+       "b",
+       "u",
+       "ʒ"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "cache",
+      "ipa": "kaʃ",
+      "sounds": [
+       "k",
+       "a",
+       "ʃ"
+      ]
+     },
+     {
+      "word": "cage",
+      "ipa": "kaʒ",
+      "sounds": [
+       "k",
+       "a",
+       "ʒ"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "choix",
+      "ipa": "ʃwa",
+      "sounds": [
+       "ʃ",
+       "w",
+       "a"
+      ]
+     },
+     {
+      "word": "joie",
+      "ipa": "ʒwa",
+      "sounds": [
+       "ʒ",
+       "w",
+       "a"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "manche",
+      "ipa": "mɑ̃ʃ",
+      "sounds": [
+       "m",
+       "ɑ̃",
+       "ʃ"
+      ]
+     },
+     {
+      "word": "mange",
+      "ipa": "mɑ̃ʒ",
+      "sounds": [
+       "m",
+       "ɑ̃",
+       "ʒ"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "s-z",
+   "title": "s and z",
+   "tip": "Same position, but for z your throat vibrates. One s between two vowels is usually z.",
+   "sounds": [
+    "s",
+    "z"
+   ],
+   "sets": [
+    [
+     {
+      "word": "poisson",
+      "ipa": "pwasɔ̃",
+      "sounds": [
+       "p",
+       "w",
+       "a",
+       "s",
+       "ɔ̃"
+      ]
+     },
+     {
+      "word": "poison",
+      "ipa": "pwazɔ̃",
+      "sounds": [
+       "p",
+       "w",
+       "a",
+       "z",
+       "ɔ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "coussin",
+      "ipa": "kusɛ̃",
+      "sounds": [
+       "k",
+       "u",
+       "s",
+       "ɛ̃"
+      ]
+     },
+     {
+      "word": "cousin",
+      "ipa": "kuzɛ̃",
+      "sounds": [
+       "k",
+       "u",
+       "z",
+       "ɛ̃"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "basse",
+      "ipa": "bas",
+      "sounds": [
+       "b",
+       "a",
+       "s"
+      ]
+     },
+     {
+      "word": "base",
+      "ipa": "baz",
+      "sounds": [
+       "b",
+       "a",
+       "z"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "casse",
+      "ipa": "kas",
+      "sounds": [
+       "k",
+       "a",
+       "s"
+      ]
+     },
+     {
+      "word": "case",
+      "ipa": "kaz",
+      "sounds": [
+       "k",
+       "a",
+       "z"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "douce",
+      "ipa": "dus",
+      "sounds": [
+       "d",
+       "u",
+       "s"
+      ]
+     },
+     {
+      "word": "douze",
+      "ipa": "duz",
+      "sounds": [
+       "d",
+       "u",
+       "z"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "2-9",
+   "title": "eu, closed and open",
+   "tip": "Closed in peu, open in peur. Open your mouth more when a consonant sound follows, except z.",
+   "sounds": [
+    "ø",
+    "œ"
+   ],
+   "sets": [
+    [
+     {
+      "word": "peu",
+      "ipa": "pø",
+      "sounds": [
+       "p",
+       "ø"
+      ]
+     },
+     {
+      "word": "peur",
+      "ipa": "pœʁ",
+      "sounds": [
+       "p",
+       "œ",
+       "ʁ"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "jeu",
+      "ipa": "ʒø",
+      "sounds": [
+       "ʒ",
+       "ø"
+      ]
+     },
+     {
+      "word": "jeune",
+      "ipa": "ʒœn",
+      "sounds": [
+       "ʒ",
+       "œ",
+       "n"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "veut",
+      "ipa": "vø",
+      "sounds": [
+       "v",
+       "ø"
+      ]
+     },
+     {
+      "word": "veulent",
+      "ipa": "vœl",
+      "sounds": [
+       "v",
+       "œ",
+       "l"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "peut",
+      "ipa": "pø",
+      "sounds": [
+       "p",
+       "ø"
+      ]
+     },
+     {
+      "word": "peuvent",
+      "ipa": "pœv",
+      "sounds": [
+       "p",
+       "œ",
+       "v"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "œufs",
+      "ipa": "ø",
+      "sounds": [
+       "ø"
+      ]
+     },
+     {
+      "word": "œuf",
+      "ipa": "œf",
+      "sounds": [
+       "œ",
+       "f"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "id": "e-E",
+   "title": "le and les",
+   "tip": "For le, relax and round your lips slightly. For les, spread your lips. It is often the only sign of the plural.",
+   "sounds": [
+    "ə",
+    "e"
+   ],
+   "sets": [
+    [
+     {
+      "word": "le",
+      "ipa": "lə",
+      "sounds": [
+       "l",
+       "ə"
+      ]
+     },
+     {
+      "word": "les",
+      "ipa": "le",
+      "sounds": [
+       "l",
+       "e"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "de",
+      "ipa": "də",
+      "sounds": [
+       "d",
+       "ə"
+      ]
+     },
+     {
+      "word": "des",
+      "ipa": "de",
+      "sounds": [
+       "d",
+       "e"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "ce",
+      "ipa": "sø",
+      "sounds": [
+       "s",
+       "ø"
+      ]
+     },
+     {
+      "word": "ces",
+      "ipa": "se",
+      "sounds": [
+       "s",
+       "e"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "me",
+      "ipa": "mə",
+      "sounds": [
+       "m",
+       "ə"
+      ]
+     },
+     {
+      "word": "mes",
+      "ipa": "me",
+      "sounds": [
+       "m",
+       "e"
+      ]
+     }
+    ],
+    [
+     {
+      "word": "te",
+      "ipa": "tə",
+      "sounds": [
+       "t",
+       "ə"
+      ]
+     },
+     {
+      "word": "tes",
+      "ipa": "te",
+      "sounds": [
+       "t",
+       "e"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "spelling": [
+  {
+   "id": "h-parle0",
+   "kind": "same",
+   "prompt": "parle",
+   "answer": "parlent",
+   "wrong": [
+    "parlons",
+    "parlez",
+    "parlait"
+   ],
+   "ipa": "paʁl",
+   "reason": ""
+  },
+  {
+   "id": "h-parler1",
+   "kind": "same",
+   "prompt": "parler",
+   "answer": "parlez",
+   "wrong": [
+    "parle",
+    "parlent",
+    "parlons"
+   ],
+   "ipa": "paʁle",
+   "reason": ""
+  },
+  {
+   "id": "h-mang2",
+   "kind": "same",
+   "prompt": "mangé",
+   "answer": "manger",
+   "wrong": [
+    "mange",
+    "mangent",
+    "mangeons"
+   ],
+   "ipa": "mɑ̃ʒe",
+   "reason": ""
+  },
+  {
+   "id": "h-ces3",
+   "kind": "same",
+   "prompt": "ces",
+   "answer": "ses",
+   "wrong": [
+    "ce",
+    "sa",
+    "ça"
+   ],
+   "ipa": "se",
+   "reason": ""
+  },
+  {
+   "id": "h-vert4",
+   "kind": "same",
+   "prompt": "vert",
+   "answer": "verre",
+   "wrong": [
+    "verte",
+    "vertu",
+    "vertige"
+   ],
+   "ipa": "vɛʁ",
+   "reason": ""
+  },
+  {
+   "id": "h-mer5",
+   "kind": "same",
+   "prompt": "mer",
+   "answer": "mère",
+   "wrong": [
+    "mes",
+    "mari",
+    "mur"
+   ],
+   "ipa": "mɛʁ",
+   "reason": ""
+  },
+  {
+   "id": "h-cent6",
+   "kind": "same",
+   "prompt": "cent",
+   "answer": "sang",
+   "wrong": [
+    "cinq",
+    "santé",
+    "sain"
+   ],
+   "ipa": "sɑ̃",
+   "reason": ""
+  },
+  {
+   "id": "h-haut7",
+   "kind": "same",
+   "prompt": "haut",
+   "answer": "eau",
+   "wrong": [
+    "ou",
+    "hauteur",
+    "oui"
+   ],
+   "ipa": "o",
+   "reason": ""
+  },
+  {
+   "id": "h-mot8",
+   "kind": "same",
+   "prompt": "mot",
+   "answer": "maux",
+   "wrong": [
+    "mon",
+    "mou",
+    "moto"
+   ],
+   "ipa": "mo",
+   "reason": ""
+  },
+  {
+   "id": "h-voix9",
+   "kind": "same",
+   "prompt": "voix",
+   "answer": "voit",
+   "wrong": [
+    "vie",
+    "voile",
+    "voir"
+   ],
+   "ipa": "vwa",
+   "reason": ""
+  },
+  {
+   "id": "h-faim10",
+   "kind": "same",
+   "prompt": "faim",
+   "answer": "fin",
+   "wrong": [
+    "femme",
+    "fan",
+    "finir"
+   ],
+   "ipa": "fɛ̃",
+   "reason": ""
+  },
+  {
+   "id": "h-pain11",
+   "kind": "same",
+   "prompt": "pain",
+   "answer": "pin",
+   "wrong": [
+    "peine",
+    "pan",
+    "panne"
+   ],
+   "ipa": "pɛ̃",
+   "reason": ""
+  },
+  {
+   "id": "h-cou12",
+   "kind": "same",
+   "prompt": "cou",
+   "answer": "coup",
+   "wrong": [
+    "cour",
+    "coude",
+    "que"
+   ],
+   "ipa": "ku",
+   "reason": ""
+  },
+  {
+   "id": "h-compte13",
+   "kind": "same",
+   "prompt": "compte",
+   "answer": "conte",
+   "wrong": [
+    "content",
+    "conter",
+    "compter"
+   ],
+   "ipa": "kɔ̃t",
+   "reason": ""
+  },
+  {
+   "id": "h-sont14",
+   "kind": "same",
+   "prompt": "sont",
+   "answer": "son",
+   "wrong": [
+    "sans",
+    "sonne",
+    "sente"
+   ],
+   "ipa": "sɔ̃",
+   "reason": ""
+  },
+  {
+   "id": "h-tait15",
+   "kind": "same",
+   "prompt": "était",
+   "answer": "étaient",
+   "wrong": [
+    "été",
+    "étions",
+    "êtes"
+   ],
+   "ipa": "etɛ",
+   "reason": ""
+  },
+  {
+   "id": "h-joue16",
+   "kind": "same",
+   "prompt": "joue",
+   "answer": "jouent",
+   "wrong": [
+    "jouer",
+    "jouez",
+    "joueur"
+   ],
+   "ipa": "ʒu",
+   "reason": ""
+  },
+  {
+   "id": "h-petit17",
+   "kind": "same",
+   "prompt": "petit",
+   "answer": "petits",
+   "wrong": [
+    "petite",
+    "petites",
+    "petitesse"
+   ],
+   "ipa": "pəti",
+   "reason": ""
+  },
+  {
+   "id": "h-grande18",
+   "kind": "same",
+   "prompt": "grande",
+   "answer": "grandes",
+   "wrong": [
+    "grand",
+    "grands",
+    "grandir"
+   ],
+   "ipa": "ɡʁɑ̃d",
+   "reason": ""
+  },
+  {
+   "id": "h-chante19",
+   "kind": "same",
+   "prompt": "chante",
+   "answer": "chantent",
+   "wrong": [
+    "chanter",
+    "chantez",
+    "chanteur"
+   ],
+   "ipa": "ʃɑ̃t",
+   "reason": ""
+  },
+  {
+   "id": "l-avec",
+   "kind": "last",
+   "prompt": "",
+   "answer": "avec",
+   "wrong": [
+    "petit",
+    "trop",
+    "grand"
+   ],
+   "ipa": "avɛk",
+   "reason": "You hear the last letter of avec. In the others, it is silent."
+  },
+  {
+   "id": "l-sac",
+   "kind": "last",
+   "prompt": "",
+   "answer": "sac",
+   "wrong": [
+    "estomac",
+    "blanc",
+    "tabac"
+   ],
+   "ipa": "sak",
+   "reason": "You hear the last letter of sac. In the others, it is silent."
+  },
+  {
+   "id": "l-mer",
+   "kind": "last",
+   "prompt": "",
+   "answer": "mer",
+   "wrong": [
+    "parler",
+    "manger",
+    "premier"
+   ],
+   "ipa": "mɛʁ",
+   "reason": "You hear the last letter of mer. In the others, it is silent."
+  },
+  {
+   "id": "l-neuf",
+   "kind": "last",
+   "prompt": "",
+   "answer": "neuf",
+   "wrong": [
+    "nez",
+    "deux",
+    "clés"
+   ],
+   "ipa": "nœf",
+   "reason": "You hear the last letter of neuf. In the others, it is silent."
+  },
+  {
+   "id": "l-cinq",
+   "kind": "last",
+   "prompt": "",
+   "answer": "cinq",
+   "wrong": [
+    "temps",
+    "longtemps",
+    "champ"
+   ],
+   "ipa": "sɛ̃k",
+   "reason": "You hear the last letter of cinq. In the others, it is silent."
+  },
+  {
+   "id": "l-bus",
+   "kind": "last",
+   "prompt": "",
+   "answer": "bus",
+   "wrong": [
+    "dos",
+    "repas",
+    "gros"
+   ],
+   "ipa": "bys",
+   "reason": "You hear the last letter of bus. In the others, it is silent."
+  },
+  {
+   "id": "l-autobus",
+   "kind": "last",
+   "prompt": "",
+   "answer": "autobus",
+   "wrong": [
+    "jus",
+    "refus",
+    "abus"
+   ],
+   "ipa": "otobys",
+   "reason": "You hear the last letter of autobus. In the others, it is silent."
+  },
+  {
+   "id": "l-hiver",
+   "kind": "last",
+   "prompt": "",
+   "answer": "hiver",
+   "wrong": [
+    "danger",
+    "dernier",
+    "léger"
+   ],
+   "ipa": "ivɛʁ",
+   "reason": "You hear the last letter of hiver. In the others, it is silent."
+  },
+  {
+   "id": "l-actif",
+   "kind": "last",
+   "prompt": "",
+   "answer": "actif",
+   "wrong": [
+    "gentil",
+    "pied",
+    "nuit"
+   ],
+   "ipa": "aktif",
+   "reason": "You hear the last letter of actif. In the others, it is silent."
+  },
+  {
+   "id": "l-avril",
+   "kind": "last",
+   "prompt": "",
+   "answer": "avril",
+   "wrong": [
+    "outil",
+    "fusil",
+    "sourcil"
+   ],
+   "ipa": "avʁil",
+   "reason": "You hear the last letter of avril. In the others, it is silent."
+  }
+ ],
+ "connected": [
+  {
+   "id": "c-01",
+   "kind": "connected",
+   "say": "les amis",
+   "answer": "les amis",
+   "wrong": [
+    "le mari",
+    "la mie",
+    "l'ami"
+   ],
+   "reason": "The silent s of les becomes a z sound before a vowel: lé-zami."
+  },
+  {
+   "id": "c-02",
+   "kind": "connected",
+   "say": "ils ont faim",
+   "answer": "ils ont faim",
+   "wrong": [
+    "ils sont faim",
+    "il a faim",
+    "ils sont fins"
+   ],
+   "reason": "Before a vowel, ils links with a z sound: il-zon. An s sound would be ils sont."
+  },
+  {
+   "id": "c-03",
+   "kind": "connected",
+   "say": "ils sont là",
+   "answer": "ils sont là",
+   "wrong": [
+    "ils ont là",
+    "ils s'en vont là",
+    "il est là"
+   ],
+   "reason": "An s sound means ils sont. A z sound would be ils ont."
+  },
+  {
+   "id": "c-04",
+   "kind": "connected",
+   "say": "un petit enfant",
+   "answer": "un petit enfant",
+   "wrong": [
+    "un petit fan",
+    "une petite enfant",
+    "des petits enfants"
+   ],
+   "reason": "The silent t of petit is pronounced before a vowel."
+  },
+  {
+   "id": "c-05",
+   "kind": "connected",
+   "say": "on a mangé",
+   "answer": "on a mangé",
+   "wrong": [
+    "on mangeait",
+    "en a mangé",
+    "on va manger"
+   ],
+   "reason": "The n of on links to the a."
+  },
+  {
+   "id": "c-06",
+   "kind": "connected",
+   "say": "c'est un ami",
+   "answer": "c'est un ami",
+   "wrong": [
+    "c'est une amie",
+    "ces amis",
+    "c'est l'ami"
+   ],
+   "reason": "The t of c'est links to un, and the n of un links to ami."
+  },
+  {
+   "id": "c-07",
+   "kind": "connected",
+   "say": "vous avez raison",
+   "answer": "vous avez raison",
+   "wrong": [
+    "vous savez raison",
+    "vous aviez raison",
+    "vous avez des raisons"
+   ],
+   "reason": "The s of vous becomes a z sound: vou-zavez. With an s sound it would be vous savez."
+  },
+  {
+   "id": "c-08",
+   "kind": "connected",
+   "say": "vous savez pourquoi",
+   "answer": "vous savez pourquoi",
+   "wrong": [
+    "vous avez pourquoi",
+    "vous saviez pourquoi",
+    "vous ne savez pas"
+   ],
+   "reason": "An s sound means savez. A z sound would be vous avez."
+  },
+  {
+   "id": "c-09",
+   "kind": "connected",
+   "say": "chuis fatigué",
+   "answer": "je suis fatigué",
+   "wrong": [
+    "tu es fatigué",
+    "j'étais fatigué",
+    "je serai fatigué"
+   ],
+   "reason": "In fast speech, je suis becomes chuis."
+  },
+  {
+   "id": "c-10",
+   "kind": "connected",
+   "say": "chais pas",
+   "answer": "je ne sais pas",
+   "wrong": [
+    "je n'ai pas",
+    "je ne fais pas",
+    "je ne vais pas"
+   ],
+   "reason": "In fast speech, ne disappears and je sais becomes chais."
+  },
+  {
+   "id": "c-11",
+   "kind": "connected",
+   "say": "j'peux pas venir",
+   "answer": "je ne peux pas venir",
+   "wrong": [
+    "je ne veux pas venir",
+    "je peux venir",
+    "je ne peux plus venir"
+   ],
+   "reason": "ne is often dropped in speech, and je loses its e."
+  },
+  {
+   "id": "c-12",
+   "kind": "connected",
+   "say": "y a pas de pain",
+   "answer": "il n'y a pas de pain",
+   "wrong": [
+    "il y a du pain",
+    "il n'y a plus de pain",
+    "il a pas mal de pain"
+   ],
+   "reason": "il n'y a is often said as y a."
+  },
+  {
+   "id": "c-13",
+   "kind": "connected",
+   "say": "t'as vu ça ?",
+   "answer": "tu as vu ça ?",
+   "wrong": [
+    "tu vois ça ?",
+    "tu l'as vu ?",
+    "il a vu ça ?"
+   ],
+   "reason": "tu as becomes t'as in speech."
+  },
+  {
+   "id": "c-14",
+   "kind": "connected",
+   "say": "i m'a dit non",
+   "answer": "il m'a dit non",
+   "wrong": [
+    "il me dit non",
+    "ils m'ont dit non",
+    "elle m'a dit non"
+   ],
+   "reason": "il often loses its l before a consonant."
+  },
+  {
+   "id": "c-15",
+   "kind": "connected",
+   "say": "chaque semaine",
+   "answer": "chaque semaine",
+   "wrong": [
+    "cette semaine",
+    "la semaine",
+    "chaque scène"
+   ],
+   "reason": "The e of semaine often disappears: smaine."
+  },
+  {
+   "id": "c-16",
+   "kind": "connected",
+   "say": "samedi prochain",
+   "answer": "samedi prochain",
+   "wrong": [
+    "ce mardi prochain",
+    "samedi dernier",
+    "le mardi prochain"
+   ],
+   "reason": "The e of samedi is silent: samdi."
+  },
+  {
+   "id": "c-17",
+   "kind": "connected",
+   "say": "qu'est-ce que tu fais ?",
+   "answer": "qu'est-ce que tu fais ?",
+   "wrong": [
+    "est-ce que tu le fais ?",
+    "qui est-ce qui le fait ?",
+    "qu'est-ce que tu as fait ?"
+   ],
+   "reason": "This long question is said very quickly: kess-ktu-fé."
+  },
+  {
+   "id": "c-18",
+   "kind": "connected",
+   "say": "nous arrivons",
+   "answer": "nous arrivons",
+   "wrong": [
+    "nous nous rivons",
+    "on arrive",
+    "nous arriverons"
+   ],
+   "reason": "The s of nous becomes a z sound before a vowel."
+  },
+  {
+   "id": "c-19",
+   "kind": "connected",
+   "say": "deux heures",
+   "answer": "deux heures",
+   "wrong": [
+    "deux sœurs",
+    "douze heures",
+    "dix heures"
+   ],
+   "reason": "The x of deux becomes a z sound before a vowel."
+  },
+  {
+   "id": "c-20",
+   "kind": "connected",
+   "say": "deux sœurs",
+   "answer": "deux sœurs",
+   "wrong": [
+    "deux heures",
+    "douze sœurs",
+    "deux cœurs"
+   ],
+   "reason": "An s sound means sœurs. A z sound would be deux heures."
+  }
+ ],
+ "phrases": [
+  {
+   "id": "s-01",
+   "text": "Tu as vu la rue ?",
+   "focus": "y",
+   "words": [
+    {
+     "w": "Tu",
+     "sounds": [
+      "t",
+      "y"
+     ]
+    },
+    {
+     "w": "as",
+     "sounds": [
+      "a"
+     ]
+    },
+    {
+     "w": "vu",
+     "sounds": [
+      "v",
+      "y"
+     ]
+    },
+    {
+     "w": "la",
+     "sounds": [
+      "l",
+      "a"
+     ]
+    },
+    {
+     "w": "rue",
+     "sounds": [
+      "ʁ",
+      "y"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-02",
+   "text": "Vous êtes où ?",
+   "focus": "u",
+   "words": [
+    {
+     "w": "Vous",
+     "sounds": [
+      "v",
+      "u"
+     ]
+    },
+    {
+     "w": "êtes",
+     "sounds": [
+      "ɛ",
+      "t"
+     ]
+    },
+    {
+     "w": "où",
+     "sounds": [
+      "u"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-03",
+   "text": "Je voudrais du sucre.",
+   "focus": "y",
+   "words": [
+    {
+     "w": "Je",
+     "sounds": [
+      "ʒ",
+      "ə"
+     ]
+    },
+    {
+     "w": "voudrais",
+     "sounds": [
+      "v",
+      "u",
+      "d",
+      "ʁ",
+      "ɛ"
+     ]
+    },
+    {
+     "w": "du",
+     "sounds": [
+      "d",
+      "y"
+     ]
+    },
+    {
+     "w": "sucre",
+     "sounds": [
+      "s",
+      "y",
+      "k",
+      "ʁ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-04",
+   "text": "Il y a du monde partout.",
+   "focus": "ɔ̃",
+   "words": [
+    {
+     "w": "Il",
+     "sounds": [
+      "i",
+      "l"
+     ]
+    },
+    {
+     "w": "y",
+     "sounds": [
+      "i"
+     ]
+    },
+    {
+     "w": "a",
+     "sounds": [
+      "a"
+     ]
+    },
+    {
+     "w": "du",
+     "sounds": [
+      "d",
+      "y"
+     ]
+    },
+    {
+     "w": "monde",
+     "sounds": [
+      "m",
+      "ɔ̃",
+      "d"
+     ]
+    },
+    {
+     "w": "partout",
+     "sounds": [
+      "p",
+      "a",
+      "ʁ",
+      "t",
+      "u"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-05",
+   "text": "Un bon vin blanc.",
+   "focus": "ɛ̃",
+   "words": [
+    {
+     "w": "Un",
+     "sounds": [
+      "œ̃"
+     ]
+    },
+    {
+     "w": "bon",
+     "sounds": [
+      "b",
+      "ɔ̃"
+     ]
+    },
+    {
+     "w": "vin",
+     "sounds": [
+      "v",
+      "ɛ̃"
+     ]
+    },
+    {
+     "w": "blanc",
+     "sounds": [
+      "b",
+      "l",
+      "ɑ̃"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-06",
+   "text": "Mon enfant a cinq ans.",
+   "focus": "ɑ̃",
+   "words": [
+    {
+     "w": "Mon",
+     "sounds": [
+      "m",
+      "ɔ̃"
+     ]
+    },
+    {
+     "w": "enfant",
+     "sounds": [
+      "ɑ̃",
+      "f",
+      "ɑ̃"
+     ]
+    },
+    {
+     "w": "a",
+     "sounds": [
+      "a"
+     ]
+    },
+    {
+     "w": "cinq",
+     "sounds": [
+      "s",
+      "ɛ̃",
+      "k"
+     ]
+    },
+    {
+     "w": "ans",
+     "sounds": [
+      "ɑ̃"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-07",
+   "text": "Je prends le train demain matin.",
+   "focus": "ɛ̃",
+   "words": [
+    {
+     "w": "Je",
+     "sounds": [
+      "ʒ",
+      "ə"
+     ]
+    },
+    {
+     "w": "prends",
+     "sounds": [
+      "p",
+      "ʁ",
+      "ɑ̃"
+     ]
+    },
+    {
+     "w": "le",
+     "sounds": [
+      "l",
+      "ə"
+     ]
+    },
+    {
+     "w": "train",
+     "sounds": [
+      "t",
+      "ʁ",
+      "ɛ̃"
+     ]
+    },
+    {
+     "w": "demain",
+     "sounds": [
+      "d",
+      "ə",
+      "m",
+      "ɛ̃"
+     ]
+    },
+    {
+     "w": "matin",
+     "sounds": [
+      "m",
+      "a",
+      "t",
+      "ɛ̃"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-08",
+   "text": "Nous rentrons à la maison.",
+   "focus": "ɔ̃",
+   "words": [
+    {
+     "w": "Nous",
+     "sounds": [
+      "n",
+      "u"
+     ]
+    },
+    {
+     "w": "rentrons",
+     "sounds": [
+      "ʁ",
+      "ɑ̃",
+      "t",
+      "ʁ",
+      "ɔ̃"
+     ]
+    },
+    {
+     "w": "à",
+     "sounds": [
+      "a"
+     ]
+    },
+    {
+     "w": "la",
+     "sounds": [
+      "l",
+      "a"
+     ]
+    },
+    {
+     "w": "maison",
+     "sounds": [
+      "m",
+      "ɛ",
+      "z",
+      "ɔ̃"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-09",
+   "text": "La rue est à droite.",
+   "focus": "ʁ",
+   "words": [
+    {
+     "w": "La",
+     "sounds": [
+      "l",
+      "a"
+     ]
+    },
+    {
+     "w": "rue",
+     "sounds": [
+      "ʁ",
+      "y"
+     ]
+    },
+    {
+     "w": "est",
+     "sounds": [
+      "e"
+     ]
+    },
+    {
+     "w": "à",
+     "sounds": [
+      "a"
+     ]
+    },
+    {
+     "w": "droite",
+     "sounds": [
+      "d",
+      "ʁ",
+      "w",
+      "a",
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-10",
+   "text": "Il pleut très fort.",
+   "focus": "ʁ",
+   "words": [
+    {
+     "w": "Il",
+     "sounds": [
+      "i",
+      "l"
+     ]
+    },
+    {
+     "w": "pleut",
+     "sounds": [
+      "p",
+      "l",
+      "ø"
+     ]
+    },
+    {
+     "w": "très",
+     "sounds": [
+      "t",
+      "ʁ",
+      "ɛ"
+     ]
+    },
+    {
+     "w": "fort",
+     "sounds": [
+      "f",
+      "ɔ",
+      "ʁ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-11",
+   "text": "Je regarde par la fenêtre.",
+   "focus": "ʁ",
+   "words": [
+    {
+     "w": "Je",
+     "sounds": [
+      "ʒ",
+      "ə"
+     ]
+    },
+    {
+     "w": "regarde",
+     "sounds": [
+      "ʁ",
+      "ə",
+      "ɡ",
+      "a",
+      "ʁ",
+      "d"
+     ]
+    },
+    {
+     "w": "par",
+     "sounds": [
+      "p",
+      "a",
+      "ʁ"
+     ]
+    },
+    {
+     "w": "la",
+     "sounds": [
+      "l",
+      "a"
+     ]
+    },
+    {
+     "w": "fenêtre",
+     "sounds": [
+      "f",
+      "ə",
+      "n",
+      "ɛ",
+      "t",
+      "ʁ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-12",
+   "text": "Je veux boire un verre d'eau.",
+   "focus": "v",
+   "words": [
+    {
+     "w": "Je",
+     "sounds": [
+      "ʒ",
+      "ə"
+     ]
+    },
+    {
+     "w": "veux",
+     "sounds": [
+      "v",
+      "ø"
+     ]
+    },
+    {
+     "w": "boire",
+     "sounds": [
+      "b",
+      "w",
+      "a",
+      "ʁ"
+     ]
+    },
+    {
+     "w": "un",
+     "sounds": [
+      "œ̃"
+     ]
+    },
+    {
+     "w": "verre",
+     "sounds": [
+      "v",
+      "ɛ",
+      "ʁ"
+     ]
+    },
+    {
+     "w": "d'eau",
+     "sounds": [
+      "d",
+      "o"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-13",
+   "text": "Ma voiture est verte.",
+   "focus": "v",
+   "words": [
+    {
+     "w": "Ma",
+     "sounds": [
+      "m",
+      "a"
+     ]
+    },
+    {
+     "w": "voiture",
+     "sounds": [
+      "v",
+      "w",
+      "a",
+      "t",
+      "y",
+      "ʁ"
+     ]
+    },
+    {
+     "w": "est",
+     "sounds": [
+      "e"
+     ]
+    },
+    {
+     "w": "verte",
+     "sounds": [
+      "v",
+      "ɛ",
+      "ʁ",
+      "t"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-14",
+   "text": "Je cherche mes chaussures.",
+   "focus": "ʃ",
+   "words": [
+    {
+     "w": "Je",
+     "sounds": [
+      "ʒ",
+      "ə"
+     ]
+    },
+    {
+     "w": "cherche",
+     "sounds": [
+      "ʃ",
+      "ɛ",
+      "ʁ",
+      "ʃ"
+     ]
+    },
+    {
+     "w": "mes",
+     "sounds": [
+      "m",
+      "e"
+     ]
+    },
+    {
+     "w": "chaussures",
+     "sounds": [
+      "ʃ",
+      "o",
+      "s",
+      "y",
+      "ʁ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-15",
+   "text": "J'ai déjà mangé.",
+   "focus": "ʒ",
+   "words": [
+    {
+     "w": "J'ai",
+     "sounds": [
+      "ʒ",
+      "ɛ"
+     ]
+    },
+    {
+     "w": "déjà",
+     "sounds": [
+      "d",
+      "e",
+      "ʒ",
+      "a"
+     ]
+    },
+    {
+     "w": "mangé",
+     "sounds": [
+      "m",
+      "ɑ̃",
+      "ʒ",
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-16",
+   "text": "Les gens sont gentils.",
+   "focus": "ʒ",
+   "words": [
+    {
+     "w": "Les",
+     "sounds": [
+      "l",
+      "e"
+     ]
+    },
+    {
+     "w": "gens",
+     "sounds": [
+      "ʒ",
+      "ɑ̃"
+     ]
+    },
+    {
+     "w": "sont",
+     "sounds": [
+      "s",
+      "ɔ̃"
+     ]
+    },
+    {
+     "w": "gentils",
+     "sounds": [
+      "ʒ",
+      "ɑ̃",
+      "t",
+      "i"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-17",
+   "text": "J'ai peur du chien.",
+   "focus": "œ",
+   "words": [
+    {
+     "w": "J'ai",
+     "sounds": [
+      "ʒ",
+      "ɛ"
+     ]
+    },
+    {
+     "w": "peur",
+     "sounds": [
+      "p",
+      "œ",
+      "ʁ"
+     ]
+    },
+    {
+     "w": "du",
+     "sounds": [
+      "d",
+      "y"
+     ]
+    },
+    {
+     "w": "chien",
+     "sounds": [
+      "ʃ",
+      "j",
+      "ɛ̃"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-18",
+   "text": "Il est deux heures.",
+   "focus": "ø",
+   "words": [
+    {
+     "w": "Il",
+     "sounds": [
+      "i",
+      "l"
+     ]
+    },
+    {
+     "w": "est",
+     "sounds": [
+      "e"
+     ]
+    },
+    {
+     "w": "deux",
+     "sounds": [
+      "d",
+      "ø"
+     ]
+    },
+    {
+     "w": "heures",
+     "sounds": [
+      "œ",
+      "ʁ"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-19",
+   "text": "Je peux venir jeudi ?",
+   "focus": "ø",
+   "words": [
+    {
+     "w": "Je",
+     "sounds": [
+      "ʒ",
+      "ə"
+     ]
+    },
+    {
+     "w": "peux",
+     "sounds": [
+      "p",
+      "ø"
+     ]
+    },
+    {
+     "w": "venir",
+     "sounds": [
+      "v",
+      "ə",
+      "n",
+      "i",
+      "ʁ"
+     ]
+    },
+    {
+     "w": "jeudi",
+     "sounds": [
+      "ʒ",
+      "ø",
+      "d",
+      "i"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-20",
+   "text": "Ma sœur est au bureau.",
+   "focus": "œ",
+   "words": [
+    {
+     "w": "Ma",
+     "sounds": [
+      "m",
+      "a"
+     ]
+    },
+    {
+     "w": "sœur",
+     "sounds": [
+      "s",
+      "œ",
+      "ʁ"
+     ]
+    },
+    {
+     "w": "est",
+     "sounds": [
+      "e"
+     ]
+    },
+    {
+     "w": "au",
+     "sounds": [
+      "o"
+     ]
+    },
+    {
+     "w": "bureau",
+     "sounds": [
+      "b",
+      "y",
+      "ʁ",
+      "o"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-21",
+   "text": "Les enfants jouent dans le jardin.",
+   "focus": "ɑ̃",
+   "words": [
+    {
+     "w": "Les",
+     "sounds": [
+      "l",
+      "e"
+     ]
+    },
+    {
+     "w": "enfants",
+     "sounds": [
+      "ɑ̃",
+      "f",
+      "ɑ̃"
+     ]
+    },
+    {
+     "w": "jouent",
+     "sounds": [
+      "ʒ",
+      "u"
+     ]
+    },
+    {
+     "w": "dans",
+     "sounds": [
+      "d",
+      "ɑ̃"
+     ]
+    },
+    {
+     "w": "le",
+     "sounds": [
+      "l",
+      "ə"
+     ]
+    },
+    {
+     "w": "jardin",
+     "sounds": [
+      "ʒ",
+      "a",
+      "ʁ",
+      "d",
+      "ɛ̃"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-22",
+   "text": "Quelle heure est-il ?",
+   "focus": "œ",
+   "words": [
+    {
+     "w": "Quelle",
+     "sounds": [
+      "k",
+      "ɛ",
+      "l"
+     ]
+    },
+    {
+     "w": "heure",
+     "sounds": [
+      "œ",
+      "ʁ"
+     ]
+    },
+    {
+     "w": "est-il",
+     "sounds": [
+      "e",
+      "i",
+      "l"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-23",
+   "text": "Je suis allé au supermarché.",
+   "focus": "y",
+   "words": [
+    {
+     "w": "Je",
+     "sounds": [
+      "ʒ",
+      "ə"
+     ]
+    },
+    {
+     "w": "suis",
+     "sounds": [
+      "s",
+      "ɥ",
+      "i"
+     ]
+    },
+    {
+     "w": "allé",
+     "sounds": [
+      "a",
+      "l",
+      "e"
+     ]
+    },
+    {
+     "w": "au",
+     "sounds": [
+      "o"
+     ]
+    },
+    {
+     "w": "supermarché",
+     "sounds": [
+      "s",
+      "y",
+      "p",
+      "ɛ",
+      "ʁ",
+      "m",
+      "a",
+      "ʁ",
+      "ʃ",
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-24",
+   "text": "Ils ont une grande maison.",
+   "focus": "ɔ̃",
+   "words": [
+    {
+     "w": "Ils",
+     "sounds": [
+      "i",
+      "l"
+     ]
+    },
+    {
+     "w": "ont",
+     "sounds": [
+      "ɔ̃"
+     ]
+    },
+    {
+     "w": "une",
+     "sounds": [
+      "y",
+      "n"
+     ]
+    },
+    {
+     "w": "grande",
+     "sounds": [
+      "ɡ",
+      "ʁ",
+      "ɑ̃",
+      "d"
+     ]
+    },
+    {
+     "w": "maison",
+     "sounds": [
+      "m",
+      "ɛ",
+      "z",
+      "ɔ̃"
+     ]
+    }
+   ]
+  }
+ ],
+ "test": [
+  {
+   "word": "tu",
+   "ipa": "ty",
+   "sounds": [
+    "t",
+    "y"
+   ],
+   "wrong": "tout"
+  },
+  {
+   "word": "rue",
+   "ipa": "ʁy",
+   "sounds": [
+    "ʁ",
+    "y"
+   ],
+   "wrong": "lue"
+  },
+  {
+   "word": "vous",
+   "ipa": "vu",
+   "sounds": [
+    "v",
+    "u"
+   ],
+   "wrong": "vu"
+  },
+  {
+   "word": "vent",
+   "ipa": "vɑ̃",
+   "sounds": [
+    "v",
+    "ɑ̃"
+   ],
+   "wrong": "vont"
+  },
+  {
+   "word": "vin",
+   "ipa": "vɛ̃",
+   "sounds": [
+    "v",
+    "ɛ̃"
+   ],
+   "wrong": "vent"
+  },
+  {
+   "word": "pont",
+   "ipa": "pɔ̃",
+   "sounds": [
+    "p",
+    "ɔ̃"
+   ],
+   "wrong": "peau"
+  },
+  {
+   "word": "roi",
+   "ipa": "ʁwa",
+   "sounds": [
+    "ʁ",
+    "w",
+    "a"
+   ],
+   "wrong": "loi"
+  },
+  {
+   "word": "voir",
+   "ipa": "vwaʁ",
+   "sounds": [
+    "v",
+    "w",
+    "a",
+    "ʁ"
+   ],
+   "wrong": "boire"
+  },
+  {
+   "word": "chien",
+   "ipa": "ʃjɛ̃",
+   "sounds": [
+    "ʃ",
+    "j",
+    "ɛ̃"
+   ],
+   "wrong": "sien"
+  },
+  {
+   "word": "jeu",
+   "ipa": "ʒø",
+   "sounds": [
+    "ʒ",
+    "ø"
+   ],
+   "wrong": "chou"
+  },
+  {
+   "word": "peur",
+   "ipa": "pœʁ",
+   "sounds": [
+    "p",
+    "œ",
+    "ʁ"
+   ],
+   "wrong": "peu"
+  },
+  {
+   "word": "deux",
+   "ipa": "dø",
+   "sounds": [
+    "d",
+    "ø"
+   ],
+   "wrong": "du"
+  },
+  {
+   "word": "jaune",
+   "ipa": "ʒon",
+   "sounds": [
+    "ʒ",
+    "o",
+    "n"
+   ],
+   "wrong": "chaune"
+  },
+  {
+   "word": "cousin",
+   "ipa": "kuzɛ̃",
+   "sounds": [
+    "k",
+    "u",
+    "z",
+    "ɛ̃"
+   ],
+   "wrong": "coussin"
+  },
+  {
+   "word": "poisson",
+   "ipa": "pwasɔ̃",
+   "sounds": [
+    "p",
+    "w",
+    "a",
+    "s",
+    "ɔ̃"
+   ],
+   "wrong": "poison"
+  },
+  {
+   "word": "travail",
+   "ipa": "tʁavaj",
+   "sounds": [
+    "t",
+    "ʁ",
+    "a",
+    "v",
+    "a",
+    "j"
+   ],
+   "wrong": "tlavail"
+  },
+  {
+   "word": "famille",
+   "ipa": "famij",
+   "sounds": [
+    "f",
+    "a",
+    "m",
+    "i",
+    "j"
+   ],
+   "wrong": "famine"
+  },
+  {
+   "word": "bonjour",
+   "ipa": "bɔ̃ʒuʁ",
+   "sounds": [
+    "b",
+    "ɔ̃",
+    "ʒ",
+    "u",
+    "ʁ"
+   ],
+   "wrong": "beaujour"
+  },
+  {
+   "word": "fenêtre",
+   "ipa": "fənɛtʁ",
+   "sounds": [
+    "f",
+    "ə",
+    "n",
+    "ɛ",
+    "t",
+    "ʁ"
+   ],
+   "wrong": "fonètre"
+  },
+  {
+   "word": "voiture",
+   "ipa": "vwatyʁ",
+   "sounds": [
+    "v",
+    "w",
+    "a",
+    "t",
+    "y",
+    "ʁ"
+   ],
+   "wrong": "boiture"
+  }
+ ]
+}

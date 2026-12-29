@@ -1,6 +1,6 @@
 import type { LocalDB, StoredSettings } from "./local";
 import { MissingTable, type FromServer, type Remote } from "./remote";
-import type { Flag, GrammarLog, LogEntry } from "./types";
+import type { AppEvent, Flag, GrammarLog, LogEntry } from "./types";
 
 /**
  * Rows can become visible slightly out of order when two devices save at once,
@@ -16,16 +16,16 @@ function withoutPending<T extends { pending: 0 | 1 }>(row: T): Omit<T, "pending"
   return copy as Omit<T, "pending">;
 }
 
-/** Sends waiting answers and fetches new ones, for one of the two append-only logs. */
-async function syncLog<T extends LogEntry | GrammarLog>(
+/** Sends waiting answers and fetches new ones, for one of the append-only logs. */
+async function syncLog<T extends LogEntry | GrammarLog | AppEvent>(
   db: LocalDB,
-  store: "logs" | "grammar",
+  store: "logs" | "grammar" | "events",
   push: (rows: T[]) => Promise<void>,
   pull: (since: string | null) => Promise<FromServer<T>[]>,
 ): Promise<boolean> {
-  type Stored = LogEntry & GrammarLog & { pending: 0 | 1 }; // which of the two depends on the store
+  type Stored = LogEntry & GrammarLog & AppEvent & { pending: 0 | 1 }; // which of the two depends on the store
   let changed = false;
-  const cursorKey = store === "logs" ? "cursor" : "grammar-cursor";
+  const cursorKey = store === "logs" ? "cursor" : `${store}-cursor`;
   const waiting = (await db.getAll(store)).filter((l) => l.pending) as unknown as Stored[];
   if (waiting.length) {
     await push(waiting.map((l) => withoutPending(l) as unknown as T));
@@ -51,7 +51,7 @@ async function syncLog<T extends LogEntry | GrammarLog>(
 }
 
 /** Sends what's waiting, then fetches what's new. Safe to repeat or interrupt at any point. */
-export async function syncOnce(db: LocalDB, remote: Remote): Promise<{ changed: boolean; grammarMissing: boolean }> {
+export async function syncOnce(db: LocalDB, remote: Remote): Promise<{ changed: boolean; missing: string[] }> {
   let changed = await syncLog<LogEntry>(db, "logs", remote.pushLogs, remote.pullLogs);
 
   // Flags: the newest change wins
@@ -85,13 +85,17 @@ export async function syncOnce(db: LocalDB, remote: Remote): Promise<{ changed: 
     changed = true;
   }
 
-  // Grammar comes last, so a database without its table can't hold up the rest
-  let grammarMissing = false;
-  try {
-    if (await syncLog<GrammarLog>(db, "grammar", remote.pushGrammar, remote.pullGrammar)) changed = true;
-  } catch (e) {
-    if (!(e instanceof MissingTable)) throw e;
-    grammarMissing = true;
-  }
-  return { changed, grammarMissing };
+  // The newer parts come last, so a database without their tables can't hold up the rest
+  const missing: string[] = [];
+  const optional = async (script: string, run: () => Promise<boolean>) => {
+    try {
+      if (await run()) changed = true;
+    } catch (e) {
+      if (!(e instanceof MissingTable)) throw e;
+      missing.push(script);
+    }
+  };
+  await optional("0002_grammar.sql", () => syncLog<GrammarLog>(db, "grammar", remote.pushGrammar, remote.pullGrammar));
+  await optional("0003_events.sql", () => syncLog<AppEvent>(db, "events", remote.pushEvents, remote.pullEvents));
+  return { changed, missing };
 }

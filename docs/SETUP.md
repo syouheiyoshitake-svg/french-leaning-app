@@ -6,8 +6,8 @@ About 20 minutes. The steps match the AP study app. Menu names in these services
 
 1. Open the `french_learning_app` project in the [Supabase dashboard](https://supabase.com/dashboard).
 2. Go to **SQL Editor > New query**, paste all of `supabase/migrations/0001_init.sql`, and press **Run**.
-3. Do the same with `supabase/migrations/0002_grammar.sql`.
-4. Check that **Table Editor** shows `review_log`, `word_flags`, `user_settings` and `grammar_log`.
+3. Do the same with `supabase/migrations/0002_grammar.sql`, then `supabase/migrations/0003_events.sql`.
+4. Check that **Table Editor** shows `review_log`, `word_flags`, `user_settings`, `grammar_log`, `event_log` and `speech_usage`.
 5. From **Project Settings > API Keys**, copy the **Project URL** and the **Publishable key**. This app doesn't use the secret key.
 
 ## 2. Google sign-in
@@ -47,6 +47,29 @@ In **Authentication > URL Configuration**:
 3. Open the app once with a connection before relying on it offline.
 4. In **Settings**, test the French voice. If none is found, add French in the device's text-to-speech or accessibility settings.
 
+## 6. Pronunciation scores (optional)
+
+Without this step you can still record yourself and compare by ear.
+
+1. In the [Azure portal](https://portal.azure.com/), choose **Create a resource**, search for **Speech**, and create it.
+   - **Pricing tier: Free F0.** Never S0, which charges. On F0, going over the limit gives an error instead of a bill.
+   - **Region:** Canada Central, or another one near you that offers F0.
+   - Use this resource only for this app, because the app counts its own usage.
+2. Open the resource, then **Keys and Endpoint**. Copy **KEY 1** and the **Endpoint** (or just the region, such as `canadacentral`).
+3. In Vercel, add two environment variables, then redeploy:
+
+   | Name | Type | Value |
+   |---|---|---|
+   | `AZURE_SPEECH_KEY` | Secret | KEY 1 |
+   | `AZURE_SPEECH_ENDPOINT` | Config | The endpoint or the region |
+
+   Never put `NEXT_PUBLIC_` in front of the key.
+4. In the app, open **Sounds** and choose **Test the scoring first**: 20 words, each said well and then wrong on purpose. The app then tells you whether the scores can be trusted.
+
+The app stops at 15 minutes of recordings in any 24 hours and 4.5 hours in any 30 days. Azure's free allowance is reported as 5 hours a month: confirm that on its pricing page. The limits are in `0003_events.sql`.
+
+Recordings go to Microsoft for scoring. The app keeps the scores and drops the recordings.
+
 ## Check that syncing works
 
 1. On the phone, open the app, then turn on airplane mode.
@@ -63,6 +86,8 @@ In **Authentication > URL Configuration**:
 | Google says `redirect_uri_mismatch` | Add the callback address of this project to the Google client (step 2) |
 | You land on `localhost` or another app | Set the Site URL and Redirect URLs in Supabase (step 4) |
 | "Sign-in didn't finish" with a reason | Start again from the same address you deployed to (step 4), not a preview address |
+| "can't sync yet" on the Today screen | Run the database scripts it names (step 1) |
+| Scores say Azure didn't accept the key | Check both Azure values (step 6), then redeploy |
 | "isn't on the app's allowed list" | Check `ALLOWED_EMAILS`, then redeploy |
 
 Changes to environment variables take effect only after a redeploy: **Deployments > latest > Redeploy**.

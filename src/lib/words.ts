@@ -1,4 +1,5 @@
 import batch1 from "@/data/words/batch-1.json";
+import clipWords from "@/data/words/clips.json";
 
 export type Word = {
   id: string;
@@ -18,7 +19,12 @@ export type Word = {
 };
 
 export const WORDS: Word[] = batch1 as Word[];
-const BY_ID = new Map(WORDS.map((w) => [w.id, w]));
+/** Words from listening clips. They are studied only once the person adds them. */
+export const CLIP_WORDS: Word[] = clipWords as Word[];
+export const ALL_WORDS: Word[] = [...WORDS, ...CLIP_WORDS];
+const CLIP_IDS = new Set(CLIP_WORDS.map((w) => w.id));
+export const isClipWord = (id: string) => CLIP_IDS.has(id);
+const BY_ID = new Map(ALL_WORDS.map((w) => [w.id, w]));
 export const getWord = (id: string) => BY_ID.get(id);
 
 const kind = (w: Word) => w.pos.split(" ")[0];

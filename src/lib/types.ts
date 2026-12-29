@@ -32,6 +32,19 @@ export type GrammarLog = {
   reviewed_at: string;
 };
 
+export type SoundData = { item: string; group: string; response: string; correct: boolean; attempt: number; ms: number; session: string };
+export type WordScore = { w: string; s: number; p: number[]; e: string };
+export type SpeechData = { text: string; variant: "practice" | "right" | "wrong"; accuracy: number; fluency: number; completeness: number; words: WordScore[]; seconds: number };
+export type ClipData = { clip: string; first: number; questions: number; catches: number; replays: number; exam: boolean; ms: number };
+export type CheckLevel = "A1" | "A2" | "B1" | "B2";
+export type SkillResult = { level: CheckLevel; right: number; all: number };
+export type AssessmentData = { grammar: SkillResult; listening: SkillResult; reading: SkillResult; words: number; falseAlarms: number; form: number; items: string[]; ms: number };
+export type OfficialData = { test: string; date: string; listening: string; reading: string };
+type Kinds = { sound: SoundData; speech: SpeechData; clip: ClipData; assessment: AssessmentData; official: OfficialData };
+export type EventKind = keyof Kinds;
+export type AppEvent = { [K in EventKind]: { id: string; kind: K; data: Kinds[K]; device: "phone" | "laptop"; reviewed_at: string } }[EventKind];
+export type EventData<K extends EventKind> = Kinds[K];
+
 export type FlagStatus = "active" | "known" | "removed";
 export type Flag = { word_id: string; status: FlagStatus; updated_at: string };
 

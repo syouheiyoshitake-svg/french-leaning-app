@@ -61,3 +61,68 @@ export function speak(text: string, rate = 0.95) {
   u.rate = rate;
   window.speechSynthesis.speak(u);
 }
+
+/** Two voices for a dialogue. With only one French voice, the pitch tells the speakers apart. */
+function castFor(accent: "FR" | "QC") {
+  const quebec = (v: SpeechSynthesisVoice) => /^fr[-_]ca/i.test(v.lang);
+  const local = voices.filter((v) => (accent === "QC" ? quebec(v) : !quebec(v)));
+  const pool = local.length ? local : voices;
+  const main = pool.find((v) => v === chosenVoice()) ?? pool[0];
+  const other = pool.find((v) => v !== main);
+  return { F: { voice: main, pitch: other ? 1 : 1.1 }, M: { voice: other ?? main, pitch: other ? 0.95 : 0.75 } };
+}
+export const hasQuebecVoice = () => voices.some((v) => /^fr[-_]ca/i.test(v.lang));
+
+type Line = { speaker: "F" | "M"; fr: string };
+/** Reads a dialogue line by line. Returns a function that stops it. */
+export function playLines(lines: Line[], opts: { accent: "FR" | "QC"; rate: number; onLine?: (i: number) => void; onEnd?: () => void }): () => void {
+  let stopped = !supported() || voices.length === 0;
+  if (stopped) return () => {};
+  const cast = castFor(opts.accent);
+  window.speechSynthesis.cancel();
+  const say = (i: number) => {
+    if (stopped) return;
+    if (i >= lines.length) {
+      stopped = true;
+      opts.onEnd?.();
+      return;
+    }
+    opts.onLine?.(i);
+    const u = new SpeechSynthesisUtterance(lines[i].fr);
+    const { voice, pitch } = cast[lines[i].speaker];
+    u.voice = voice;
+    u.lang = voice.lang;
+    u.pitch = pitch;
+    u.rate = opts.rate;
+    let moved = false;
+    const go = () => {
+      if (moved) return;
+      moved = true;
+      clearTimeout(guard);
+      setTimeout(() => say(i + 1), 250);
+    };
+    // Some browsers now and then forget to say that a line has ended
+    const guard = setTimeout(go, 4000 + (lines[i].fr.length * 130) / opts.rate);
+    u.onend = go;
+    u.onerror = go;
+    window.speechSynthesis.speak(u);
+  };
+  say(0);
+  return () => {
+    stopped = true;
+    window.speechSynthesis.cancel();
+  };
+}
+
+/** One word in a random French voice, so the ear learns the sound and not the speaker. */
+export function speakVaried(text: string) {
+  const local = voices.filter((v) => !/^fr[-_]ca/i.test(v.lang));
+  const pool = local.length ? local : voices;
+  if (!pool.length) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.voice = pool[Math.floor(Math.random() * pool.length)];
+  u.lang = u.voice.lang;
+  u.rate = 0.9;
+  window.speechSynthesis.speak(u);
+}

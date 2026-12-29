@@ -14,7 +14,7 @@ cookie = {"name": "sb-127-auth-token", "value": "base64-" + b64(session), "url":
 VOICE = """
 window.spoken=[];
 const v=[{name:'Test FR',lang:'fr-FR',voiceURI:'t',localService:true}];
-Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>v,addEventListener(){},cancel(){},speak(u){window.spoken.push(u.text)}}});
+Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>v,addEventListener(){},cancel(){},speak(u){window.spoken.push(u.text);setTimeout(()=>u.onend&&u.onend(),30)}}});
 window.SpeechSynthesisUtterance=function(t){this.text=t};
 """
 words = {w["word"]: w for w in json.load(open("src/data/words/batch-1.json"))}
@@ -85,7 +85,7 @@ with sync_playwright() as pw:
     assert "1 / 6" in laptop.locator("header").inner_text() or "0 / 6" in laptop.locator("header").inner_text()
 
     # Placement, saying yes to everything, on the phone
-    phone.reload(); phone.get_by_role("button", name="Start the check").click(); phone.get_by_role("button", name="Start", exact=True).click()
+    phone.reload(); phone.get_by_role("button", name="Start the check", exact=True).click(); phone.get_by_role("button", name="Start", exact=True).click()
     for i in range(64):
         t = phone.locator(".plaque").inner_text(); phone.get_by_role("button", name="No" if i % 2 else "Yes, I know it", exact=True).click()
     phone.get_by_text("You know about").wait_for(); phone.screenshot(path=f"{OUT}/placement.png")

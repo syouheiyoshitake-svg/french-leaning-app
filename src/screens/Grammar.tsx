@@ -16,7 +16,7 @@ const STEP_LABEL: Record<Step, string> = {
 };
 
 export default function Grammar({ go }: { go: Go }) {
-  const { grammar, patterns, grammarMissing } = useApp();
+  const { grammar, patterns } = useApp();
   const now = useNow();
   const [reading, setReading] = useState<Topic | null>(null);
   const check = diagnosticStatus(grammar);
@@ -36,11 +36,6 @@ export default function Grammar({ go }: { go: Go }) {
   return (
     <div className="space-y-4">
       <h1 className="text-3xl font-bold">Grammar</h1>
-      {grammarMissing && (
-        <p role="alert" className="rounded-lg bg-bad-tint px-4 py-3 text-bad">
-          Grammar answers are saved on this device but can&apos;t sync yet. Run supabase/migrations/0002_grammar.sql in Supabase&apos;s SQL Editor, then reopen the app.
-        </p>
-      )}
       <div className="plaque px-6 py-8">
         {askCheck ? (
           <>

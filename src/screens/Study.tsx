@@ -6,7 +6,8 @@ import { deviceKind, getStore, useApp } from "@/lib/app";
 import { advance, progress, skipKnown, startSession, type Session } from "@/lib/session";
 import { speak, useFrenchVoices } from "@/lib/speech";
 import { toRating, type Confidence } from "@/lib/srs";
-import { choicesFor, getWord, WORDS, type Word } from "@/lib/words";
+import { weakSounds } from "@/lib/sounds";
+import { ALL_WORDS, choicesFor, getWord, type Word } from "@/lib/words";
 
 const PROMPT = {
   read: "What does this mean?",
@@ -22,8 +23,8 @@ export default function Study({ extraNew, onExit }: { extraNew?: number; onExit:
 
 function Round({ canListen, extraNew, onExit, onAgain }: { canListen: boolean; extraNew?: number; onExit: () => void; onAgain: () => void }) {
   const [session, setSession] = useState<Session>(() => {
-    const { cards, flags, settings } = getStore().getState();
-    return startSession({ id: crypto.randomUUID(), words: WORDS, cards, flags, settings, now: new Date(), canListen, extraNew });
+    const { cards, flags, settings, events } = getStore().getState();
+    return startSession({ id: crypto.randomUUID(), words: ALL_WORDS, weakSounds: weakSounds(events), cards, flags, settings, now: new Date(), canListen, extraNew });
   });
   const item = session.queue[session.position];
   const word = item && getWord(item.wordId);

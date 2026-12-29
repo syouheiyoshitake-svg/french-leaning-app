@@ -16,6 +16,10 @@ export function placementItems(random: () => number = Math.random): PlacementIte
 
 /** Saying yes to invented words means some of the real yeses were guesses, so they count for less. */
 export function scorePlacement(answers: { item: PlacementItem; yes: boolean }[], now: Date): Placement {
+  return { takenAt: now.toISOString(), ...scoreYesNo(answers) };
+}
+
+export function scoreYesNo(answers: { item: PlacementItem; yes: boolean }[]) {
   const share = (list: { yes: boolean }[]) => (list.length ? list.filter((a) => a.yes).length / list.length : 0);
   const falseAlarms = share(answers.filter((a) => a.item.band === null));
   const bands = data.bands.map((_, b) => {
@@ -23,7 +27,7 @@ export function scorePlacement(answers: { item: PlacementItem; yes: boolean }[],
     return falseAlarms >= 1 ? 0 : Math.max(0, (hits - falseAlarms) / (1 - falseAlarms));
   });
   const estimate = Math.round((bands.reduce((s, b) => s + b, 0) * data.bandSize) / 100) * 100;
-  return { takenAt: now.toISOString(), bands, falseAlarms, estimate };
+  return { bands, falseAlarms, estimate };
 }
 
 /** Too many yeses to invented words: the result says little about real ones. */

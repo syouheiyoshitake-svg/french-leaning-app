@@ -2,25 +2,32 @@
 
 import type { Go } from "@/components/App";
 import { Button, Card, whenDue } from "@/components/ui";
-import { getStore, useApp } from "@/lib/app";
-import { diagnosticStatus, duePatterns, nextStep } from "@/lib/grammar";
+import { deviceKind, getStore, useApp } from "@/lib/app";
+import { todaysPlan } from "@/lib/plan";
 import { queueStatus, REVIEW_LIMIT, stats } from "@/lib/session";
 import { useFrenchVoices } from "@/lib/speech";
 import { isKnown } from "@/lib/srs";
+import type { AppEvent } from "@/lib/types";
 import { useNow } from "@/lib/useNow";
-import { WORDS } from "@/lib/words";
+import { ALL_WORDS } from "@/lib/words";
 
 const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? "" : "s"}`;
+
+/** Study time of an event, for the minutes and the streak. */
+const timed = (e: AppEvent) => ({
+  reviewed_at: e.reviewed_at,
+  attempt: 1,
+  long: e.kind === "clip" || e.kind === "assessment",
+  response_ms: e.kind === "speech" ? e.data.seconds * 3000 : e.kind === "official" ? 0 : e.data.ms,
+});
 
 export default function Today({ go }: { go: Go }) {
   const app = useApp();
   const now = useNow();
   const voices = useFrenchVoices();
-  const q = queueStatus({ words: WORDS, cards: app.cards, flags: app.flags, settings: app.settings, now });
-  const s = stats([...app.logs, ...app.grammar], now);
-  const lesson = nextStep(app.grammar);
-  const rulesDue = duePatterns(app.patterns, now).length;
-  const checking = !diagnosticStatus(app.grammar).done && !app.grammar.some((l) => l.mode === "learn");
+  const q = queueStatus({ words: ALL_WORDS, cards: app.cards, flags: app.flags, settings: app.settings, now });
+  const s = stats([...app.logs, ...app.grammar, ...app.events.map(timed)], now);
+  const plan = todaysPlan(app, deviceKind(), now);
   const known = [...app.cards.values()].filter(isKnown).length;
   const total = q.due.length + q.newLeft;
   const size = Math.min(total, app.settings.session_size);
@@ -32,6 +39,11 @@ export default function Today({ go }: { go: Go }) {
   return (
     <div className="space-y-4">
       <SyncLine />
+      {app.missing.length > 0 && (
+        <p role="alert" className="rounded-lg bg-bad-tint px-4 py-3 text-bad">
+          Some answers are saved on this device but can&apos;t sync yet. In Supabase&apos;s SQL Editor, run {app.missing.join(" and ")} from the supabase/migrations folder, then reopen the app.
+        </p>
+      )}
       <div className="plaque px-6 py-8">
         {total > 0 ? (
           <>
@@ -67,18 +79,27 @@ export default function Today({ go }: { go: Go }) {
         </Card>
       )}
 
-      {(lesson || rulesDue > 0) && (
-        <Card className="flex flex-wrap items-center gap-4">
-          <div className="min-w-48 flex-1">
-            <h2 className="text-lg font-bold">Grammar</h2>
-            <p className="mt-1 text-soft">
-              {checking ? "Start with a 10-minute check, best done on the laptop." : lesson ? `Next: ${lesson.topic.title}.` : ""}
-              {rulesDue > 0 && ` ${plural(rulesDue, "rule")} to review.`}
-            </p>
-          </div>
-          <Button tone="plain" onClick={() => go("grammar")}>Open grammar</Button>
-        </Card>
-      )}
+      <Card>
+        <h2 className="text-lg font-bold">Today&apos;s plan</h2>
+        <ul className="mt-2 divide-y divide-line">
+          {plan.map((t) => (
+            <li key={t.id} className="flex items-center gap-3 py-3">
+              <span aria-hidden className={`flex h-6 w-6 items-center justify-center rounded-full border-2 text-sm font-bold ${t.done ? "border-good bg-good text-white" : "border-line"}`}>{t.done ? "✓" : ""}</span>
+              <span className="flex-1">
+                <span className="font-semibold">{t.label}</span> <span className="text-soft">{t.minutes + (t.extra ? 2 : 0)} min{t.done ? ", done" : ""}</span>
+                {t.extra && <span className="block text-sm text-soft">A little extra: this was your weakest skill in the last check.</span>}
+              </span>
+              <button
+                aria-label={`${t.done ? "Open" : "Start"}: ${t.label}`}
+                className="font-semibold text-enamel underline"
+                onClick={() => (t.id === "vocabulary" ? (total > 0 ? go({ study: true }) : go("words")) : go(t.id))}
+              >
+                {t.done ? "Open" : "Start"}
+              </button>
+            </li>
+          ))}
+        </ul>
+      </Card>
 
       {voices.length === 0 && (
         <Card>
