@@ -11,6 +11,14 @@ export async function proxy(request: NextRequest) {
   if (settingsProblem()) {
     return request.nextUrl.pathname === "/login" ? NextResponse.next() : NextResponse.redirect(new URL("/login", request.url));
   }
+  // Supabase falls back to the Site URL when the callback address isn't on its list.
+  // The sign-in result then arrives here, so pass it on instead of dropping it.
+  const { pathname, searchParams } = request.nextUrl;
+  if (pathname === "/" && (searchParams.has("code") || searchParams.has("error"))) {
+    const url = request.nextUrl.clone();
+    url.pathname = "/auth/callback";
+    return NextResponse.redirect(url);
+  }
   let response = NextResponse.next({ request });
   const supabase = createServerClient(
     SUPABASE_URL,

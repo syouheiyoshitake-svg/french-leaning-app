@@ -81,7 +81,7 @@ export default function App() {
         aria-label="Main"
         className="safe-bottom fixed inset-x-0 bottom-0 z-20 border-t border-line bg-card pt-2 md:static md:w-44 md:shrink-0 md:border-0 md:bg-transparent md:pt-10"
       >
-        <p className="mb-6 hidden px-3 text-xl font-bold text-enamel md:block">Mot à mot</p>
+        <button onClick={() => go("today")} className="mb-6 hidden px-3 text-xl font-bold text-enamel md:block">Mot à mot</button>
         <ul className="grid grid-cols-4 px-2 md:grid-cols-1 md:gap-1 md:px-0">
           {TABS.map(([id, label]) => (
             <li key={id}>

@@ -13,6 +13,12 @@ createServer(async (req, res) => {
   res.setHeader("content-type", "application/json");
   if (req.method === "OPTIONS") return res.end();
   if (url.pathname === "/auth/v1/user") return res.end(JSON.stringify(user));
+  if (url.pathname === "/auth/v1/token") {
+    const exp = Math.floor(Date.now() / 1000) + 3600;
+    const part = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
+    const access_token = `${part({ alg: "HS256", typ: "JWT" })}.${part({ sub: user.id, exp, email: user.email })}.c2ln`;
+    return res.end(JSON.stringify({ access_token, refresh_token: "r", token_type: "bearer", expires_in: 3600, expires_at: exp, user }));
+  }
   if (url.pathname.startsWith("/auth/v1/")) return res.end("{}");
   const name = url.pathname.replace("/rest/v1/", "");
   const table = tables[name];

@@ -11,7 +11,9 @@ const ERRORS: Record<string, string> = {
 };
 
 function Login() {
-  const error = useSearchParams().get("error");
+  const params = useSearchParams();
+  const error = params.get("error");
+  const reason = params.get("reason")?.match(/^\w{1,60}$/)?.[0];
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState<string | null>(null);
 
@@ -33,9 +35,9 @@ function Login() {
   const message = problem ?? failed ?? (error ? (ERRORS[error] ?? ERRORS.auth) : null);
   return (
     <main className="mx-auto flex min-h-dvh max-w-sm flex-col justify-center gap-6 px-6">
-      <h1 className="plaque px-6 py-8 text-center text-4xl font-bold">Mot à mot</h1>
+      <h1 className="text-center text-5xl font-bold text-enamel">Mot à mot</h1>
       <p className="text-center text-soft">French vocabulary, a few minutes at a time.</p>
-      {message && <p role="alert" className="rounded-lg bg-bad-tint px-4 py-3 text-bad">{message}</p>}
+      {message && <p role="alert" className="rounded-lg bg-bad-tint px-4 py-3 text-bad">{message}{error === "auth" && reason && ` (Reason: ${reason})`}</p>}
       <button onClick={signIn} disabled={busy || problem !== null} className="rounded-lg bg-enamel py-4 text-lg font-bold text-white disabled:opacity-60">
         {busy ? "Opening Google…" : "Sign in with Google"}
       </button>

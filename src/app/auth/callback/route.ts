@@ -8,6 +8,7 @@ import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase/env";
 export async function GET(request: Request) {
   const { searchParams, origin } = new URL(request.url);
   const code = searchParams.get("code");
+  let reason = searchParams.get("error_code") ?? searchParams.get("error") ?? "no_code";
   if (code) {
     const store = await cookies();
     const supabase = createServerClient(
@@ -26,6 +27,7 @@ export async function GET(request: Request) {
       await supabase.auth.signOut();
       return NextResponse.redirect(`${origin}/login?error=forbidden`);
     }
+    reason = error.code ?? error.name;
   }
-  return NextResponse.redirect(`${origin}/login?error=auth`);
+  return NextResponse.redirect(`${origin}/login?error=auth&reason=${encodeURIComponent(reason)}`);
 }

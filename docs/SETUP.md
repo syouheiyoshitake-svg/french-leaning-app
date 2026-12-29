@@ -61,6 +61,7 @@ In **Authentication > URL Configuration**:
 | "provider is not enabled" | Turn on Google in Supabase (step 2) |
 | Google says `redirect_uri_mismatch` | Add the callback address of this project to the Google client (step 2) |
 | You land on `localhost` or another app | Set the Site URL and Redirect URLs in Supabase (step 4) |
+| "Sign-in didn't finish" with a reason | Start again from the same address you deployed to (step 4), not a preview address |
 | "isn't on the app's allowed list" | Check `ALLOWED_EMAILS`, then redeploy |
 
 Changes to environment variables take effect only after a redeploy: **Deployments > latest > Redeploy**.
