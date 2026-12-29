@@ -1,5 +1,1999 @@
 [
  {
+  "id": "articles",
+  "level": "A2",
+  "title": "du, de la, des and de",
+  "summary": "Some, any and none.",
+  "text": "Le matin, je prends *du* café avec *du* lait, mais je ne mets *pas de* sucre. Je mange *du* pain avec un peu *de* beurre. Mon mari n'aime pas *le* café : il boit *de l'*eau et il mange *des* fruits.",
+  "textEn": "In the morning, I have coffee with milk, but I don't add sugar. I eat bread with a little butter. My husband doesn't like coffee: he drinks water and eats fruit.",
+  "points": [
+   {
+    "title": "An amount you don't count",
+    "body": "du (masculine), de la (feminine), de l' (before a vowel sound), des (plural). English often says nothing here.",
+    "examples": [
+     {
+      "fr": "Je bois du thé.",
+      "en": "I drink tea."
+     },
+     {
+      "fr": "Elle a de la patience.",
+      "en": "She is patient."
+     }
+    ]
+   },
+   {
+    "title": "After a negative: de",
+    "body": "du, de la, des, un and une all become de, or d' before a vowel. The exception is ce n'est pas.",
+    "examples": [
+     {
+      "fr": "Je n'ai pas de voiture.",
+      "en": "I don't have a car."
+     },
+     {
+      "fr": "Ce n'est pas du thé.",
+      "en": "This isn't tea."
+     }
+    ]
+   },
+   {
+    "title": "In general: le, la, les",
+    "body": "After aimer, adorer, détester and préférer, or for a general idea. These stay the same after a negative.",
+    "examples": [
+     {
+      "fr": "J'aime le fromage.",
+      "en": "I like cheese."
+     },
+     {
+      "fr": "Je n'aime pas le bruit.",
+      "en": "I don't like noise."
+     }
+    ]
+   },
+   {
+    "title": "After a quantity: de",
+    "body": "beaucoup de, trop de, assez de, un peu de, un kilo de, un verre de. No article follows.",
+    "examples": [
+     {
+      "fr": "Beaucoup de gens",
+      "en": "A lot of people"
+     },
+     {
+      "fr": "Un litre d'eau",
+      "en": "A litre of water"
+     }
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "id": "art-part",
+    "label": "du, de la, des"
+   },
+   {
+    "id": "art-neg",
+    "label": "de after a negative"
+   },
+   {
+    "id": "art-gen",
+    "label": "le, la, les in general"
+   },
+   {
+    "id": "art-qty",
+    "label": "de after a quantity"
+   }
+  ],
+  "items": [
+   {
+    "id": "art-part-01",
+    "pattern": "art-part",
+    "kind": "choose",
+    "sentence": "Le matin, je bois ___ café.",
+    "answer": "du",
+    "wrong": [
+     "de la",
+     "des",
+     "un peu"
+    ],
+    "en": "In the morning, I drink coffee.",
+    "reason": "An amount you don't count, masculine: du."
+   },
+   {
+    "id": "art-part-02",
+    "pattern": "art-part",
+    "kind": "choose",
+    "sentence": "Elle mange ___ salade à midi.",
+    "answer": "de la",
+    "wrong": [
+     "du",
+     "des",
+     "de l'"
+    ],
+    "en": "She eats salad at lunch.",
+    "reason": "An amount you don't count, feminine: de la."
+   },
+   {
+    "id": "art-part-03",
+    "pattern": "art-part",
+    "kind": "choose",
+    "sentence": "Il faut boire ___ eau.",
+    "answer": "de l'",
+    "wrong": [
+     "du",
+     "de la",
+     "des"
+    ],
+    "en": "You have to drink water.",
+    "reason": "Before a vowel sound, du and de la become de l'."
+   },
+   {
+    "id": "art-part-04",
+    "pattern": "art-part",
+    "kind": "choose",
+    "sentence": "Nous achetons ___ légumes au marché.",
+    "answer": "des",
+    "wrong": [
+     "du",
+     "de la",
+     "de l'"
+    ],
+    "en": "We buy vegetables at the market.",
+    "reason": "Plural: des."
+   },
+   {
+    "id": "art-part-05",
+    "pattern": "art-part",
+    "kind": "choose",
+    "sentence": "Tu as ___ chance !",
+    "answer": "de la",
+    "wrong": [
+     "du",
+     "des",
+     "une"
+    ],
+    "en": "You're lucky!",
+    "reason": "chance is feminine and not counted: de la chance."
+   },
+   {
+    "id": "art-part-06",
+    "pattern": "art-part",
+    "kind": "type",
+    "sentence": "Je mets ___ beurre sur mon pain.",
+    "answer": "du",
+    "wrong": [
+     "de la",
+     "des",
+     "le"
+    ],
+    "en": "I put butter on my bread.",
+    "reason": "beurre is masculine: du.",
+    "hint": "article"
+   },
+   {
+    "id": "art-part-07",
+    "pattern": "art-part",
+    "kind": "type",
+    "sentence": "Il y a ___ neige dans le jardin.",
+    "answer": "de la",
+    "wrong": [
+     "du",
+     "des",
+     "la"
+    ],
+    "en": "There's snow in the garden.",
+    "reason": "neige is feminine: de la.",
+    "hint": "article"
+   },
+   {
+    "id": "art-part-08",
+    "pattern": "art-part",
+    "kind": "type",
+    "sentence": "Avez-vous ___ argent ?",
+    "answer": "de l'",
+    "wrong": [
+     "du",
+     "des",
+     "de la"
+    ],
+    "en": "Do you have any money?",
+    "reason": "argent starts with a vowel: de l'.",
+    "hint": "article"
+   },
+   {
+    "id": "art-part-09",
+    "pattern": "art-part",
+    "kind": "meaning",
+    "sentence": "Je prends du poulet.",
+    "question": "What does it mean?",
+    "answer": "I'm having some chicken.",
+    "wrong": [
+     "I like chicken in general.",
+     "I don't eat chicken.",
+     "I'm having the whole chicken."
+    ],
+    "en": "I'm having some chicken.",
+    "reason": "du means an amount of something, not all of it."
+   },
+   {
+    "id": "art-part-10",
+    "pattern": "art-part",
+    "kind": "listen",
+    "sentence": "Il achète des pommes.",
+    "question": "How many apples?",
+    "answer": "More than one",
+    "wrong": [
+     "One",
+     "None"
+    ],
+    "en": "He's buying apples.",
+    "reason": "des is plural. One apple would be \"une pomme\"."
+   },
+   {
+    "id": "art-neg-01",
+    "pattern": "art-neg",
+    "kind": "choose",
+    "sentence": "Je ne mange pas ___ viande.",
+    "answer": "de",
+    "wrong": [
+     "de la",
+     "la",
+     "du"
+    ],
+    "en": "I don't eat meat.",
+    "reason": "After a negative, de la becomes de."
+   },
+   {
+    "id": "art-neg-02",
+    "pattern": "art-neg",
+    "kind": "choose",
+    "sentence": "Il n'y a pas ___ lait dans le frigo.",
+    "answer": "de",
+    "wrong": [
+     "du",
+     "le",
+     "des"
+    ],
+    "en": "There's no milk in the fridge.",
+    "reason": "After a negative, du becomes de."
+   },
+   {
+    "id": "art-neg-03",
+    "pattern": "art-neg",
+    "kind": "choose",
+    "sentence": "Nous n'avons pas ___ enfants.",
+    "answer": "d'",
+    "wrong": [
+     "des",
+     "de",
+     "les"
+    ],
+    "en": "We don't have children.",
+    "reason": "After a negative, des becomes de, or d' before a vowel."
+   },
+   {
+    "id": "art-neg-04",
+    "pattern": "art-neg",
+    "kind": "choose",
+    "sentence": "Elle n'a pas ___ voiture.",
+    "answer": "de",
+    "wrong": [
+     "une",
+     "la",
+     "d'une"
+    ],
+    "en": "She doesn't have a car.",
+    "reason": "un and une also become de after a negative."
+   },
+   {
+    "id": "art-neg-05",
+    "pattern": "art-neg",
+    "kind": "choose",
+    "sentence": "Ce n'est pas ___ café, c'est du thé.",
+    "answer": "du",
+    "wrong": [
+     "de",
+     "le",
+     "un peu"
+    ],
+    "en": "This isn't coffee, it's tea.",
+    "reason": "After ce n'est pas, the article doesn't change."
+   },
+   {
+    "id": "art-neg-06",
+    "pattern": "art-neg",
+    "kind": "type",
+    "sentence": "Je n'ai pas ___ temps aujourd'hui.",
+    "answer": "de",
+    "wrong": [
+     "du",
+     "le",
+     "des"
+    ],
+    "en": "I don't have time today.",
+    "reason": "du temps becomes de temps after a negative.",
+    "hint": "article"
+   },
+   {
+    "id": "art-neg-07",
+    "pattern": "art-neg",
+    "kind": "type",
+    "sentence": "Il ne boit jamais ___ alcool.",
+    "answer": "d'",
+    "wrong": [
+     "de l'",
+     "l'",
+     "un"
+    ],
+    "en": "He never drinks alcohol.",
+    "reason": "jamais works like pas: de, or d' before a vowel.",
+    "hint": "article"
+   },
+   {
+    "id": "art-neg-08",
+    "pattern": "art-neg",
+    "kind": "type",
+    "sentence": "Vous n'avez plus ___ questions ?",
+    "answer": "de",
+    "wrong": [
+     "des",
+     "les",
+     "du"
+    ],
+    "en": "You don't have any more questions?",
+    "reason": "plus works like pas: des becomes de.",
+    "hint": "article"
+   },
+   {
+    "id": "art-neg-09",
+    "pattern": "art-neg",
+    "kind": "meaning",
+    "sentence": "Il n'a pas de frère.",
+    "question": "How many brothers does he have?",
+    "answer": "None",
+    "wrong": [
+     "One",
+     "Several"
+    ],
+    "en": "He doesn't have a brother.",
+    "reason": "pas de means \"not any\"."
+   },
+   {
+    "id": "art-neg-10",
+    "pattern": "art-neg",
+    "kind": "listen",
+    "sentence": "Je ne veux pas de sucre.",
+    "question": "Does the speaker want sugar?",
+    "answer": "No",
+    "wrong": [
+     "Yes, a little",
+     "Yes, a lot"
+    ],
+    "en": "I don't want any sugar.",
+    "reason": "pas de sucre means \"no sugar\"."
+   },
+   {
+    "id": "art-gen-01",
+    "pattern": "art-gen",
+    "kind": "choose",
+    "sentence": "J'aime ___ thé.",
+    "answer": "le",
+    "wrong": [
+     "du",
+     "de",
+     "un"
+    ],
+    "en": "I like tea.",
+    "reason": "aimer talks about a thing in general: le, la, les."
+   },
+   {
+    "id": "art-gen-02",
+    "pattern": "art-gen",
+    "kind": "choose",
+    "sentence": "Elle déteste ___ pluie.",
+    "answer": "la",
+    "wrong": [
+     "de la",
+     "de",
+     "une"
+    ],
+    "en": "She hates rain.",
+    "reason": "détester takes le, la, les."
+   },
+   {
+    "id": "art-gen-03",
+    "pattern": "art-gen",
+    "kind": "choose",
+    "sentence": "Mes enfants adorent ___ frites.",
+    "answer": "les",
+    "wrong": [
+     "des",
+     "de",
+     "du"
+    ],
+    "en": "My children love fries.",
+    "reason": "adorer takes le, la, les."
+   },
+   {
+    "id": "art-gen-04",
+    "pattern": "art-gen",
+    "kind": "choose",
+    "sentence": "Je n'aime pas ___ poisson.",
+    "answer": "le",
+    "wrong": [
+     "de",
+     "du",
+     "un"
+    ],
+    "en": "I don't like fish.",
+    "reason": "With aimer, the article stays the same after a negative."
+   },
+   {
+    "id": "art-gen-05",
+    "pattern": "art-gen",
+    "kind": "choose",
+    "sentence": "___ santé est importante.",
+    "answer": "La",
+    "wrong": [
+     "De la",
+     "Une",
+     "Le"
+    ],
+    "en": "Health is important.",
+    "reason": "A general idea takes le, la or les, where English has no article."
+   },
+   {
+    "id": "art-gen-06",
+    "pattern": "art-gen",
+    "kind": "type",
+    "sentence": "Il préfère ___ bière.",
+    "answer": "la",
+    "wrong": [
+     "de la",
+     "le",
+     "de"
+    ],
+    "en": "He prefers beer.",
+    "reason": "préférer takes le, la, les.",
+    "hint": "article"
+   },
+   {
+    "id": "art-gen-07",
+    "pattern": "art-gen",
+    "kind": "type",
+    "sentence": "Vous aimez ___ musique ?",
+    "answer": "la",
+    "wrong": [
+     "de la",
+     "le",
+     "de"
+    ],
+    "en": "Do you like music?",
+    "reason": "aimer + la musique, in general.",
+    "hint": "article"
+   },
+   {
+    "id": "art-gen-08",
+    "pattern": "art-gen",
+    "kind": "type",
+    "sentence": "Je n'aime pas ___ légumes.",
+    "answer": "les",
+    "wrong": [
+     "des",
+     "de",
+     "le"
+    ],
+    "en": "I don't like vegetables.",
+    "reason": "With aimer, les stays after a negative.",
+    "hint": "article"
+   },
+   {
+    "id": "art-gen-09",
+    "pattern": "art-gen",
+    "kind": "meaning",
+    "sentence": "J'aime le chocolat.",
+    "question": "What does it mean?",
+    "answer": "I like chocolate in general.",
+    "wrong": [
+     "I'd like some chocolate now.",
+     "I like this one chocolate only."
+    ],
+    "en": "I like chocolate.",
+    "reason": "le here means the whole category."
+   },
+   {
+    "id": "art-gen-10",
+    "pattern": "art-gen",
+    "kind": "listen",
+    "sentence": "Elle adore les chats.",
+    "question": "What does it mean?",
+    "answer": "She loves cats in general.",
+    "wrong": [
+     "She has several cats.",
+     "She wants some cats."
+    ],
+    "en": "She loves cats.",
+    "reason": "les after adorer means the whole category."
+   },
+   {
+    "id": "art-qty-01",
+    "pattern": "art-qty",
+    "kind": "choose",
+    "sentence": "Il a beaucoup ___ amis.",
+    "answer": "d'",
+    "wrong": [
+     "des",
+     "de",
+     "les"
+    ],
+    "en": "He has a lot of friends.",
+    "reason": "After a quantity word, use de, or d' before a vowel."
+   },
+   {
+    "id": "art-qty-02",
+    "pattern": "art-qty",
+    "kind": "choose",
+    "sentence": "Je voudrais un kilo ___ tomates.",
+    "answer": "de",
+    "wrong": [
+     "des",
+     "les",
+     "du"
+    ],
+    "en": "I'd like a kilo of tomatoes.",
+    "reason": "A quantity + de, with no article."
+   },
+   {
+    "id": "art-qty-03",
+    "pattern": "art-qty",
+    "kind": "choose",
+    "sentence": "Tu mets trop ___ sel.",
+    "answer": "de",
+    "wrong": [
+     "du",
+     "le",
+     "des"
+    ],
+    "en": "You put in too much salt.",
+    "reason": "trop de + noun."
+   },
+   {
+    "id": "art-qty-04",
+    "pattern": "art-qty",
+    "kind": "choose",
+    "sentence": "Elle boit un verre ___ vin.",
+    "answer": "de",
+    "wrong": [
+     "du",
+     "le",
+     "des"
+    ],
+    "en": "She's drinking a glass of wine.",
+    "reason": "un verre de + noun."
+   },
+   {
+    "id": "art-qty-05",
+    "pattern": "art-qty",
+    "kind": "choose",
+    "sentence": "Nous n'avons pas assez ___ chaises.",
+    "answer": "de",
+    "wrong": [
+     "des",
+     "les",
+     "du"
+    ],
+    "en": "We don't have enough chairs.",
+    "reason": "assez de + noun."
+   },
+   {
+    "id": "art-qty-06",
+    "pattern": "art-qty",
+    "kind": "type",
+    "sentence": "Il reste un peu ___ pain.",
+    "answer": "de",
+    "wrong": [
+     "du",
+     "le",
+     "des"
+    ],
+    "en": "There's a little bread left.",
+    "reason": "un peu de + noun.",
+    "hint": "article"
+   },
+   {
+    "id": "art-qty-07",
+    "pattern": "art-qty",
+    "kind": "type",
+    "sentence": "J'ai acheté une bouteille ___ eau.",
+    "answer": "d'",
+    "wrong": [
+     "de l'",
+     "l'",
+     "du"
+    ],
+    "en": "I bought a bottle of water.",
+    "reason": "une bouteille de, or d' before a vowel.",
+    "hint": "article"
+   },
+   {
+    "id": "art-qty-08",
+    "pattern": "art-qty",
+    "kind": "type",
+    "sentence": "Combien ___ frères as-tu ?",
+    "answer": "de",
+    "wrong": [
+     "des",
+     "les",
+     "du"
+    ],
+    "en": "How many brothers do you have?",
+    "reason": "combien de + noun.",
+    "hint": "article"
+   },
+   {
+    "id": "art-qty-09",
+    "pattern": "art-qty",
+    "kind": "meaning",
+    "sentence": "Il y a peu de clients.",
+    "question": "What does it mean?",
+    "answer": "There aren't many customers.",
+    "wrong": [
+     "There are many customers.",
+     "There are no customers.",
+     "There are a few more customers."
+    ],
+    "en": "There are few customers.",
+    "reason": "peu de means \"not many\". \"A few\" is quelques."
+   },
+   {
+    "id": "art-qty-10",
+    "pattern": "art-qty",
+    "kind": "listen",
+    "sentence": "J'ai trop de travail.",
+    "question": "What does it mean?",
+    "answer": "I have too much work.",
+    "wrong": [
+     "I have enough work.",
+     "I have no work.",
+     "I have a little work."
+    ],
+    "en": "I have too much work.",
+    "reason": "trop de means \"too much\"."
+   }
+  ]
+ },
+ {
+  "id": "negation",
+  "level": "A2",
+  "title": "Beyond ne … pas",
+  "summary": "Never, nothing, nobody, no longer.",
+  "text": "Mon voisin est un mystère. Il *ne* sort *jamais* le soir et il *ne* parle à *personne*. *Rien ne* l'intéresse. Avant, il avait un chien, mais il *n'*en a *plus*. Je *ne* sais *que* son prénom.",
+  "textEn": "My neighbour is a mystery. He never goes out in the evening and he doesn't talk to anybody. Nothing interests him. He used to have a dog, but he doesn't have one any more. I only know his first name.",
+  "points": [
+   {
+    "title": "Swap pas for another word",
+    "body": "ne … jamais (never), ne … rien (nothing), ne … personne (nobody), ne … plus (not any more). Don't add pas as well.",
+    "examples": [
+     {
+      "fr": "Il ne dit rien.",
+      "en": "He says nothing."
+     },
+     {
+      "fr": "Je ne fume plus.",
+      "en": "I don't smoke any more."
+     }
+    ]
+   },
+   {
+    "title": "Where the words go",
+    "body": "In the passé composé, jamais, rien and plus go before the participle, but personne goes after it. Before an infinitive, ne pas stays together.",
+    "examples": [
+     {
+      "fr": "Je n'ai rien vu.",
+      "en": "I saw nothing."
+     },
+     {
+      "fr": "Je n'ai vu personne.",
+      "en": "I saw nobody."
+     },
+     {
+      "fr": "Ne pas fumer",
+      "en": "No smoking"
+     }
+    ]
+   },
+   {
+    "title": "Personne and Rien as the subject",
+    "body": "They come first, ne stays, and the verb is singular.",
+    "examples": [
+     {
+      "fr": "Personne ne sait.",
+      "en": "Nobody knows."
+     },
+     {
+      "fr": "Rien ne marche.",
+      "en": "Nothing works."
+     }
+    ]
+   },
+   {
+    "title": "Other useful ones",
+    "body": "ne … pas encore (not yet), ne … que (only), ne … ni … ni (neither, nor), ne … aucun or aucune (not any at all).",
+    "examples": [
+     {
+      "fr": "Je n'ai que dix euros.",
+      "en": "I only have ten euros."
+     },
+     {
+      "fr": "Je n'ai aucune idée.",
+      "en": "I have no idea."
+     }
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "id": "neg-words",
+    "label": "jamais, rien, personne, plus"
+   },
+   {
+    "id": "neg-place",
+    "label": "Where the words go"
+   },
+   {
+    "id": "neg-subject",
+    "label": "Personne ne, Rien ne"
+   },
+   {
+    "id": "neg-others",
+    "label": "que, ni, aucun, pas encore"
+   }
+  ],
+  "items": [
+   {
+    "id": "neg-words-01",
+    "pattern": "neg-words",
+    "kind": "choose",
+    "sentence": "Je n'ai plus faim, je ne veux ___.",
+    "answer": "rien",
+    "wrong": [
+     "personne",
+     "jamais",
+     "aucun"
+    ],
+    "en": "I'm not hungry any more, I don't want anything.",
+    "reason": "ne … rien means nothing."
+   },
+   {
+    "id": "neg-words-02",
+    "pattern": "neg-words",
+    "kind": "choose",
+    "sentence": "Il habite seul et il ne voit ___ le dimanche.",
+    "answer": "personne",
+    "wrong": [
+     "rien",
+     "aucun",
+     "quelqu'un"
+    ],
+    "en": "He lives alone and sees nobody on Sundays.",
+    "reason": "ne … personne means nobody."
+   },
+   {
+    "id": "neg-words-03",
+    "pattern": "neg-words",
+    "kind": "choose",
+    "sentence": "Elle est végétarienne : elle ne mange ___ de viande.",
+    "answer": "jamais",
+    "wrong": [
+     "rien",
+     "personne",
+     "aucun"
+    ],
+    "en": "She's a vegetarian: she never eats meat.",
+    "reason": "ne … jamais means never."
+   },
+   {
+    "id": "neg-words-04",
+    "pattern": "neg-words",
+    "kind": "choose",
+    "sentence": "J'ai arrêté. Je ne fume ___.",
+    "answer": "plus",
+    "wrong": [
+     "rien",
+     "personne",
+     "pas encore"
+    ],
+    "en": "I quit. I don't smoke any more.",
+    "reason": "ne … plus means not any more."
+   },
+   {
+    "id": "neg-words-05",
+    "pattern": "neg-words",
+    "kind": "choose",
+    "sentence": "Il fait noir, on ne voit ___.",
+    "answer": "rien",
+    "wrong": [
+     "pas rien",
+     "aucun",
+     "quelque chose"
+    ],
+    "en": "It's dark, we can't see anything.",
+    "reason": "ne … rien means nothing."
+   },
+   {
+    "id": "neg-words-06",
+    "pattern": "neg-words",
+    "kind": "type",
+    "sentence": "Ils ont vendu leur voiture : ils n'ont ___ de voiture.",
+    "answer": "plus",
+    "wrong": [
+     "rien",
+     "personne",
+     "encore"
+    ],
+    "en": "They sold their car: they don't have a car any more.",
+    "reason": "They had one before: ne … plus.",
+    "hint": "not any more"
+   },
+   {
+    "id": "neg-words-07",
+    "pattern": "neg-words",
+    "kind": "type",
+    "sentence": "Je ne connais ___ dans cette ville.",
+    "answer": "personne",
+    "wrong": [
+     "rien",
+     "jamais",
+     "quelqu'un"
+    ],
+    "en": "I don't know anybody in this city.",
+    "reason": "ne … personne means nobody.",
+    "hint": "nobody"
+   },
+   {
+    "id": "neg-words-08",
+    "pattern": "neg-words",
+    "kind": "type",
+    "sentence": "Mon frère ne prend ___ l'avion : il a peur.",
+    "answer": "jamais",
+    "wrong": [
+     "rien",
+     "personne",
+     "toujours"
+    ],
+    "en": "My brother never flies: he's afraid.",
+    "reason": "ne … jamais means never.",
+    "hint": "never"
+   },
+   {
+    "id": "neg-words-09",
+    "pattern": "neg-words",
+    "kind": "meaning",
+    "sentence": "Il ne travaille plus ici.",
+    "question": "What does it mean?",
+    "answer": "He used to work here.",
+    "wrong": [
+     "He has never worked here.",
+     "He works here more now.",
+     "He will work here soon."
+    ],
+    "en": "He doesn't work here any more.",
+    "reason": "ne … plus means that it was true before."
+   },
+   {
+    "id": "neg-words-10",
+    "pattern": "neg-words",
+    "kind": "listen",
+    "sentence": "Je ne dis rien.",
+    "question": "What does it mean?",
+    "answer": "I'm not saying anything.",
+    "wrong": [
+     "I'm not talking to anyone.",
+     "I never say it.",
+     "I'm not saying it any more."
+    ],
+    "en": "I'm not saying anything.",
+    "reason": "ne … rien means nothing."
+   },
+   {
+    "id": "neg-place-01",
+    "pattern": "neg-place",
+    "kind": "choose",
+    "sentence": "Nous ___ mangé au restaurant.",
+    "answer": "n'avons jamais",
+    "wrong": [
+     "avons ne jamais",
+     "n'avons mangé jamais",
+     "jamais avons"
+    ],
+    "en": "We've never eaten at a restaurant.",
+    "reason": "jamais goes after the auxiliary, like pas."
+   },
+   {
+    "id": "neg-place-02",
+    "pattern": "neg-place",
+    "kind": "choose",
+    "sentence": "Hier, je n'ai ___.",
+    "answer": "vu personne",
+    "wrong": [
+     "personne vu",
+     "pas vu personne",
+     "vu pas personne"
+    ],
+    "en": "I didn't see anybody yesterday.",
+    "reason": "personne goes after the participle."
+   },
+   {
+    "id": "neg-place-03",
+    "pattern": "neg-place",
+    "kind": "choose",
+    "sentence": "Elle n'a ___.",
+    "answer": "rien dit",
+    "wrong": [
+     "dit rien",
+     "pas dit rien",
+     "dit pas rien"
+    ],
+    "en": "She didn't say anything.",
+    "reason": "rien goes before the participle, unlike personne."
+   },
+   {
+    "id": "neg-place-04",
+    "pattern": "neg-place",
+    "kind": "choose",
+    "sentence": "Je préfère ___ sortir ce soir.",
+    "answer": "ne pas",
+    "wrong": [
+     "pas ne",
+     "ne",
+     "non"
+    ],
+    "en": "I'd rather not go out tonight.",
+    "reason": "Before an infinitive, ne pas stays together."
+   },
+   {
+    "id": "neg-place-05",
+    "pattern": "neg-place",
+    "kind": "choose",
+    "sentence": "Ne ___ inquiet !",
+    "answer": "sois pas",
+    "wrong": [
+     "pas sois",
+     "es pas",
+     "sois ne pas"
+    ],
+    "en": "Don't be worried!",
+    "reason": "In a command, ne … pas goes around the verb."
+   },
+   {
+    "id": "neg-place-06",
+    "pattern": "neg-place",
+    "kind": "type",
+    "sentence": "Je n'ai ___ mangé depuis hier.",
+    "answer": "rien",
+    "wrong": [
+     "personne",
+     "quelque chose",
+     "aucun"
+    ],
+    "en": "I haven't eaten anything since yesterday.",
+    "reason": "rien goes before the participle.",
+    "hint": "nothing"
+   },
+   {
+    "id": "neg-place-07",
+    "pattern": "neg-place",
+    "kind": "type",
+    "sentence": "Il m'a dit de ne ___ attendre.",
+    "answer": "pas",
+    "wrong": [
+     "rien pas",
+     "non",
+     "point pas"
+    ],
+    "en": "He told me not to wait.",
+    "reason": "ne pas + infinitive.",
+    "hint": "not"
+   },
+   {
+    "id": "neg-place-08",
+    "pattern": "neg-place",
+    "kind": "type",
+    "sentence": "Nous n'avons rencontré ___.",
+    "answer": "personne",
+    "wrong": [
+     "rien",
+     "jamais",
+     "quelqu'un"
+    ],
+    "en": "We didn't meet anybody.",
+    "reason": "personne goes after the participle.",
+    "hint": "nobody"
+   },
+   {
+    "id": "neg-place-09",
+    "pattern": "neg-place",
+    "kind": "meaning",
+    "sentence": "Il a décidé de ne pas venir.",
+    "question": "What will he do?",
+    "answer": "Stay away",
+    "wrong": [
+     "Come",
+     "Decide later"
+    ],
+    "en": "He decided not to come.",
+    "reason": "ne pas goes before the infinitive venir."
+   },
+   {
+    "id": "neg-place-10",
+    "pattern": "neg-place",
+    "kind": "listen",
+    "sentence": "On n'a rien acheté.",
+    "question": "What did they buy?",
+    "answer": "Nothing",
+    "wrong": [
+     "Something small",
+     "Everything"
+    ],
+    "en": "We didn't buy anything.",
+    "reason": "n'a rien + participle: nothing."
+   },
+   {
+    "id": "neg-subject-01",
+    "pattern": "neg-subject",
+    "kind": "choose",
+    "sentence": "___ n'est venu à la réunion.",
+    "answer": "Personne",
+    "wrong": [
+     "Rien",
+     "Quelqu'un",
+     "Jamais"
+    ],
+    "en": "Nobody came to the meeting.",
+    "reason": "Personne can be the subject. ne stays, but pas is not used."
+   },
+   {
+    "id": "neg-subject-02",
+    "pattern": "neg-subject",
+    "kind": "choose",
+    "sentence": "___ n'est facile dans ce métier.",
+    "answer": "Rien",
+    "wrong": [
+     "Personne",
+     "Jamais",
+     "Quelque chose"
+    ],
+    "en": "Nothing is easy in this job.",
+    "reason": "Rien can be the subject."
+   },
+   {
+    "id": "neg-subject-03",
+    "pattern": "neg-subject",
+    "kind": "choose",
+    "sentence": "Personne ___ la réponse.",
+    "answer": "ne connaît",
+    "wrong": [
+     "ne connaît pas",
+     "connaît pas",
+     "connaissent"
+    ],
+    "en": "Nobody knows the answer.",
+    "reason": "Don't add pas: personne is already negative."
+   },
+   {
+    "id": "neg-subject-04",
+    "pattern": "neg-subject",
+    "kind": "choose",
+    "sentence": "Rien ___ dans ce magasin.",
+    "answer": "ne me plaît",
+    "wrong": [
+     "ne me plaît pas",
+     "me ne plaît",
+     "me plaît pas"
+    ],
+    "en": "I don't like anything in this store.",
+    "reason": "Rien ne + verb, with no pas."
+   },
+   {
+    "id": "neg-subject-05",
+    "pattern": "neg-subject",
+    "kind": "choose",
+    "sentence": "Personne ___ au téléphone.",
+    "answer": "ne répond",
+    "wrong": [
+     "ne répondent",
+     "ne répond pas",
+     "répond ne"
+    ],
+    "en": "Nobody is answering the phone.",
+    "reason": "personne takes a singular verb."
+   },
+   {
+    "id": "neg-subject-06",
+    "pattern": "neg-subject",
+    "kind": "type",
+    "sentence": "___ ne parle japonais ici.",
+    "answer": "personne",
+    "wrong": [
+     "rien",
+     "jamais",
+     "quelqu'un"
+    ],
+    "en": "Nobody speaks Japanese here.",
+    "reason": "Personne ne + verb.",
+    "hint": "nobody"
+   },
+   {
+    "id": "neg-subject-07",
+    "pattern": "neg-subject",
+    "kind": "type",
+    "sentence": "___ ne marche dans cette maison !",
+    "answer": "rien",
+    "wrong": [
+     "personne",
+     "jamais",
+     "quelque chose"
+    ],
+    "en": "Nothing works in this house!",
+    "reason": "Rien ne + verb. With things, marcher means \"to work\".",
+    "hint": "nothing"
+   },
+   {
+    "id": "neg-subject-08",
+    "pattern": "neg-subject",
+    "kind": "type",
+    "sentence": "Personne ___ veut partir.",
+    "answer": "ne",
+    "wrong": [
+     "pas",
+     "n'",
+     "se"
+    ],
+    "en": "Nobody wants to leave.",
+    "reason": "ne is still needed after Personne.",
+    "hint": "one word"
+   },
+   {
+    "id": "neg-subject-09",
+    "pattern": "neg-subject",
+    "kind": "meaning",
+    "sentence": "Rien n'a changé.",
+    "question": "What does it mean?",
+    "answer": "Everything is the same.",
+    "wrong": [
+     "Nobody has changed.",
+     "Something has changed.",
+     "Everything has changed."
+    ],
+    "en": "Nothing has changed.",
+    "reason": "Rien ne means \"nothing\"."
+   },
+   {
+    "id": "neg-subject-10",
+    "pattern": "neg-subject",
+    "kind": "listen",
+    "sentence": "Personne n'a téléphoné.",
+    "question": "How many people called?",
+    "answer": "None",
+    "wrong": [
+     "One",
+     "Several"
+    ],
+    "en": "Nobody called.",
+    "reason": "Personne ne means \"nobody\"."
+   },
+   {
+    "id": "neg-others-01",
+    "pattern": "neg-others",
+    "kind": "choose",
+    "sentence": "Je n'ai ___ dix euros sur moi.",
+    "answer": "que",
+    "wrong": [
+     "pas",
+     "plus de",
+     "rien"
+    ],
+    "en": "I only have ten euros on me.",
+    "reason": "ne … que means only."
+   },
+   {
+    "id": "neg-others-02",
+    "pattern": "neg-others",
+    "kind": "choose",
+    "sentence": "Il n'est ___ arrivé, attendons un peu.",
+    "answer": "pas encore",
+    "wrong": [
+     "encore pas",
+     "plus encore",
+     "jamais encore pas"
+    ],
+    "en": "He hasn't arrived yet, let's wait a bit.",
+    "reason": "ne … pas encore means not yet."
+   },
+   {
+    "id": "neg-others-03",
+    "pattern": "neg-others",
+    "kind": "choose",
+    "sentence": "Elle ne boit ___ café ni thé.",
+    "answer": "ni",
+    "wrong": [
+     "pas",
+     "ou",
+     "et"
+    ],
+    "en": "She drinks neither coffee nor tea.",
+    "reason": "ne … ni … ni means neither … nor."
+   },
+   {
+    "id": "neg-others-04",
+    "pattern": "neg-others",
+    "kind": "choose",
+    "sentence": "Nous n'avons ___ problème.",
+    "answer": "aucun",
+    "wrong": [
+     "aucune",
+     "rien",
+     "personne"
+    ],
+    "en": "We don't have any problems at all.",
+    "reason": "aucun + masculine noun, in the singular."
+   },
+   {
+    "id": "neg-others-05",
+    "pattern": "neg-others",
+    "kind": "choose",
+    "sentence": "Je n'ai ___ idée.",
+    "answer": "aucune",
+    "wrong": [
+     "aucun",
+     "rien",
+     "pas"
+    ],
+    "en": "I have no idea.",
+    "reason": "idée is feminine: aucune."
+   },
+   {
+    "id": "neg-others-06",
+    "pattern": "neg-others",
+    "kind": "type",
+    "sentence": "Ce film ne dure ___ une heure.",
+    "answer": "qu'",
+    "wrong": [
+     "pas",
+     "plus",
+     "rien"
+    ],
+    "en": "This film lasts only an hour.",
+    "reason": "ne … que means only, and que becomes qu' before a vowel.",
+    "hint": "only"
+   },
+   {
+    "id": "neg-others-07",
+    "pattern": "neg-others",
+    "kind": "type",
+    "sentence": "Je ne suis pas ___ prêt.",
+    "answer": "encore",
+    "wrong": [
+     "plus",
+     "jamais",
+     "déjà"
+    ],
+    "en": "I'm not ready yet.",
+    "reason": "pas encore means not yet.",
+    "hint": "yet"
+   },
+   {
+    "id": "neg-others-08",
+    "pattern": "neg-others",
+    "kind": "type",
+    "sentence": "Il n'a ___ frère ni sœur.",
+    "answer": "ni",
+    "wrong": [
+     "pas",
+     "ou",
+     "et"
+    ],
+    "en": "He has neither a brother nor a sister.",
+    "reason": "ne … ni … ni.",
+    "hint": "neither"
+   },
+   {
+    "id": "neg-others-09",
+    "pattern": "neg-others",
+    "kind": "meaning",
+    "sentence": "Il ne mange que des légumes.",
+    "question": "What does he eat?",
+    "answer": "Only vegetables",
+    "wrong": [
+     "Everything but vegetables",
+     "Nothing at all"
+    ],
+    "en": "He eats only vegetables.",
+    "reason": "ne … que means only. It isn't a real negative."
+   },
+   {
+    "id": "neg-others-10",
+    "pattern": "neg-others",
+    "kind": "listen",
+    "sentence": "Je n'ai pas encore mangé.",
+    "question": "What does it mean?",
+    "answer": "I haven't eaten yet.",
+    "wrong": [
+     "I've already eaten.",
+     "I don't eat any more.",
+     "I'm eating again."
+    ],
+    "en": "I haven't eaten yet.",
+    "reason": "pas encore means \"not yet\"."
+   }
+  ]
+ },
+ {
+  "id": "reflexive",
+  "level": "A2",
+  "title": "Reflexive verbs",
+  "summary": "se lever, se coucher and others.",
+  "text": "Le week-end, nous *nous levons* tard. Mon fils *s'habille* tout seul, mais ma fille ne veut pas *se laver*. « Dépêche-*toi* ! » Après le petit déjeuner, on *se promène* au parc et les enfants *s'amusent* bien.",
+  "textEn": "On weekends we get up late. My son gets dressed by himself, but my daughter doesn't want to get washed. \"Hurry up!\" After breakfast, we go for a walk in the park and the children have a lot of fun.",
+  "points": [
+   {
+    "title": "The pronoun matches the subject",
+    "body": "je me, tu te, il / elle / on se, nous nous, vous vous, ils / elles se. me, te and se become m', t' and s' before a vowel sound.",
+    "examples": [
+     {
+      "fr": "Je me lève.",
+      "en": "I get up."
+     },
+     {
+      "fr": "Elle s'appelle Anne.",
+      "en": "Her name is Anne."
+     }
+    ]
+   },
+   {
+    "title": "Negatives and commands",
+    "body": "ne + pronoun + verb + pas. In a positive command, the pronoun goes after the verb, and te becomes toi.",
+    "examples": [
+     {
+      "fr": "Je ne me sens pas bien.",
+      "en": "I don't feel well."
+     },
+     {
+      "fr": "Lève-toi !",
+      "en": "Get up!"
+     },
+     {
+      "fr": "Ne t'inquiète pas !",
+      "en": "Don't worry!"
+     }
+    ]
+   },
+   {
+    "title": "Before an infinitive",
+    "body": "The pronoun still matches the person.",
+    "examples": [
+     {
+      "fr": "Je vais me coucher.",
+      "en": "I'm going to bed."
+     },
+     {
+      "fr": "Tu dois te reposer.",
+      "en": "You have to rest."
+     }
+    ]
+   },
+   {
+    "title": "With and without se",
+    "body": "Without se, the action is done to someone else. With a plural, se can mean \"each other\". Some verbs change meaning: s'ennuyer, se demander, se tromper.",
+    "examples": [
+     {
+      "fr": "Elle réveille son fils.",
+      "en": "She wakes her son up."
+     },
+     {
+      "fr": "Ils se téléphonent.",
+      "en": "They call each other."
+     }
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "id": "ref-form",
+    "label": "The right pronoun"
+   },
+   {
+    "id": "ref-neg",
+    "label": "Negatives and commands"
+   },
+   {
+    "id": "ref-inf",
+    "label": "Before an infinitive"
+   },
+   {
+    "id": "ref-meaning",
+    "label": "With or without se"
+   }
+  ],
+  "items": [
+   {
+    "id": "ref-form-01",
+    "pattern": "ref-form",
+    "kind": "choose",
+    "sentence": "Je ___ à sept heures.",
+    "answer": "me lève",
+    "wrong": [
+     "se lève",
+     "lève me",
+     "me lever"
+    ],
+    "en": "I get up at seven.",
+    "reason": "je takes me, and it goes before the verb."
+   },
+   {
+    "id": "ref-form-02",
+    "pattern": "ref-form",
+    "kind": "choose",
+    "sentence": "Comment tu ___ ?",
+    "answer": "t'appelles",
+    "wrong": [
+     "te appelles",
+     "s'appelle",
+     "appelles-toi"
+    ],
+    "en": "What's your name?",
+    "reason": "te becomes t' before a vowel."
+   },
+   {
+    "id": "ref-form-03",
+    "pattern": "ref-form",
+    "kind": "choose",
+    "sentence": "Ils ___ tôt le dimanche.",
+    "answer": "se couchent",
+    "wrong": [
+     "couchent se",
+     "leur couchent",
+     "se couche"
+    ],
+    "en": "They go to bed early on Sundays.",
+    "reason": "ils takes se, and the verb is plural."
+   },
+   {
+    "id": "ref-form-04",
+    "pattern": "ref-form",
+    "kind": "choose",
+    "sentence": "Vous ___ souvent ici ?",
+    "answer": "vous promenez",
+    "wrong": [
+     "se promenez",
+     "vous promène",
+     "promenez"
+    ],
+    "en": "Do you often go for walks here?",
+    "reason": "vous takes vous: vous vous promenez."
+   },
+   {
+    "id": "ref-form-05",
+    "pattern": "ref-form",
+    "kind": "choose",
+    "sentence": "On ___ devant la gare ?",
+    "answer": "se retrouve",
+    "wrong": [
+     "nous retrouvons",
+     "se retrouvons",
+     "te retrouve"
+    ],
+    "en": "Shall we meet outside the station?",
+    "reason": "on takes se, even when it means \"we\"."
+   },
+   {
+    "id": "ref-form-06",
+    "pattern": "ref-form",
+    "kind": "type",
+    "sentence": "Nous ___ levons tard le samedi.",
+    "answer": "nous",
+    "wrong": [
+     "se",
+     "vous",
+     "me"
+    ],
+    "en": "We get up late on Saturdays.",
+    "reason": "nous takes nous: nous nous levons.",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-form-07",
+    "pattern": "ref-form",
+    "kind": "type",
+    "sentence": "Elle ___ habille vite.",
+    "answer": "s'",
+    "wrong": [
+     "se",
+     "l'",
+     "lui"
+    ],
+    "en": "She gets dressed quickly.",
+    "reason": "se becomes s' before a vowel sound, and the h is silent.",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-form-08",
+    "pattern": "ref-form",
+    "kind": "type",
+    "sentence": "Tu ___ reposes un peu ?",
+    "answer": "te",
+    "wrong": [
+     "se",
+     "me",
+     "toi"
+    ],
+    "en": "Are you having a little rest?",
+    "reason": "tu takes te.",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-form-09",
+    "pattern": "ref-form",
+    "kind": "meaning",
+    "sentence": "Il se lave.",
+    "question": "Who gets washed?",
+    "answer": "He does",
+    "wrong": [
+     "Someone else",
+     "A child"
+    ],
+    "en": "He's washing (himself).",
+    "reason": "se points back to the subject."
+   },
+   {
+    "id": "ref-form-10",
+    "pattern": "ref-form",
+    "kind": "listen",
+    "sentence": "Je m'appelle Hugo.",
+    "question": "What does it mean?",
+    "answer": "My name is Hugo.",
+    "wrong": [
+     "I'm calling Hugo.",
+     "Hugo is calling me.",
+     "I know Hugo."
+    ],
+    "en": "My name is Hugo.",
+    "reason": "s'appeler means \"to be called\"."
+   },
+   {
+    "id": "ref-neg-01",
+    "pattern": "ref-neg",
+    "kind": "choose",
+    "sentence": "Je ne ___ pas bien.",
+    "answer": "me sens",
+    "wrong": [
+     "sens me",
+     "se sens",
+     "me sentir"
+    ],
+    "en": "I don't feel well.",
+    "reason": "ne + pronoun + verb + pas."
+   },
+   {
+    "id": "ref-neg-02",
+    "pattern": "ref-neg",
+    "kind": "choose",
+    "sentence": "Il ___ jamais le week-end.",
+    "answer": "ne se rase",
+    "wrong": [
+     "se ne rase",
+     "ne rase se",
+     "se rase ne"
+    ],
+    "en": "He never shaves on weekends.",
+    "reason": "ne comes first, then the pronoun."
+   },
+   {
+    "id": "ref-neg-03",
+    "pattern": "ref-neg",
+    "kind": "choose",
+    "sentence": "Dépêche-___, on est en retard !",
+    "answer": "toi",
+    "wrong": [
+     "te",
+     "tu",
+     "se"
+    ],
+    "en": "Hurry up, we're late!",
+    "reason": "In a positive command, te becomes toi and goes after."
+   },
+   {
+    "id": "ref-neg-04",
+    "pattern": "ref-neg",
+    "kind": "choose",
+    "sentence": "Ne ___ pas !",
+    "answer": "t'inquiète",
+    "wrong": [
+     "inquiète-toi",
+     "te inquiète",
+     "s'inquiète"
+    ],
+    "en": "Don't worry!",
+    "reason": "In a negative command, the pronoun goes back before the verb."
+   },
+   {
+    "id": "ref-neg-05",
+    "pattern": "ref-neg",
+    "kind": "choose",
+    "sentence": "___-vous, s'il vous plaît.",
+    "answer": "Asseyez",
+    "wrong": [
+     "Asseoir",
+     "Assis",
+     "Vous asseyez"
+    ],
+    "en": "Sit down, please.",
+    "reason": "Positive command with vous: verb + -vous."
+   },
+   {
+    "id": "ref-neg-06",
+    "pattern": "ref-neg",
+    "kind": "type",
+    "sentence": "Nous ne ___ disputons jamais.",
+    "answer": "nous",
+    "wrong": [
+     "se",
+     "vous",
+     "les"
+    ],
+    "en": "We never argue.",
+    "reason": "nous takes nous, between ne and the verb.",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-neg-07",
+    "pattern": "ref-neg",
+    "kind": "type",
+    "sentence": "Lève-___ ! Il est midi.",
+    "answer": "toi",
+    "wrong": [
+     "te",
+     "tu",
+     "se"
+    ],
+    "en": "Get up! It's noon.",
+    "reason": "After a positive command: toi.",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-neg-08",
+    "pattern": "ref-neg",
+    "kind": "type",
+    "sentence": "Ne ___ couchez pas trop tard.",
+    "answer": "vous",
+    "wrong": [
+     "se",
+     "te",
+     "nous"
+    ],
+    "en": "Don't go to bed too late.",
+    "reason": "vous takes vous, before the verb in a negative command.",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-neg-09",
+    "pattern": "ref-neg",
+    "kind": "meaning",
+    "sentence": "Ne te fâche pas !",
+    "question": "What does it mean?",
+    "answer": "Don't get angry!",
+    "wrong": [
+     "Get angry!",
+     "He isn't angry.",
+     "Aren't you angry?"
+    ],
+    "en": "Don't get angry!",
+    "reason": "ne + te + verb + pas is a negative command."
+   },
+   {
+    "id": "ref-neg-10",
+    "pattern": "ref-neg",
+    "kind": "listen",
+    "sentence": "Elle ne se maquille pas.",
+    "question": "Does she wear make-up?",
+    "answer": "No",
+    "wrong": [
+     "Yes",
+     "Yes, sometimes"
+    ],
+    "en": "She doesn't wear make-up.",
+    "reason": "ne … pas goes around se maquille."
+   },
+   {
+    "id": "ref-inf-01",
+    "pattern": "ref-inf",
+    "kind": "choose",
+    "sentence": "Je vais ___ dans cinq minutes.",
+    "answer": "me coucher",
+    "wrong": [
+     "se coucher",
+     "coucher me",
+     "me couche"
+    ],
+    "en": "I'm going to go to bed in five minutes.",
+    "reason": "The pronoun matches je, even before an infinitive."
+   },
+   {
+    "id": "ref-inf-02",
+    "pattern": "ref-inf",
+    "kind": "choose",
+    "sentence": "Nous voulons ___ à la campagne.",
+    "answer": "nous installer",
+    "wrong": [
+     "s'installer",
+     "installer nous",
+     "nous installons"
+    ],
+    "en": "We want to settle in the countryside.",
+    "reason": "The pronoun matches nous."
+   },
+   {
+    "id": "ref-inf-03",
+    "pattern": "ref-inf",
+    "kind": "choose",
+    "sentence": "Tu peux ___ ici.",
+    "answer": "t'asseoir",
+    "wrong": [
+     "s'asseoir",
+     "te assis",
+     "toi asseoir"
+    ],
+    "en": "You can sit here.",
+    "reason": "The pronoun matches tu: te → t'."
+   },
+   {
+    "id": "ref-inf-04",
+    "pattern": "ref-inf",
+    "kind": "choose",
+    "sentence": "Vous devez ___ avant lundi.",
+    "answer": "vous inscrire",
+    "wrong": [
+     "s'inscrire",
+     "vous inscrivez",
+     "inscrire vous"
+    ],
+    "en": "You must register before Monday.",
+    "reason": "The pronoun matches vous."
+   },
+   {
+    "id": "ref-inf-05",
+    "pattern": "ref-inf",
+    "kind": "choose",
+    "sentence": "Elle vient de ___.",
+    "answer": "se réveiller",
+    "wrong": [
+     "se réveille",
+     "réveiller se",
+     "soi réveiller"
+    ],
+    "en": "She has just woken up.",
+    "reason": "venir de + infinitive, with se before it."
+   },
+   {
+    "id": "ref-inf-06",
+    "pattern": "ref-inf",
+    "kind": "type",
+    "sentence": "J'ai besoin de ___ reposer.",
+    "answer": "me",
+    "wrong": [
+     "se",
+     "moi",
+     "te"
+    ],
+    "en": "I need to rest.",
+    "reason": "The pronoun matches je.",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-inf-07",
+    "pattern": "ref-inf",
+    "kind": "type",
+    "sentence": "On va ___ promener ?",
+    "answer": "se",
+    "wrong": [
+     "nous",
+     "te",
+     "s'"
+    ],
+    "en": "Shall we go for a walk?",
+    "reason": "on takes se.",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-inf-08",
+    "pattern": "ref-inf",
+    "kind": "type",
+    "sentence": "Tu ne dois pas ___ inquiéter.",
+    "answer": "t'",
+    "wrong": [
+     "te",
+     "s'",
+     "toi"
+    ],
+    "en": "You mustn't worry.",
+    "reason": "te becomes t' before a vowel.",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-inf-09",
+    "pattern": "ref-inf",
+    "kind": "meaning",
+    "sentence": "Je n'arrive pas à m'endormir.",
+    "question": "What's the problem?",
+    "answer": "The speaker can't fall asleep",
+    "wrong": [
+     "The speaker can't wake up",
+     "The speaker is late",
+     "Someone is snoring"
+    ],
+    "en": "I can't fall asleep.",
+    "reason": "s'endormir means \"to fall asleep\"."
+   },
+   {
+    "id": "ref-inf-10",
+    "pattern": "ref-inf",
+    "kind": "listen",
+    "sentence": "Ils vont se marier.",
+    "question": "When is the wedding?",
+    "answer": "In the future",
+    "wrong": [
+     "In the past",
+     "Today, it has just finished"
+    ],
+    "en": "They're going to get married.",
+    "reason": "aller + infinitive is the future."
+   },
+   {
+    "id": "ref-meaning-01",
+    "pattern": "ref-meaning",
+    "kind": "choose",
+    "sentence": "Elle ___ sa fille à sept heures.",
+    "answer": "réveille",
+    "wrong": [
+     "se réveille",
+     "s'réveille",
+     "se réveiller"
+    ],
+    "en": "She wakes her daughter up at seven.",
+    "reason": "She does it to someone else, so there's no se."
+   },
+   {
+    "id": "ref-meaning-02",
+    "pattern": "ref-meaning",
+    "kind": "choose",
+    "sentence": "Le soir, je ___ dans le parc.",
+    "answer": "me promène",
+    "wrong": [
+     "promène",
+     "promener",
+     "me promener"
+    ],
+    "en": "In the evening, I go for a walk in the park.",
+    "reason": "For yourself: se promener. promener needs an object, such as le chien."
+   },
+   {
+    "id": "ref-meaning-03",
+    "pattern": "ref-meaning",
+    "kind": "choose",
+    "sentence": "Il ___ son chien deux fois par jour.",
+    "answer": "promène",
+    "wrong": [
+     "se promène",
+     "s'promène",
+     "promener"
+    ],
+    "en": "He walks his dog twice a day.",
+    "reason": "There's an object (son chien), so there's no se."
+   },
+   {
+    "id": "ref-meaning-04",
+    "pattern": "ref-meaning",
+    "kind": "choose",
+    "sentence": "Ma mère et moi, nous ___ tous les jours.",
+    "answer": "nous téléphonons",
+    "wrong": [
+     "se téléphonons",
+     "nous téléphone",
+     "nous téléphoner"
+    ],
+    "en": "My mother and I call each other every day.",
+    "reason": "nous nous … can mean \"each other\"."
+   },
+   {
+    "id": "ref-meaning-05",
+    "pattern": "ref-meaning",
+    "kind": "choose",
+    "sentence": "Les enfants ___ bien à l'école.",
+    "answer": "s'amusent",
+    "wrong": [
+     "amusent",
+     "se amusent",
+     "s'amuse"
+    ],
+    "en": "The children have fun at school.",
+    "reason": "s'amuser means \"to have fun\". amuser means \"to amuse someone\"."
+   },
+   {
+    "id": "ref-meaning-06",
+    "pattern": "ref-meaning",
+    "kind": "type",
+    "sentence": "Je ___ demande pourquoi il est parti.",
+    "answer": "me",
+    "wrong": [
+     "se",
+     "le",
+     "moi"
+    ],
+    "en": "I wonder why he left.",
+    "reason": "se demander means \"to wonder\".",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-meaning-07",
+    "pattern": "ref-meaning",
+    "kind": "type",
+    "sentence": "Ils ___ connaissent depuis dix ans.",
+    "answer": "se",
+    "wrong": [
+     "s'",
+     "leur",
+     "ils"
+    ],
+    "en": "They've known each other for ten years.",
+    "reason": "se here means \"each other\".",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-meaning-08",
+    "pattern": "ref-meaning",
+    "kind": "type",
+    "sentence": "Tu ___ trompes : c'est à droite.",
+    "answer": "te",
+    "wrong": [
+     "se",
+     "me",
+     "toi"
+    ],
+    "en": "You're wrong: it's on the right.",
+    "reason": "se tromper means \"to be wrong\".",
+    "hint": "pronom"
+   },
+   {
+    "id": "ref-meaning-09",
+    "pattern": "ref-meaning",
+    "kind": "meaning",
+    "sentence": "Ils s'écrivent souvent.",
+    "question": "What does it mean?",
+    "answer": "They often write to each other.",
+    "wrong": [
+     "They often write to him.",
+     "They often write books.",
+     "Someone often writes to them."
+    ],
+    "en": "They often write to each other.",
+    "reason": "s' here means \"to each other\"."
+   },
+   {
+    "id": "ref-meaning-10",
+    "pattern": "ref-meaning",
+    "kind": "meaning",
+    "sentence": "Elle s'ennuie.",
+    "question": "What does it mean?",
+    "answer": "She is bored.",
+    "wrong": [
+     "She is annoying someone.",
+     "She is worried.",
+     "She is tired."
+    ],
+    "en": "She is bored.",
+    "reason": "s'ennuyer means \"to be bored\"."
+   }
+  ]
+ },
+ {
   "id": "passe-compose",
   "level": "A2",
   "title": "Passé composé: avoir or être",
@@ -1318,6 +3312,669 @@
     ],
     "en": "When she came in, he left.",
     "reason": "Two passé composé verbs: one event, then the next."
+   }
+  ]
+ },
+ {
+  "id": "comparatives",
+  "level": "A2",
+  "title": "Comparing things",
+  "summary": "Better, as good as, the best.",
+  "text": "Je cherche un appartement. Le premier est *plus grand que* le deuxième, mais il est *moins calme*. Il a *autant de* chambres et la cuisine est *meilleure*. Le deuxième est *le moins cher* du quartier. Où est-ce qu'on vivra *le mieux* ?",
+  "textEn": "I'm looking for an apartment. The first is bigger than the second, but it's less quiet. It has as many bedrooms, and the kitchen is better. The second is the cheapest in the neighbourhood. Where will we live best?",
+  "points": [
+   {
+    "title": "With an adjective or adverb",
+    "body": "plus … que (more), moins … que (less), aussi … que (as). The adjective still agrees.",
+    "examples": [
+     {
+      "fr": "Elle est plus grande que moi.",
+      "en": "She is taller than me."
+     },
+     {
+      "fr": "Il court aussi vite que toi.",
+      "en": "He runs as fast as you."
+     }
+    ]
+   },
+   {
+    "title": "With a noun or a verb",
+    "body": "Noun: plus de, moins de, autant de. Verb: plus que, moins que, autant que. Use autant here, not aussi.",
+    "examples": [
+     {
+      "fr": "J'ai autant de travail que toi.",
+      "en": "I have as much work as you."
+     },
+     {
+      "fr": "Il dort moins que moi.",
+      "en": "He sleeps less than me."
+     }
+    ]
+   },
+   {
+    "title": "bon and bien",
+    "body": "bon → meilleur, which describes a noun and agrees. bien → mieux, which describes a verb. mauvais → pire.",
+    "examples": [
+     {
+      "fr": "Ce pain est meilleur.",
+      "en": "This bread is better."
+     },
+     {
+      "fr": "Tu chantes mieux.",
+      "en": "You sing better."
+     }
+    ]
+   },
+   {
+    "title": "The most, the least",
+    "body": "le, la or les + plus or moins. \"In\" after it is de.",
+    "examples": [
+     {
+      "fr": "la plus belle ville du monde",
+      "en": "the most beautiful city in the world"
+     },
+     {
+      "fr": "le meilleur élève de la classe",
+      "en": "the best student in the class"
+     }
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "id": "comp-adj",
+    "label": "With adjectives and adverbs"
+   },
+   {
+    "id": "comp-noun",
+    "label": "With nouns and verbs"
+   },
+   {
+    "id": "comp-irreg",
+    "label": "meilleur, mieux, pire"
+   },
+   {
+    "id": "comp-sup",
+    "label": "The most and the least"
+   }
+  ],
+  "items": [
+   {
+    "id": "comp-adj-01",
+    "pattern": "comp-adj",
+    "kind": "choose",
+    "sentence": "Lyon est ___ grand que Paris.",
+    "answer": "moins",
+    "wrong": [
+     "plus de",
+     "autant",
+     "meilleur"
+    ],
+    "en": "Lyon is smaller than Paris.",
+    "reason": "moins + adjective + que means less … than."
+   },
+   {
+    "id": "comp-adj-02",
+    "pattern": "comp-adj",
+    "kind": "choose",
+    "sentence": "Mon frère est plus grand ___ moi.",
+    "answer": "que",
+    "wrong": [
+     "de",
+     "comme",
+     "à"
+    ],
+    "en": "My brother is taller than me.",
+    "reason": "The second part starts with que."
+   },
+   {
+    "id": "comp-adj-03",
+    "pattern": "comp-adj",
+    "kind": "choose",
+    "sentence": "Elle est ___ intelligente que sa sœur.",
+    "answer": "aussi",
+    "wrong": [
+     "autant",
+     "comme",
+     "si que"
+    ],
+    "en": "She is as intelligent as her sister.",
+    "reason": "aussi + adjective + que means as … as."
+   },
+   {
+    "id": "comp-adj-04",
+    "pattern": "comp-adj",
+    "kind": "choose",
+    "sentence": "Le train est plus ___ que le bus.",
+    "answer": "rapide",
+    "wrong": [
+     "vite",
+     "rapidement",
+     "rapides"
+    ],
+    "en": "The train is faster than the bus.",
+    "reason": "After être, use an adjective: rapide."
+   },
+   {
+    "id": "comp-adj-05",
+    "pattern": "comp-adj",
+    "kind": "choose",
+    "sentence": "Ces chaussures sont plus ___ que les autres.",
+    "answer": "chères",
+    "wrong": [
+     "cher",
+     "chère",
+     "chers"
+    ],
+    "en": "These shoes are more expensive than the others.",
+    "reason": "The adjective still agrees: feminine plural."
+   },
+   {
+    "id": "comp-adj-06",
+    "pattern": "comp-adj",
+    "kind": "type",
+    "sentence": "Il fait ___ froid qu'hier : 5 degrés hier, 10 aujourd'hui.",
+    "answer": "moins",
+    "wrong": [
+     "plus",
+     "aussi",
+     "autant"
+    ],
+    "en": "It's less cold than yesterday: 5 degrees yesterday, 10 today.",
+    "reason": "10 degrees is less cold: moins.",
+    "hint": "plus, moins ou aussi"
+   },
+   {
+    "id": "comp-adj-07",
+    "pattern": "comp-adj",
+    "kind": "type",
+    "sentence": "Paul a 20 ans et Marc a 20 ans. Paul est ___ âgé que Marc.",
+    "answer": "aussi",
+    "wrong": [
+     "plus",
+     "moins",
+     "autant"
+    ],
+    "en": "Paul is as old as Marc.",
+    "reason": "The same age: aussi … que.",
+    "hint": "plus, moins ou aussi"
+   },
+   {
+    "id": "comp-adj-08",
+    "pattern": "comp-adj",
+    "kind": "type",
+    "sentence": "L'avion est plus cher ___ le train.",
+    "answer": "que",
+    "wrong": [
+     "de",
+     "comme",
+     "qu'"
+    ],
+    "en": "Flying is more expensive than the train.",
+    "reason": "plus … que.",
+    "hint": "one word"
+   },
+   {
+    "id": "comp-adj-09",
+    "pattern": "comp-adj",
+    "kind": "meaning",
+    "sentence": "Il est moins patient que toi.",
+    "question": "Who is more patient?",
+    "answer": "You",
+    "wrong": [
+     "He is",
+     "Both are the same"
+    ],
+    "en": "He is less patient than you.",
+    "reason": "moins … que means less … than."
+   },
+   {
+    "id": "comp-adj-10",
+    "pattern": "comp-adj",
+    "kind": "listen",
+    "sentence": "Elle court aussi vite que lui.",
+    "question": "Who runs faster?",
+    "answer": "They run at the same speed",
+    "wrong": [
+     "She does",
+     "He does"
+    ],
+    "en": "She runs as fast as he does.",
+    "reason": "aussi … que means as … as."
+   },
+   {
+    "id": "comp-noun-01",
+    "pattern": "comp-noun",
+    "kind": "choose",
+    "sentence": "J'ai ___ travail que l'année dernière.",
+    "answer": "plus de",
+    "wrong": [
+     "plus",
+     "plus du",
+     "plus que"
+    ],
+    "en": "I have more work than last year.",
+    "reason": "With a noun: plus de."
+   },
+   {
+    "id": "comp-noun-02",
+    "pattern": "comp-noun",
+    "kind": "choose",
+    "sentence": "Il y a ___ monde aujourd'hui qu'hier.",
+    "answer": "moins de",
+    "wrong": [
+     "moins",
+     "moins du",
+     "moins que"
+    ],
+    "en": "There are fewer people today than yesterday.",
+    "reason": "With a noun: moins de."
+   },
+   {
+    "id": "comp-noun-03",
+    "pattern": "comp-noun",
+    "kind": "choose",
+    "sentence": "Elle a ___ livres que moi.",
+    "answer": "autant de",
+    "wrong": [
+     "aussi de",
+     "aussi",
+     "autant"
+    ],
+    "en": "She has as many books as me.",
+    "reason": "With a noun: autant de, not aussi."
+   },
+   {
+    "id": "comp-noun-04",
+    "pattern": "comp-noun",
+    "kind": "choose",
+    "sentence": "Tu travailles ___ que ton chef.",
+    "answer": "autant",
+    "wrong": [
+     "aussi",
+     "autant de",
+     "comme"
+    ],
+    "en": "You work as much as your boss.",
+    "reason": "After a verb: autant que."
+   },
+   {
+    "id": "comp-noun-05",
+    "pattern": "comp-noun",
+    "kind": "choose",
+    "sentence": "Nous avons moins ___ vacances que vous.",
+    "answer": "de",
+    "wrong": [
+     "des",
+     "que",
+     "les"
+    ],
+    "en": "We have less vacation than you.",
+    "reason": "moins de + noun."
+   },
+   {
+    "id": "comp-noun-06",
+    "pattern": "comp-noun",
+    "kind": "type",
+    "sentence": "Il a ___ d'argent que moi : 10 euros, et moi 50.",
+    "answer": "moins",
+    "wrong": [
+     "plus",
+     "autant",
+     "aussi"
+    ],
+    "en": "He has less money than me: 10 euros, and I have 50.",
+    "reason": "10 is less than 50: moins de.",
+    "hint": "plus, moins ou autant"
+   },
+   {
+    "id": "comp-noun-07",
+    "pattern": "comp-noun",
+    "kind": "type",
+    "sentence": "J'ai deux chats et toi aussi. Tu as ___ de chats que moi.",
+    "answer": "autant",
+    "wrong": [
+     "plus",
+     "moins",
+     "aussi"
+    ],
+    "en": "You have as many cats as me.",
+    "reason": "The same number: autant de.",
+    "hint": "plus, moins ou autant"
+   },
+   {
+    "id": "comp-noun-08",
+    "pattern": "comp-noun",
+    "kind": "type",
+    "sentence": "Je dors plus ___ toi.",
+    "answer": "que",
+    "wrong": [
+     "de",
+     "comme",
+     "qu'"
+    ],
+    "en": "I sleep more than you.",
+    "reason": "After a verb: plus que.",
+    "hint": "one word"
+   },
+   {
+    "id": "comp-noun-09",
+    "pattern": "comp-noun",
+    "kind": "meaning",
+    "sentence": "Il mange autant que son père.",
+    "question": "What does it mean?",
+    "answer": "They eat the same amount.",
+    "wrong": [
+     "He eats more than his father.",
+     "He eats less than his father.",
+     "He eats with his father."
+    ],
+    "en": "He eats as much as his father.",
+    "reason": "autant que means \"as much as\"."
+   },
+   {
+    "id": "comp-noun-10",
+    "pattern": "comp-noun",
+    "kind": "listen",
+    "sentence": "Il y a moins de voitures le dimanche.",
+    "question": "When are there more cars?",
+    "answer": "On other days",
+    "wrong": [
+     "On Sundays",
+     "It's always the same"
+    ],
+    "en": "There are fewer cars on Sundays.",
+    "reason": "moins de means \"fewer\"."
+   },
+   {
+    "id": "comp-irreg-01",
+    "pattern": "comp-irreg",
+    "kind": "choose",
+    "sentence": "Ce restaurant est ___ que l'autre.",
+    "answer": "meilleur",
+    "wrong": [
+     "plus bon",
+     "mieux",
+     "le mieux"
+    ],
+    "en": "This restaurant is better than the other one.",
+    "reason": "bon → meilleur. It describes a noun."
+   },
+   {
+    "id": "comp-irreg-02",
+    "pattern": "comp-irreg",
+    "kind": "choose",
+    "sentence": "Elle chante ___ que moi.",
+    "answer": "mieux",
+    "wrong": [
+     "meilleur",
+     "plus bien",
+     "meilleure"
+    ],
+    "en": "She sings better than me.",
+    "reason": "bien → mieux. It describes a verb."
+   },
+   {
+    "id": "comp-irreg-03",
+    "pattern": "comp-irreg",
+    "kind": "choose",
+    "sentence": "Cette tarte est ___ que la mienne.",
+    "answer": "meilleure",
+    "wrong": [
+     "meilleur",
+     "mieux",
+     "plus bonne"
+    ],
+    "en": "This pie is better than mine.",
+    "reason": "meilleur agrees: feminine → meilleure."
+   },
+   {
+    "id": "comp-irreg-04",
+    "pattern": "comp-irreg",
+    "kind": "choose",
+    "sentence": "Je vais ___ aujourd'hui.",
+    "answer": "mieux",
+    "wrong": [
+     "meilleur",
+     "plus bien",
+     "meilleure"
+    ],
+    "en": "I feel better today.",
+    "reason": "aller bien → aller mieux."
+   },
+   {
+    "id": "comp-irreg-05",
+    "pattern": "comp-irreg",
+    "kind": "choose",
+    "sentence": "Le temps est ___ qu'hier : il pleut encore plus.",
+    "answer": "pire",
+    "wrong": [
+     "plus mal",
+     "meilleur",
+     "mieux"
+    ],
+    "en": "The weather is worse than yesterday: it's raining even more.",
+    "reason": "mauvais → pire, or plus mauvais."
+   },
+   {
+    "id": "comp-irreg-06",
+    "pattern": "comp-irreg",
+    "kind": "type",
+    "sentence": "Mes notes sont ___ que l'année dernière.",
+    "answer": "meilleures",
+    "wrong": [
+     "meilleurs",
+     "mieux",
+     "meilleure"
+    ],
+    "en": "My grades are better than last year.",
+    "reason": "notes is feminine plural: meilleures.",
+    "hint": "bon"
+   },
+   {
+    "id": "comp-irreg-07",
+    "pattern": "comp-irreg",
+    "kind": "type",
+    "sentence": "Tu parles ___ français que moi.",
+    "answer": "mieux",
+    "wrong": [
+     "meilleur",
+     "plus bien",
+     "bien"
+    ],
+    "en": "You speak French better than me.",
+    "reason": "parler bien → parler mieux.",
+    "hint": "bien"
+   },
+   {
+    "id": "comp-irreg-08",
+    "pattern": "comp-irreg",
+    "kind": "type",
+    "sentence": "Il cuisine ___ que son frère.",
+    "answer": "mieux",
+    "wrong": [
+     "meilleur",
+     "plus bien",
+     "bon"
+    ],
+    "en": "He cooks better than his brother.",
+    "reason": "It describes the verb cuisiner: mieux.",
+    "hint": "bien"
+   },
+   {
+    "id": "comp-irreg-09",
+    "pattern": "comp-irreg",
+    "kind": "meaning",
+    "sentence": "C'est encore pire.",
+    "question": "What does it mean?",
+    "answer": "It's even worse.",
+    "wrong": [
+     "It's even better.",
+     "It's still the same.",
+     "It's almost over."
+    ],
+    "en": "It's even worse.",
+    "reason": "pire is the comparative of mauvais."
+   },
+   {
+    "id": "comp-irreg-10",
+    "pattern": "comp-irreg",
+    "kind": "listen",
+    "sentence": "Ce vin est meilleur.",
+    "question": "What does it mean?",
+    "answer": "This wine is better.",
+    "wrong": [
+     "This wine is older.",
+     "This wine is cheaper.",
+     "This wine is worse."
+    ],
+    "en": "This wine is better.",
+    "reason": "meilleur is the comparative of bon."
+   },
+   {
+    "id": "comp-sup-01",
+    "pattern": "comp-sup",
+    "kind": "choose",
+    "sentence": "C'est ___ grande ville du Canada.",
+    "answer": "la plus",
+    "wrong": [
+     "plus",
+     "le plus",
+     "la mieux"
+    ],
+    "en": "It's the biggest city in Canada.",
+    "reason": "le, la or les + plus + adjective."
+   },
+   {
+    "id": "comp-sup-02",
+    "pattern": "comp-sup",
+    "kind": "choose",
+    "sentence": "Quel est le ___ restaurant du quartier ?",
+    "answer": "meilleur",
+    "wrong": [
+     "mieux",
+     "plus bon",
+     "plus meilleur"
+    ],
+    "en": "What's the best restaurant in the area?",
+    "reason": "bon → le meilleur."
+   },
+   {
+    "id": "comp-sup-03",
+    "pattern": "comp-sup",
+    "kind": "choose",
+    "sentence": "C'est l'hôtel ___ cher de la rue.",
+    "answer": "le moins",
+    "wrong": [
+     "moins",
+     "la moins",
+     "le moins de"
+    ],
+    "en": "It's the least expensive hotel on the street.",
+    "reason": "le moins + adjective, after the noun."
+   },
+   {
+    "id": "comp-sup-04",
+    "pattern": "comp-sup",
+    "kind": "choose",
+    "sentence": "C'est l'élève le plus sérieux ___ la classe.",
+    "answer": "de",
+    "wrong": [
+     "dans",
+     "que",
+     "en"
+    ],
+    "en": "He's the most serious student in the class.",
+    "reason": "After a superlative, \"in\" is de."
+   },
+   {
+    "id": "comp-sup-05",
+    "pattern": "comp-sup",
+    "kind": "choose",
+    "sentence": "Ce sont ___ photos de l'album.",
+    "answer": "les meilleures",
+    "wrong": [
+     "les mieux",
+     "les meilleurs",
+     "meilleures"
+    ],
+    "en": "These are the best photos in the album.",
+    "reason": "photos is feminine plural: les meilleures."
+   },
+   {
+    "id": "comp-sup-06",
+    "pattern": "comp-sup",
+    "kind": "type",
+    "sentence": "Février est le mois ___ plus court.",
+    "answer": "le",
+    "wrong": [
+     "la",
+     "de",
+     "les"
+    ],
+    "en": "February is the shortest month.",
+    "reason": "After the noun, repeat the article: le mois le plus court.",
+    "hint": "article"
+   },
+   {
+    "id": "comp-sup-07",
+    "pattern": "comp-sup",
+    "kind": "type",
+    "sentence": "C'est la plus belle plage ___ pays.",
+    "answer": "du",
+    "wrong": [
+     "dans le",
+     "au",
+     "de"
+    ],
+    "en": "It's the most beautiful beach in the country.",
+    "reason": "de + le = du.",
+    "hint": "in the"
+   },
+   {
+    "id": "comp-sup-08",
+    "pattern": "comp-sup",
+    "kind": "type",
+    "sentence": "C'est lui qui danse le ___.",
+    "answer": "mieux",
+    "wrong": [
+     "meilleur",
+     "plus bien",
+     "bien"
+    ],
+    "en": "He's the one who dances best.",
+    "reason": "danser bien → le mieux.",
+    "hint": "bien"
+   },
+   {
+    "id": "comp-sup-09",
+    "pattern": "comp-sup",
+    "kind": "meaning",
+    "sentence": "C'est le pire jour de l'année.",
+    "question": "What does it mean?",
+    "answer": "It's the worst day of the year.",
+    "wrong": [
+     "It's the best day of the year.",
+     "It's the longest day of the year.",
+     "It's the first day of the year."
+    ],
+    "en": "It's the worst day of the year.",
+    "reason": "le pire is the superlative of mauvais."
+   },
+   {
+    "id": "comp-sup-10",
+    "pattern": "comp-sup",
+    "kind": "listen",
+    "sentence": "C'est la plus jeune.",
+    "question": "What does it mean?",
+    "answer": "She is the youngest.",
+    "wrong": [
+     "She is younger than me.",
+     "She is the oldest.",
+     "She is still young."
+    ],
+    "en": "She is the youngest.",
+    "reason": "la plus + adjective means \"the most\"."
    }
   ]
  },
@@ -2643,6 +5300,669 @@
   ]
  },
  {
+  "id": "futur",
+  "level": "A2",
+  "title": "Two ways to talk about the future",
+  "summary": "je vais faire and je ferai.",
+  "text": "Demain, je *vais passer* un entretien. Si tout va bien, je *commencerai* en mars. Quand j'*aurai* ce travail, nous *déménagerons* à Montréal. Les enfants *iront* dans une nouvelle école et nous *serons* plus près de ma famille.",
+  "textEn": "Tomorrow I'm going to have an interview. If all goes well, I'll start in March. When I have this job, we'll move to Montreal. The children will go to a new school, and we'll be closer to my family.",
+  "points": [
+   {
+    "title": "aller + infinitive",
+    "body": "For plans and things about to happen. It is the most common future in speech. ne … pas goes around aller.",
+    "examples": [
+     {
+      "fr": "Il va pleuvoir.",
+      "en": "It's going to rain."
+     },
+     {
+      "fr": "Je ne vais pas venir.",
+      "en": "I'm not going to come."
+     }
+    ]
+   },
+   {
+    "title": "Futur simple",
+    "body": "Infinitive + -ai, -as, -a, -ons, -ez, -ont. Verbs in -re drop the final e.",
+    "examples": [
+     {
+      "fr": "je parlerai",
+      "en": "I will speak"
+     },
+     {
+      "fr": "nous prendrons",
+      "en": "we will take"
+     }
+    ]
+   },
+   {
+    "title": "Irregular stems",
+    "body": "être → ser-, avoir → aur-, aller → ir-, faire → fer-, venir → viendr-, voir → verr-, pouvoir → pourr-, devoir → devr-, savoir → saur-. The endings are the same.",
+    "examples": [
+     {
+      "fr": "Tu seras prêt.",
+      "en": "You'll be ready."
+     },
+     {
+      "fr": "Ils viendront.",
+      "en": "They'll come."
+     }
+    ]
+   },
+   {
+    "title": "With quand and si",
+    "body": "quand + future, but si + present.",
+    "examples": [
+     {
+      "fr": "Quand il viendra, on mangera.",
+      "en": "When he comes, we'll eat."
+     },
+     {
+      "fr": "S'il vient, on mangera.",
+      "en": "If he comes, we'll eat."
+     }
+    ]
+   }
+  ],
+  "patterns": [
+   {
+    "id": "fut-proche",
+    "label": "aller + infinitive"
+   },
+   {
+    "id": "fut-form",
+    "label": "Forming the futur simple"
+   },
+   {
+    "id": "fut-irr",
+    "label": "Irregular stems"
+   },
+   {
+    "id": "fut-use",
+    "label": "With quand and si"
+   }
+  ],
+  "items": [
+   {
+    "id": "fut-proche-01",
+    "pattern": "fut-proche",
+    "kind": "choose",
+    "sentence": "Ce soir, nous ___ des amis.",
+    "answer": "allons inviter",
+    "wrong": [
+     "allons invitons",
+     "aller inviter",
+     "allez inviter"
+    ],
+    "en": "Tonight we're going to invite friends.",
+    "reason": "aller in the present + infinitive."
+   },
+   {
+    "id": "fut-proche-02",
+    "pattern": "fut-proche",
+    "kind": "choose",
+    "sentence": "Il ___ pleuvoir.",
+    "answer": "va",
+    "wrong": [
+     "vas",
+     "aller",
+     "vais"
+    ],
+    "en": "It's going to rain.",
+    "reason": "il va + infinitive."
+   },
+   {
+    "id": "fut-proche-03",
+    "pattern": "fut-proche",
+    "kind": "choose",
+    "sentence": "Attention, tu ___ tomber !",
+    "answer": "vas",
+    "wrong": [
+     "va",
+     "vais",
+     "aller"
+    ],
+    "en": "Careful, you're going to fall!",
+    "reason": "tu vas + infinitive."
+   },
+   {
+    "id": "fut-proche-04",
+    "pattern": "fut-proche",
+    "kind": "choose",
+    "sentence": "Je ___ aller travailler demain.",
+    "answer": "ne vais pas",
+    "wrong": [
+     "vais ne pas",
+     "ne pas vais",
+     "vais pas ne"
+    ],
+    "en": "I'm not going to go to work tomorrow.",
+    "reason": "ne … pas goes around aller, not the infinitive."
+   },
+   {
+    "id": "fut-proche-05",
+    "pattern": "fut-proche",
+    "kind": "choose",
+    "sentence": "Elles ___ le bus.",
+    "answer": "vont prendre",
+    "wrong": [
+     "vont prennent",
+     "va prendre",
+     "ont prendre"
+    ],
+    "en": "They're going to take the bus.",
+    "reason": "elles vont + infinitive."
+   },
+   {
+    "id": "fut-proche-06",
+    "pattern": "fut-proche",
+    "kind": "type",
+    "sentence": "Vous ___ adorer ce livre.",
+    "answer": "allez",
+    "wrong": [
+     "allons",
+     "aller",
+     "vas"
+    ],
+    "en": "You're going to love this book.",
+    "reason": "vous allez + infinitive.",
+    "hint": "aller, présent"
+   },
+   {
+    "id": "fut-proche-07",
+    "pattern": "fut-proche",
+    "kind": "type",
+    "sentence": "Mes parents ___ vendre la maison.",
+    "answer": "vont",
+    "wrong": [
+     "va",
+     "allons",
+     "ont"
+    ],
+    "en": "My parents are going to sell the house.",
+    "reason": "ils vont + infinitive.",
+    "hint": "aller, présent"
+   },
+   {
+    "id": "fut-proche-08",
+    "pattern": "fut-proche",
+    "kind": "type",
+    "sentence": "On va ___ à dix-neuf heures.",
+    "answer": "manger",
+    "wrong": [
+     "mange",
+     "mangera",
+     "mangeons"
+    ],
+    "en": "We're going to eat at 7 p.m.",
+    "reason": "After aller, use the infinitive.",
+    "hint": "manger"
+   },
+   {
+    "id": "fut-proche-09",
+    "pattern": "fut-proche",
+    "kind": "meaning",
+    "sentence": "Je vais partir.",
+    "question": "When?",
+    "answer": "Soon",
+    "wrong": [
+     "Already",
+     "Never"
+    ],
+    "en": "I'm about to leave.",
+    "reason": "aller + infinitive is the near future."
+   },
+   {
+    "id": "fut-proche-10",
+    "pattern": "fut-proche",
+    "kind": "listen",
+    "sentence": "Elle va avoir un bébé.",
+    "question": "What does it mean?",
+    "answer": "She's going to have a baby.",
+    "wrong": [
+     "She has a baby.",
+     "She had a baby.",
+     "She wants a baby."
+    ],
+    "en": "She's going to have a baby.",
+    "reason": "va + infinitive is the future."
+   },
+   {
+    "id": "fut-form-01",
+    "pattern": "fut-form",
+    "kind": "choose",
+    "sentence": "Un jour, j'___ une maison.",
+    "answer": "achèterai",
+    "wrong": [
+     "achèterais",
+     "acheterai",
+     "achète"
+    ],
+    "en": "One day I'll buy a house.",
+    "reason": "je + futur simple: -ai. acheter takes è."
+   },
+   {
+    "id": "fut-form-02",
+    "pattern": "fut-form",
+    "kind": "choose",
+    "sentence": "Demain, il ___ avec son équipe.",
+    "answer": "travaillera",
+    "wrong": [
+     "travaillerai",
+     "travaille a",
+     "travaillerait"
+    ],
+    "en": "Tomorrow he'll work with his team.",
+    "reason": "il + futur simple: -a."
+   },
+   {
+    "id": "fut-form-03",
+    "pattern": "fut-form",
+    "kind": "choose",
+    "sentence": "Nous ___ la réponse en juin.",
+    "answer": "donnerons",
+    "wrong": [
+     "donnerez",
+     "donnerions",
+     "donneront"
+    ],
+    "en": "We'll give the answer in June.",
+    "reason": "nous + futur simple: -ons after the full infinitive."
+   },
+   {
+    "id": "fut-form-04",
+    "pattern": "fut-form",
+    "kind": "choose",
+    "sentence": "Ils ___ leurs études l'année prochaine.",
+    "answer": "finiront",
+    "wrong": [
+     "finirons",
+     "finira",
+     "finiraient"
+    ],
+    "en": "They'll finish their studies next year.",
+    "reason": "ils + futur simple: -ont."
+   },
+   {
+    "id": "fut-form-05",
+    "pattern": "fut-form",
+    "kind": "choose",
+    "sentence": "Vous ___ le train de huit heures.",
+    "answer": "prendrez",
+    "wrong": [
+     "prendreez",
+     "prendriez",
+     "prendrons"
+    ],
+    "en": "You'll take the eight o'clock train.",
+    "reason": "-re verbs drop the final e: prendr- + -ez."
+   },
+   {
+    "id": "fut-form-06",
+    "pattern": "fut-form",
+    "kind": "type",
+    "sentence": "Tu ___ avec nous ce soir ?",
+    "answer": "mangeras",
+    "wrong": [
+     "manges",
+     "mangeais",
+     "mangera"
+    ],
+    "en": "Will you eat with us tonight?",
+    "reason": "tu + futur simple: -as.",
+    "hint": "manger, futur simple"
+   },
+   {
+    "id": "fut-form-07",
+    "pattern": "fut-form",
+    "kind": "type",
+    "sentence": "Elles ___ demain matin.",
+    "answer": "partiront",
+    "wrong": [
+     "partent",
+     "partirons",
+     "partiraient"
+    ],
+    "en": "They'll leave tomorrow morning.",
+    "reason": "elles + futur simple: -ont.",
+    "hint": "partir, futur simple"
+   },
+   {
+    "id": "fut-form-08",
+    "pattern": "fut-form",
+    "kind": "type",
+    "sentence": "Je t'___ une lettre.",
+    "answer": "écrirai",
+    "wrong": [
+     "écris",
+     "écrirais",
+     "écrira"
+    ],
+    "en": "I'll write you a letter.",
+    "reason": "Drop the e of écrire: écrir- + -ai.",
+    "hint": "écrire, futur simple"
+   },
+   {
+    "id": "fut-form-09",
+    "pattern": "fut-form",
+    "kind": "meaning",
+    "sentence": "Nous parlerons plus tard.",
+    "question": "When?",
+    "answer": "Later",
+    "wrong": [
+     "Now",
+     "Earlier today"
+    ],
+    "en": "We'll talk later.",
+    "reason": "parlerons is the future. The present is parlons."
+   },
+   {
+    "id": "fut-form-10",
+    "pattern": "fut-form",
+    "kind": "listen",
+    "sentence": "Il arrivera à midi.",
+    "question": "What does it mean?",
+    "answer": "He will arrive at noon.",
+    "wrong": [
+     "He arrived at noon.",
+     "He arrives at noon every day.",
+     "He would arrive at noon."
+    ],
+    "en": "He will arrive at noon.",
+    "reason": "-era is the futur simple."
+   },
+   {
+    "id": "fut-irr-01",
+    "pattern": "fut-irr",
+    "kind": "choose",
+    "sentence": "Demain, je ___ là à dix heures.",
+    "answer": "serai",
+    "wrong": [
+     "êtrai",
+     "sera",
+     "serais"
+    ],
+    "en": "I'll be there at ten tomorrow.",
+    "reason": "être → ser-."
+   },
+   {
+    "id": "fut-irr-02",
+    "pattern": "fut-irr",
+    "kind": "choose",
+    "sentence": "Nous ___ plus de temps demain.",
+    "answer": "aurons",
+    "wrong": [
+     "avoirons",
+     "auront",
+     "aurions"
+    ],
+    "en": "We'll have more time tomorrow.",
+    "reason": "avoir → aur-."
+   },
+   {
+    "id": "fut-irr-03",
+    "pattern": "fut-irr",
+    "kind": "choose",
+    "sentence": "L'été prochain, elle ___ au Japon.",
+    "answer": "ira",
+    "wrong": [
+     "allera",
+     "va aller à",
+     "irait"
+    ],
+    "en": "Next summer she'll go to Japan.",
+    "reason": "aller → ir-."
+   },
+   {
+    "id": "fut-irr-04",
+    "pattern": "fut-irr",
+    "kind": "choose",
+    "sentence": "Il ___ beau ce week-end.",
+    "answer": "fera",
+    "wrong": [
+     "faira",
+     "ferai",
+     "ferait"
+    ],
+    "en": "The weather will be nice this weekend.",
+    "reason": "faire → fer-."
+   },
+   {
+    "id": "fut-irr-05",
+    "pattern": "fut-irr",
+    "kind": "choose",
+    "sentence": "Vous ___ me voir demain ?",
+    "answer": "viendrez",
+    "wrong": [
+     "venirez",
+     "viendrai",
+     "viendriez"
+    ],
+    "en": "Will you come to see me tomorrow?",
+    "reason": "venir → viendr-."
+   },
+   {
+    "id": "fut-irr-06",
+    "pattern": "fut-irr",
+    "kind": "type",
+    "sentence": "Tu ___ le faire toi-même.",
+    "answer": "pourras",
+    "wrong": [
+     "peux",
+     "pouvras",
+     "pourrais"
+    ],
+    "en": "You'll be able to do it yourself.",
+    "reason": "pouvoir → pourr-.",
+    "hint": "pouvoir, futur simple"
+   },
+   {
+    "id": "fut-irr-07",
+    "pattern": "fut-irr",
+    "kind": "type",
+    "sentence": "On ___ bien !",
+    "answer": "verra",
+    "wrong": [
+     "voit",
+     "voira",
+     "verrait"
+    ],
+    "en": "We'll see!",
+    "reason": "voir → verr-.",
+    "hint": "voir, futur simple"
+   },
+   {
+    "id": "fut-irr-08",
+    "pattern": "fut-irr",
+    "kind": "type",
+    "sentence": "Ils ___ partir plus tôt.",
+    "answer": "devront",
+    "wrong": [
+     "doivent",
+     "devoiront",
+     "devraient"
+    ],
+    "en": "They'll have to leave earlier.",
+    "reason": "devoir → devr-.",
+    "hint": "devoir, futur simple"
+   },
+   {
+    "id": "fut-irr-09",
+    "pattern": "fut-irr",
+    "kind": "meaning",
+    "sentence": "Il saura la réponse demain.",
+    "question": "What does it mean?",
+    "answer": "He will know the answer tomorrow.",
+    "wrong": [
+     "He knew the answer.",
+     "He will be the answer.",
+     "He would like the answer."
+    ],
+    "en": "He will know the answer tomorrow.",
+    "reason": "savoir → saur-."
+   },
+   {
+    "id": "fut-irr-10",
+    "pattern": "fut-irr",
+    "kind": "listen",
+    "sentence": "Je ferai la cuisine.",
+    "question": "What does it mean?",
+    "answer": "I'll do the cooking.",
+    "wrong": [
+     "I did the cooking.",
+     "I do the cooking.",
+     "I'm in the kitchen."
+    ],
+    "en": "I'll do the cooking.",
+    "reason": "ferai is the future of faire."
+   },
+   {
+    "id": "fut-use-01",
+    "pattern": "fut-use",
+    "kind": "choose",
+    "sentence": "Quand il ___, nous mangerons.",
+    "answer": "arrivera",
+    "wrong": [
+     "arrive",
+     "est arrivé",
+     "arrivait"
+    ],
+    "en": "When he arrives, we'll eat.",
+    "reason": "After quand about the future, French uses the future. English uses the present."
+   },
+   {
+    "id": "fut-use-02",
+    "pattern": "fut-use",
+    "kind": "choose",
+    "sentence": "S'il ___ beau demain, nous irons à la plage.",
+    "answer": "fait",
+    "wrong": [
+     "fera",
+     "ferait",
+     "faisait"
+    ],
+    "en": "If the weather is nice tomorrow, we'll go to the beach.",
+    "reason": "After si, use the present, never the future."
+   },
+   {
+    "id": "fut-use-03",
+    "pattern": "fut-use",
+    "kind": "choose",
+    "sentence": "Si tu veux, je t'___.",
+    "answer": "aiderai",
+    "wrong": [
+     "aidais",
+     "ai aidé",
+     "aider"
+    ],
+    "en": "If you like, I'll help you.",
+    "reason": "si + present, then the future."
+   },
+   {
+    "id": "fut-use-04",
+    "pattern": "fut-use",
+    "kind": "choose",
+    "sentence": "Téléphone-moi quand tu ___ à Paris.",
+    "answer": "seras",
+    "wrong": [
+     "étais",
+     "as été",
+     "es été"
+    ],
+    "en": "Call me when you're in Paris.",
+    "reason": "quand + future, because it hasn't happened yet."
+   },
+   {
+    "id": "fut-use-05",
+    "pattern": "fut-use",
+    "kind": "choose",
+    "sentence": "Dans vingt ans, les voitures ___ toutes seules.",
+    "answer": "rouleront",
+    "wrong": [
+     "roulaient",
+     "ont roulé",
+     "rouler"
+    ],
+    "en": "In twenty years, cars will drive themselves.",
+    "reason": "A prediction far ahead: futur simple."
+   },
+   {
+    "id": "fut-use-06",
+    "pattern": "fut-use",
+    "kind": "type",
+    "sentence": "Si vous ___ tôt, vous aurez une place.",
+    "answer": "arrivez",
+    "wrong": [
+     "arriverez",
+     "arriviez",
+     "arriveriez"
+    ],
+    "en": "If you arrive early, you'll get a seat.",
+    "reason": "si + present.",
+    "hint": "arriver"
+   },
+   {
+    "id": "fut-use-07",
+    "pattern": "fut-use",
+    "kind": "type",
+    "sentence": "Quand j'___ le temps, je lirai ce livre.",
+    "answer": "aurai",
+    "wrong": [
+     "ai",
+     "avais",
+     "aurais"
+    ],
+    "en": "When I have time, I'll read this book.",
+    "reason": "quand + future.",
+    "hint": "avoir"
+   },
+   {
+    "id": "fut-use-08",
+    "pattern": "fut-use",
+    "kind": "type",
+    "sentence": "Si je ne dors pas, je ___ fatigué demain.",
+    "answer": "serai",
+    "wrong": [
+     "suis",
+     "étais",
+     "serais"
+    ],
+    "en": "If I don't sleep, I'll be tired tomorrow.",
+    "reason": "si + present, then the future.",
+    "hint": "être"
+   },
+   {
+    "id": "fut-use-09",
+    "pattern": "fut-use",
+    "kind": "meaning",
+    "sentence": "Je t'appellerai quand je saurai.",
+    "question": "When will the speaker call?",
+    "answer": "After finding out",
+    "wrong": [
+     "Before finding out",
+     "The speaker has already called"
+    ],
+    "en": "I'll call you when I know.",
+    "reason": "Both verbs are in the future in French."
+   },
+   {
+    "id": "fut-use-10",
+    "pattern": "fut-use",
+    "kind": "listen",
+    "sentence": "S'il pleut, on restera ici.",
+    "question": "What does it mean?",
+    "answer": "If it rains, we'll stay here.",
+    "wrong": [
+     "It's raining, so we stayed here.",
+     "When it rained, we stayed here.",
+     "It will rain here."
+    ],
+    "en": "If it rains, we'll stay here.",
+    "reason": "si + present, then the future."
+   }
+  ]
+ },
+ {
   "id": "y-en",
   "level": "A2",
   "title": "Y and en",
@@ -3304,45 +6624,5 @@
     "reason": "parler de + thing → en."
    }
   ]
- },
- {
-  "id": "comparatives",
-  "level": "A2",
-  "title": "Comparing things",
-  "summary": "Better, as good as, the best.",
-  "patterns": [],
-  "items": []
- },
- {
-  "id": "futur",
-  "level": "A2",
-  "title": "Two ways to talk about the future",
-  "summary": "je vais faire and je ferai.",
-  "patterns": [],
-  "items": []
- },
- {
-  "id": "articles",
-  "level": "A2",
-  "title": "du, de la, des and de",
-  "summary": "Some, any and none.",
-  "patterns": [],
-  "items": []
- },
- {
-  "id": "negation",
-  "level": "A2",
-  "title": "Beyond ne … pas",
-  "summary": "Never, nothing, nobody, no longer.",
-  "patterns": [],
-  "items": []
- },
- {
-  "id": "reflexive",
-  "level": "A2",
-  "title": "Reflexive verbs",
-  "summary": "se lever, se coucher and others.",
-  "patterns": [],
-  "items": []
  }
 ]

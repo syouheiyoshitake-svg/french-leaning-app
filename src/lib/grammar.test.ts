@@ -16,8 +16,8 @@ const log = (item: GrammarItem, mode: GrammarMode, focus: string | null, over: P
 
 describe("grammar content", () => {
   const all = [...LESSONS.flatMap((t) => t.items), ...DIAGNOSTIC];
-  it("has 5 lessons, 10 questions a pattern, and 3 diagnostic questions a topic", () => {
-    expect(LESSONS).toHaveLength(5);
+  it("has 10 lessons, 10 questions a pattern, and 3 diagnostic questions a topic", () => {
+    expect(LESSONS).toHaveLength(10);
     for (const t of LESSONS) for (const p of t.patterns) expect(t.items.filter((i) => i.pattern === p.id), p.id).toHaveLength(10);
     for (const t of TOPICS) expect(DIAGNOSTIC.filter((i) => i.pattern === t.id), t.id).toHaveLength(3);
     expect(new Set(all.map((i) => i.id)).size).toBe(all.length);
@@ -62,9 +62,9 @@ describe("plan", () => {
       expect(r.items.filter((x) => seen.has(x.id)), steps.at(-1)).toHaveLength(0);
       logs = r.logs;
     }
-    expect(steps).toEqual(["passe-compose learn", "passe-compose practise", "passe-compose mix", "imparfait learn", "imparfait practise", "imparfait mix"]);
-    const mix = logs.filter((l) => l.mode === "mix" && l.focus_id === "imparfait");
-    expect(mix.filter((l) => l.topic_id === "passe-compose")).toHaveLength(8);
+    expect(steps).toEqual(["articles learn", "articles practise", "articles mix", "negation learn", "negation practise", "negation mix"]);
+    const mix = logs.filter((l) => l.mode === "mix" && l.focus_id === "negation");
+    expect(mix.filter((l) => l.topic_id === "articles")).toHaveLength(8);
   });
   it("covers every pattern in the first questions", () => expect(new Set(run([]).items.map((i) => i.pattern)).size).toBe(4));
   it("continues a session that was stopped halfway", () => {
@@ -86,15 +86,19 @@ describe("plan", () => {
     expect(diagnosticStatus(logs).solid.size).toBe(9);
     expect(nextStep(logs)!.topic.id).toBe("imparfait");
   });
+  it("carries on with a topic already begun, even if others now come before it", () => {
+    const pc = LESSONS.find((t) => t.id === "passe-compose")!;
+    expect(nextStep([log(pc.items[0], "learn", pc.id)])).toMatchObject({ topic: { id: "passe-compose" }, step: "learn" });
+  });
   it("finishes every lesson", () => {
     let logs: GrammarLog[] = [];
-    for (let i = 0; i < 15; i++) logs = run(logs).logs;
+    for (let i = 0; i < 30; i++) logs = run(logs).logs;
     expect(nextStep(logs)).toBeNull();
   });
 });
 
 describe("reviews", () => {
-  const items = LESSONS[0].items.filter((i) => i.pattern === "pc-etre");
+  const items = LESSONS.find((t) => t.id === "passe-compose")!.items.filter((i) => i.pattern === "pc-etre");
   it("brings a missed rule back sooner, and ignores the diagnostic", () => {
     const at = "2026-01-05T10:00:00.000Z";
     const due = (result: "right" | "wrong") =>

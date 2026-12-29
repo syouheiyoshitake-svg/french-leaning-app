@@ -100,6 +100,7 @@ export default function Grammar({ go }: { go: Go }) {
                     })}
                   </ol>
                 )}
+                {check.done && !solid && !p.started && <p className="mt-2 text-sm text-soft">{check.score.get(t.id)} of 3 right in the check</p>}
                 {solid && !p.started && <p className="mt-2 text-sm font-bold text-good">You know this already</p>}
               </div>
               {ready ? (

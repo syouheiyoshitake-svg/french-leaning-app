@@ -5,6 +5,7 @@ import { Button, SpeakerIcon } from "@/components/ui";
 import { deviceKind, getStore, useApp } from "@/lib/app";
 import {
   checkTyped,
+  DIAGNOSTIC,
   diagnosticStatus,
   duePatterns,
   fillIn,
@@ -255,21 +256,22 @@ function Question({ turn, plan, sessionId, onNext }: { turn: Turn; plan: Plan; s
 function Result({ plan, results, onExit }: { plan: Plan; results: GrammarResult[]; onExit: () => void }) {
   const { grammar } = useApp();
   const right = results.filter((r) => r !== "wrong").length;
-  const { solid } = diagnosticStatus(grammar);
+  const { solid, score } = diagnosticStatus(grammar);
+  const points = [...score.values()].reduce((a, b) => a + b, 0);
   return (
     <main className="safe-top mx-auto max-w-2xl space-y-4 px-4 pb-12">
       <div className="plaque px-6 py-8 text-center">
         <h1 className="text-3xl font-bold">
-          {plan.mode === "diagnostic" ? `You know ${solid.size} of ${TOPICS.length} topics` : results.length ? `${right} of ${results.length} right first time` : "Nothing left to do here"}
+          {plan.mode === "diagnostic" ? `${points} of ${DIAGNOSTIC.length} right` : results.length ? `${right} of ${results.length} right first time` : "Nothing left to do here"}
         </h1>
-        {plan.mode === "diagnostic" && <p className="mt-2 text-white/85">A topic counts when all 3 of its questions were right.</p>}
+        {plan.mode === "diagnostic" && <p className="mt-2 text-white/85">{solid.size ? `You can skip ${solid.size} of ${TOPICS.length} topics: those with all 3 right.` : "Topics with all 3 right would be skipped. For now, you'll go through all of them."}</p>}
       </div>
       {plan.mode === "diagnostic" && (
         <ul className="divide-y divide-line rounded-xl border border-line bg-card">
           {TOPICS.map((t) => (
             <li key={t.id} className="flex gap-3 px-4 py-3">
               <span className="flex-1 font-semibold">{t.title}</span>
-              <span className={solid.has(t.id) ? "text-good" : "text-soft"}>{solid.has(t.id) ? "You know this" : t.items.length ? "In your plan" : "Coming later"}</span>
+              <span className={solid.has(t.id) ? "text-good" : "text-soft"}>{score.get(t.id)} of 3{solid.has(t.id) ? ", skipped" : ""}</span>
             </li>
           ))}
         </ul>

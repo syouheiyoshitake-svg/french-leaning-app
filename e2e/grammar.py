@@ -54,9 +54,9 @@ with sync_playwright() as pw:
     c1, phone = device(b, viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True, device_scale_factor=2)
     phone.wait_for_timeout(800); c1.set_offline(True)
     phone.get_by_role("button", name="Start the check").click()
-    print("diagnostic on the phone, offline:", play(phone, wrong=(0, 6)))  # misses passé composé and direct pronouns
+    print("diagnostic on the phone, offline:", play(phone, wrong=(9, 18)))  # misses passé composé and direct pronouns
     phone.wait_for_timeout(200); phone.screenshot(path=f"{OUT}/g-diag.png")
-    assert "You know 8 of 10" in phone.locator("h1").inner_text()
+    assert "28 of 30" in phone.locator("h1").inner_text()
     phone.get_by_role("button", name="See your plan").click(); phone.screenshot(path=f"{OUT}/g-phone.png")
     c1.set_offline(False); phone.evaluate("dispatchEvent(new Event('online'))"); phone.wait_for_timeout(800)
 

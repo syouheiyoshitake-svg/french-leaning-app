@@ -72,8 +72,10 @@ export function diagnosticStatus(logs: GrammarLog[]) {
   const solid = new Set(
     TOPICS.filter((t) => DIAGNOSTIC.filter((i) => i.pattern === t.id).every((i) => answered.get(i.id)?.result === "right")).map((t) => t.id),
   );
+  /** Right answers out of 3 for each topic */
+  const score = new Map(TOPICS.map((t) => [t.id, DIAGNOSTIC.filter((i) => i.pattern === t.id && answered.get(i.id)?.result === "right").length]));
   const left = DIAGNOSTIC.filter((i) => !answered.has(i.id));
-  return { left, answered: answered.size, done: left.length === 0, solid };
+  return { left, answered: answered.size, done: left.length === 0, solid, score };
 }
 
 /** How many questions of each step have been answered. A session stopped halfway keeps what was done. */
@@ -84,14 +86,12 @@ export function topicProgress(topic: Topic, logs: GrammarLog[]) {
   return { answered, next, started: mine.length > 0 };
 }
 
-/** The next lesson step: topics in order, leaving out those the diagnostic found solid unless already begun. */
+/** The next lesson step: a topic already begun, or else the first in order that the diagnostic didn't find solid. */
 export function nextStep(logs: GrammarLog[]): { topic: Topic; step: Step } | null {
   const { solid } = diagnosticStatus(logs);
-  for (const topic of LESSONS) {
-    const p = topicProgress(topic, logs);
-    if (p.next && (p.started || !solid.has(topic.id))) return { topic, step: p.next };
-  }
-  return null;
+  const open = LESSONS.map((topic) => ({ topic, ...topicProgress(topic, logs) })).filter((t) => t.next);
+  const found = open.find((t) => t.started) ?? open.find((t) => !solid.has(t.topic.id));
+  return found ? { topic: found.topic, step: found.next! } : null;
 }
 
 export function duePatterns(patterns: Map<string, PatternState>, now: Date): string[] {
