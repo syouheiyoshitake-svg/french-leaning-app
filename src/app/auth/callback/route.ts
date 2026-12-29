@@ -2,6 +2,7 @@ import { createServerClient } from "@supabase/ssr";
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import { isAllowedEmail } from "@/lib/allowed";
+import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/supabase/env";
 
 /** Google sends the person back here with a code, which is exchanged for a session. */
 export async function GET(request: Request) {
@@ -10,8 +11,8 @@ export async function GET(request: Request) {
   if (code) {
     const store = await cookies();
     const supabase = createServerClient(
-      process.env.NEXT_PUBLIC_SUPABASE_URL!,
-      process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!,
+      SUPABASE_URL,
+      SUPABASE_KEY,
       {
         cookies: {
           getAll: () => store.getAll(),

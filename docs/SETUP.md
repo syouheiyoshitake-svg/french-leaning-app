@@ -26,7 +26,7 @@ If you can't see the old client secret any more, add a new secret to the same cl
 
    | Name | Value |
    |---|---|
-   | `NEXT_PUBLIC_SUPABASE_URL` | Project URL |
+   | `NEXT_PUBLIC_SUPABASE_URL` | Project URL: `https://<project id>.supabase.co`. Not the dashboard address from your browser |
    | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Publishable key |
    | `ALLOWED_EMAILS` | Your Gmail address. If this is empty, nobody can sign in |
 
@@ -52,6 +52,18 @@ In **Authentication > URL Configuration**:
 2. Study one session. The Today screen says how many changes are waiting.
 3. Turn airplane mode off and open the app again.
 4. Open the app on the laptop. **Words > Learning** shows the same words.
+
+## If something goes wrong
+
+| What you see | Fix |
+|---|---|
+| A Supabase 404 page after pressing sign-in | `NEXT_PUBLIC_SUPABASE_URL` is wrong. Use `https://<project id>.supabase.co`, then redeploy |
+| "provider is not enabled" | Turn on Google in Supabase (step 2) |
+| Google says `redirect_uri_mismatch` | Add the callback address of this project to the Google client (step 2) |
+| You land on `localhost` or another app | Set the Site URL and Redirect URLs in Supabase (step 4) |
+| "isn't on the app's allowed list" | Check `ALLOWED_EMAILS`, then redeploy |
+
+Changes to environment variables take effect only after a redeploy: **Deployments > latest > Redeploy**.
 
 ## Changing the words
 
